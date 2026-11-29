@@ -26481,7 +26481,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "B",
+   "final_line": 170.5,
+   "final_score": "95-70"
   },
   "prop|Texas Tech Red Raiders|San Diego St Aztecs|2026-11-28T04:30:00Z|over|Elzie Harrington|Points": {
    "market": "prop",
@@ -26555,6 +26560,15 @@
    "h": [
     [
      "2026-11-28T22:31:19.393978+00:00",
+     6.5,
+     -5.5,
+     12.0,
+     "A",
+     1,
+     null
+    ],
+    [
+     "2026-11-29T02:32:50.404036+00:00",
      6.5,
      -5.5,
      12.0,
@@ -26939,6 +26953,15 @@
      "B",
      1,
      -104.0
+    ],
+    [
+     "2026-11-29T02:32:50.404036+00:00",
+     16.5,
+     15.7,
+     0.5,
+     "B",
+     0,
+     -128.0
     ]
    ]
   },
@@ -26960,6 +26983,15 @@
    "h": [
     [
      "2026-11-28T22:31:19.393978+00:00",
+     7.5,
+     9.2,
+     21.3,
+     "B",
+     1,
+     -108
+    ],
+    [
+     "2026-11-29T02:32:50.404036+00:00",
      7.5,
      9.2,
      21.3,
@@ -26993,6 +27025,15 @@
      "B",
      1,
      -143.0
+    ],
+    [
+     "2026-11-29T02:32:50.404036+00:00",
+     3.5,
+     3.0,
+     19.4,
+     "B",
+     1,
+     -137.0
     ]
    ]
   },
@@ -27014,6 +27055,15 @@
    "h": [
     [
      "2026-11-28T22:31:19.393978+00:00",
+     1.5,
+     1.5,
+     28.6,
+     "B",
+     1,
+     152
+    ],
+    [
+     "2026-11-29T02:32:50.404036+00:00",
      1.5,
      1.5,
      28.6,
@@ -27047,6 +27097,15 @@
      "C",
      1,
      130
+    ],
+    [
+     "2026-11-29T02:32:50.404036+00:00",
+     1.5,
+     1.5,
+     15.6,
+     "C",
+     1,
+     130
     ]
    ]
   },
@@ -27074,6 +27133,15 @@
      "B",
      1,
      152
+    ],
+    [
+     "2026-11-29T02:32:50.404036+00:00",
+     2.5,
+     2.6,
+     28.3,
+     "B",
+     1,
+     136
     ]
    ]
   },
@@ -27101,6 +27169,15 @@
      "C",
      1,
      136
+    ],
+    [
+     "2026-11-29T02:32:50.404036+00:00",
+     5.5,
+     5.4,
+     5.0,
+     "C",
+     0,
+     120
     ]
    ]
   },
@@ -27122,6 +27199,15 @@
    "h": [
     [
      "2026-11-28T22:31:19.393978+00:00",
+     5.5,
+     4.8,
+     12.5,
+     "B",
+     1,
+     -123.0
+    ],
+    [
+     "2026-11-29T02:32:50.404036+00:00",
      5.5,
      4.8,
      12.5,
@@ -27155,9 +27241,207 @@
      "B",
      1,
      115
+    ],
+    [
+     "2026-11-29T02:32:50.404036+00:00",
+     4.5,
+     4.8,
+     18.3,
+     "C",
+     1,
+     112
+    ]
+   ]
+  },
+  "total|UMass Lowell River Hawks|Radford Highlanders|2026-11-29T18:00:00Z|under": {
+   "market": "total",
+   "home": "UMass Lowell River Hawks",
+   "away": "Radford Highlanders",
+   "kickoff": "2026-11-29T18:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "UMass Lowell",
+   "away_cbbd": "Radford",
+   "first": {
+    "at": "2026-11-29T02:32:50.404036+00:00",
+    "line": 142.5
+   },
+   "h": [
+    [
+     "2026-11-29T02:32:50.404036+00:00",
+     142.5,
+     136.9,
+     5.6,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "total|Hofstra Pride|Vermont Catamounts|2026-11-29T19:30:00Z|under": {
+   "market": "total",
+   "home": "Hofstra Pride",
+   "away": "Vermont Catamounts",
+   "kickoff": "2026-11-29T19:30:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Hofstra",
+   "away_cbbd": "Vermont",
+   "first": {
+    "at": "2026-11-29T02:32:50.404036+00:00",
+    "line": 132.5
+   },
+   "h": [
+    [
+     "2026-11-29T02:32:50.404036+00:00",
+     132.5,
+     126.8,
+     5.7,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "total|Florida St Seminoles|West Florida Argonauts|2026-11-29T20:00:00Z|under": {
+   "market": "total",
+   "home": "Florida St Seminoles",
+   "away": "West Florida Argonauts",
+   "kickoff": "2026-11-29T20:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Florida State",
+   "away_cbbd": "West Florida",
+   "first": {
+    "at": "2026-11-29T02:32:50.404036+00:00",
+    "line": 154.5
+   },
+   "h": [
+    [
+     "2026-11-29T02:32:50.404036+00:00",
+     154.5,
+     149.2,
+     5.3,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "total|Oklahoma St Cowboys|Tennessee St Tigers|2026-11-29T20:00:00Z|under": {
+   "market": "total",
+   "home": "Oklahoma St Cowboys",
+   "away": "Tennessee St Tigers",
+   "kickoff": "2026-11-29T20:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Oklahoma State",
+   "away_cbbd": "Tennessee State",
+   "first": {
+    "at": "2026-11-29T02:32:50.404036+00:00",
+    "line": 172.5
+   },
+   "h": [
+    [
+     "2026-11-29T02:32:50.404036+00:00",
+     172.5,
+     166.7,
+     5.8,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "total|Ohio State Buckeyes|Lipscomb Bisons|2026-11-29T22:30:00Z|under": {
+   "market": "total",
+   "home": "Ohio State Buckeyes",
+   "away": "Lipscomb Bisons",
+   "kickoff": "2026-11-29T22:30:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Ohio State",
+   "away_cbbd": "Lipscomb",
+   "first": {
+    "at": "2026-11-29T02:32:50.404036+00:00",
+    "line": 162.5
+   },
+   "h": [
+    [
+     "2026-11-29T02:32:50.404036+00:00",
+     162.5,
+     156.1,
+     6.4,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "prop|Louisville Cardinals|Creighton Bluejays|2026-11-29T03:30:00Z|over|Wes Enis|Assists": {
+   "market": "prop",
+   "home": "Louisville Cardinals",
+   "away": "Creighton Bluejays",
+   "kickoff": "2026-11-29T03:30:00Z",
+   "side": "over",
+   "player": "Wes Enis",
+   "prop_market": "Assists",
+   "athleteId": 202225,
+   "home_cbbd": "Louisville",
+   "away_cbbd": "Creighton",
+   "first": {
+    "at": "2026-11-29T02:32:50.404036+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-11-29T02:32:50.404036+00:00",
+     1.5,
+     2.0,
+     10.9,
+     "C",
+     1,
+     -145
+    ]
+   ]
+  },
+  "prop|Louisville Cardinals|Creighton Bluejays|2026-11-29T03:30:00Z|over|BJ Davis|Assists": {
+   "market": "prop",
+   "home": "Louisville Cardinals",
+   "away": "Creighton Bluejays",
+   "kickoff": "2026-11-29T03:30:00Z",
+   "side": "over",
+   "player": "BJ Davis",
+   "prop_market": "Assists",
+   "athleteId": 8456,
+   "home_cbbd": "Louisville",
+   "away_cbbd": "Creighton",
+   "first": {
+    "at": "2026-11-29T02:32:50.404036+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-11-29T02:32:50.404036+00:00",
+     3.5,
+     4.3,
+     36.5,
+     "B",
+     1,
+     -115
     ]
    ]
   }
  },
- "updated": "2026-11-28T22:31:19.393978+00:00"
+ "updated": "2026-11-29T02:32:50.404036+00:00"
 }
