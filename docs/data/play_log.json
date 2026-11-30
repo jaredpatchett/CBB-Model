@@ -27462,7 +27462,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 154.5,
+   "final_score": "72-93"
   },
   "total|Oklahoma St Cowboys|Tennessee St Tigers|2026-11-29T20:00:00Z|under": {
    "market": "total",
@@ -27521,7 +27526,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 162.5,
+   "final_score": "71-93"
   },
   "prop|Louisville Cardinals|Creighton Bluejays|2026-11-29T03:30:00Z|over|Wes Enis|Assists": {
    "market": "prop",
@@ -27614,7 +27624,13 @@
      1,
      -145
     ]
-   ]
+   ],
+   "actual": 1.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 1.5,
+   "final_score": "59-68"
   },
   "prop|Washington Huskies|Norfolk St Spartans|2026-11-30T00:30:00Z|under|Nikola Dzepina|Rebounds": {
    "market": "prop",
@@ -27641,7 +27657,13 @@
      1,
      -152
     ]
-   ]
+   ],
+   "actual": 9.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 5.5,
+   "final_score": "59-68"
   },
   "prop|Washington Huskies|Norfolk St Spartans|2026-11-30T00:30:00Z|under|Nikola Dzepina|Threes": {
    "market": "prop",
@@ -27668,8 +27690,14 @@
      1,
      -130
     ]
-   ]
+   ],
+   "actual": 2.0,
+   "result": "W",
+   "units": 0.7692,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "59-68"
   }
  },
- "updated": "2026-11-29T22:39:30.084769+00:00"
+ "updated": "2026-11-30T03:11:10.155607+00:00"
 }
