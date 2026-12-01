@@ -27697,7 +27697,682 @@
    "final_grade": "B",
    "final_line": 2.5,
    "final_score": "59-68"
+  },
+  "total|Western Kentucky Hilltoppers|Belmont Bruins|2026-12-02T00:30:00Z|under": {
+   "market": "total",
+   "home": "Western Kentucky Hilltoppers",
+   "away": "Belmont Bruins",
+   "kickoff": "2026-12-02T00:30:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Western Kentucky",
+   "away_cbbd": "Belmont",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 151.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     151.5,
+     144.5,
+     7.0,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "spread|Abilene Christian Wildcats|Pepperdine Waves|2026-12-02T01:00:00Z|home": {
+   "market": "spread",
+   "home": "Abilene Christian Wildcats",
+   "away": "Pepperdine Waves",
+   "kickoff": "2026-12-02T01:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Abilene Christian",
+   "away_cbbd": "Pepperdine",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     5.5,
+     -5.2,
+     10.7,
+     "A",
+     1,
+     null
+    ]
+   ]
+  },
+  "total|Kansas Jayhawks|Northern Iowa Panthers|2026-12-02T01:00:00Z|under": {
+   "market": "total",
+   "home": "Kansas Jayhawks",
+   "away": "Northern Iowa Panthers",
+   "kickoff": "2026-12-02T01:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Kansas",
+   "away_cbbd": "Northern Iowa",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 158.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     158.5,
+     151.4,
+     7.1,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "total|Air Force Falcons|Denver Pioneers|2026-12-02T02:00:00Z|under": {
+   "market": "total",
+   "home": "Air Force Falcons",
+   "away": "Denver Pioneers",
+   "kickoff": "2026-12-02T02:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Air Force",
+   "away_cbbd": "Denver",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 160.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     160.5,
+     154.6,
+     5.9,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "total|Arizona Wildcats|New Orleans Privateers|2026-12-02T02:00:00Z|under": {
+   "market": "total",
+   "home": "Arizona Wildcats",
+   "away": "New Orleans Privateers",
+   "kickoff": "2026-12-02T02:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Arizona",
+   "away_cbbd": "New Orleans",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 160.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     160.5,
+     155.3,
+     5.2,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "total|Louisville Cardinals|Texas Longhorns|2026-12-02T02:00:00Z|under": {
+   "market": "total",
+   "home": "Louisville Cardinals",
+   "away": "Texas Longhorns",
+   "kickoff": "2026-12-02T02:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Louisville",
+   "away_cbbd": "Texas",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 161.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     161.5,
+     155.8,
+     5.7,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "total|Florida Gators|Duke Blue Devils|2026-12-02T02:30:00Z|under": {
+   "market": "total",
+   "home": "Florida Gators",
+   "away": "Duke Blue Devils",
+   "kickoff": "2026-12-02T02:30:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Florida",
+   "away_cbbd": "Duke",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 151.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     151.5,
+     146.3,
+     5.2,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "prop|Tennessee Volunteers|Florida St Seminoles|2026-12-02T00:00:00Z|under|Sebastian Rancik|Points": {
+   "market": "prop",
+   "home": "Tennessee Volunteers",
+   "away": "Florida St Seminoles",
+   "kickoff": "2026-12-02T00:00:00Z",
+   "side": "under",
+   "player": "Sebastian Rancik",
+   "prop_market": "Points",
+   "athleteId": 6706,
+   "home_cbbd": "Tennessee",
+   "away_cbbd": "Florida State",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 17.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     17.5,
+     16.6,
+     13.4,
+     "B",
+     1,
+     -102
+    ]
+   ]
+  },
+  "prop|Tennessee Volunteers|Florida St Seminoles|2026-12-02T00:00:00Z|under|Dai Dai Ames|Points": {
+   "market": "prop",
+   "home": "Tennessee Volunteers",
+   "away": "Florida St Seminoles",
+   "kickoff": "2026-12-02T00:00:00Z",
+   "side": "under",
+   "player": "Dai Dai Ames",
+   "prop_market": "Points",
+   "athleteId": 8196,
+   "home_cbbd": "Tennessee",
+   "away_cbbd": "Florida State",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 13.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     13.5,
+     12.1,
+     12.8,
+     "B",
+     1,
+     -118
+    ]
+   ]
+  },
+  "prop|Tennessee Volunteers|Florida St Seminoles|2026-12-02T00:00:00Z|under|Juke Harris|Points": {
+   "market": "prop",
+   "home": "Tennessee Volunteers",
+   "away": "Florida St Seminoles",
+   "kickoff": "2026-12-02T00:00:00Z",
+   "side": "under",
+   "player": "Juke Harris",
+   "prop_market": "Points",
+   "athleteId": 5773,
+   "home_cbbd": "Tennessee",
+   "away_cbbd": "Florida State",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 11.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     11.5,
+     10.4,
+     10.5,
+     "B",
+     1,
+     -114
+    ]
+   ]
+  },
+  "prop|Tennessee Volunteers|Florida St Seminoles|2026-12-02T00:00:00Z|over|Juke Harris|Rebounds": {
+   "market": "prop",
+   "home": "Tennessee Volunteers",
+   "away": "Florida St Seminoles",
+   "kickoff": "2026-12-02T00:00:00Z",
+   "side": "over",
+   "player": "Juke Harris",
+   "prop_market": "Rebounds",
+   "athleteId": 5773,
+   "home_cbbd": "Tennessee",
+   "away_cbbd": "Florida State",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     5.5,
+     5.9,
+     31.4,
+     "B",
+     1,
+     128
+    ]
+   ]
+  },
+  "prop|Tennessee Volunteers|Florida St Seminoles|2026-12-02T00:00:00Z|over|DeWayne Brown II|Rebounds": {
+   "market": "prop",
+   "home": "Tennessee Volunteers",
+   "away": "Florida St Seminoles",
+   "kickoff": "2026-12-02T00:00:00Z",
+   "side": "over",
+   "player": "DeWayne Brown II",
+   "prop_market": "Rebounds",
+   "athleteId": 202447,
+   "home_cbbd": "Tennessee",
+   "away_cbbd": "Florida State",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 7.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     7.5,
+     8.5,
+     20.1,
+     "B",
+     1,
+     -130
+    ]
+   ]
+  },
+  "prop|Louisville Cardinals|Texas Longhorns|2026-12-02T02:00:00Z|under|Seth Trimble|Points": {
+   "market": "prop",
+   "home": "Louisville Cardinals",
+   "away": "Texas Longhorns",
+   "kickoff": "2026-12-02T02:00:00Z",
+   "side": "under",
+   "player": "Seth Trimble",
+   "prop_market": "Points",
+   "athleteId": 238,
+   "home_cbbd": "Louisville",
+   "away_cbbd": "Texas",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 18.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     18.5,
+     16.9,
+     11.8,
+     "B",
+     1,
+     -128
+    ]
+   ]
+  },
+  "prop|Louisville Cardinals|Texas Longhorns|2026-12-02T02:00:00Z|over|Jackson Shelstad|Points": {
+   "market": "prop",
+   "home": "Louisville Cardinals",
+   "away": "Texas Longhorns",
+   "kickoff": "2026-12-02T02:00:00Z",
+   "side": "over",
+   "player": "Jackson Shelstad",
+   "prop_market": "Points",
+   "athleteId": 7242,
+   "home_cbbd": "Louisville",
+   "away_cbbd": "Texas",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 12.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     12.5,
+     13.6,
+     19.0,
+     "C",
+     1,
+     102
+    ]
+   ]
+  },
+  "prop|Louisville Cardinals|Texas Longhorns|2026-12-02T02:00:00Z|under|Karter Knox|Points": {
+   "market": "prop",
+   "home": "Louisville Cardinals",
+   "away": "Texas Longhorns",
+   "kickoff": "2026-12-02T02:00:00Z",
+   "side": "under",
+   "player": "Karter Knox",
+   "prop_market": "Points",
+   "athleteId": 7826,
+   "home_cbbd": "Louisville",
+   "away_cbbd": "Texas",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 15.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     15.5,
+     14.0,
+     10.6,
+     "B",
+     1,
+     -128
+    ]
+   ]
+  },
+  "prop|Louisville Cardinals|Texas Longhorns|2026-12-02T02:00:00Z|under|Matas Vokietaitis|Points": {
+   "market": "prop",
+   "home": "Louisville Cardinals",
+   "away": "Texas Longhorns",
+   "kickoff": "2026-12-02T02:00:00Z",
+   "side": "under",
+   "player": "Matas Vokietaitis",
+   "prop_market": "Points",
+   "athleteId": 3922,
+   "home_cbbd": "Louisville",
+   "away_cbbd": "Texas",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 18.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     18.5,
+     16.9,
+     17.6,
+     "B",
+     1,
+     -114
+    ]
+   ]
+  },
+  "prop|Louisville Cardinals|Texas Longhorns|2026-12-02T02:00:00Z|under|Isaiah Johnson|Points": {
+   "market": "prop",
+   "home": "Louisville Cardinals",
+   "away": "Texas Longhorns",
+   "kickoff": "2026-12-02T02:00:00Z",
+   "side": "under",
+   "player": "Isaiah Johnson",
+   "prop_market": "Points",
+   "athleteId": 198733,
+   "home_cbbd": "Louisville",
+   "away_cbbd": "Texas",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 17.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     17.5,
+     14.9,
+     23.9,
+     "B",
+     1,
+     -128
+    ]
+   ]
+  },
+  "prop|Louisville Cardinals|Texas Longhorns|2026-12-02T02:00:00Z|under|Matas Vokietaitis|Rebounds": {
+   "market": "prop",
+   "home": "Louisville Cardinals",
+   "away": "Texas Longhorns",
+   "kickoff": "2026-12-02T02:00:00Z",
+   "side": "under",
+   "player": "Matas Vokietaitis",
+   "prop_market": "Rebounds",
+   "athleteId": 3922,
+   "home_cbbd": "Louisville",
+   "away_cbbd": "Texas",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 8.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     8.5,
+     7.5,
+     13.3,
+     "B",
+     1,
+     -148
+    ]
+   ]
+  },
+  "prop|Florida Gators|Duke Blue Devils|2026-12-02T02:30:00Z|under|Dame Sarr|Points": {
+   "market": "prop",
+   "home": "Florida Gators",
+   "away": "Duke Blue Devils",
+   "kickoff": "2026-12-02T02:30:00Z",
+   "side": "under",
+   "player": "Dame Sarr",
+   "prop_market": "Points",
+   "athleteId": 198985,
+   "home_cbbd": "Florida",
+   "away_cbbd": "Duke",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 10.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     10.5,
+     8.5,
+     16.1,
+     "B",
+     1,
+     -130
+    ]
+   ]
+  },
+  "prop|Florida Gators|Duke Blue Devils|2026-12-02T02:30:00Z|under|John Blackwell|Points": {
+   "market": "prop",
+   "home": "Florida Gators",
+   "away": "Duke Blue Devils",
+   "kickoff": "2026-12-02T02:30:00Z",
+   "side": "under",
+   "player": "John Blackwell",
+   "prop_market": "Points",
+   "athleteId": 5418,
+   "home_cbbd": "Florida",
+   "away_cbbd": "Duke",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 15.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     15.5,
+     12.3,
+     31.0,
+     "B",
+     1,
+     -128
+    ]
+   ]
+  },
+  "prop|Florida Gators|Duke Blue Devils|2026-12-02T02:30:00Z|over|Rueben Chinyelu|Points": {
+   "market": "prop",
+   "home": "Florida Gators",
+   "away": "Duke Blue Devils",
+   "kickoff": "2026-12-02T02:30:00Z",
+   "side": "over",
+   "player": "Rueben Chinyelu",
+   "prop_market": "Points",
+   "athleteId": 497,
+   "home_cbbd": "Florida",
+   "away_cbbd": "Duke",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 9.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     9.5,
+     11.1,
+     17.3,
+     "C",
+     1,
+     -114
+    ]
+   ]
+  },
+  "prop|Florida Gators|Duke Blue Devils|2026-12-02T02:30:00Z|under|Thomas Haugh|Points": {
+   "market": "prop",
+   "home": "Florida Gators",
+   "away": "Duke Blue Devils",
+   "kickoff": "2026-12-02T02:30:00Z",
+   "side": "under",
+   "player": "Thomas Haugh",
+   "prop_market": "Points",
+   "athleteId": 502,
+   "home_cbbd": "Florida",
+   "away_cbbd": "Duke",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 17.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     17.5,
+     15.7,
+     14.5,
+     "B",
+     1,
+     -128
+    ]
+   ]
+  },
+  "prop|Florida Gators|Duke Blue Devils|2026-12-02T02:30:00Z|over|Patrick Ngongba II|Rebounds": {
+   "market": "prop",
+   "home": "Florida Gators",
+   "away": "Duke Blue Devils",
+   "kickoff": "2026-12-02T02:30:00Z",
+   "side": "over",
+   "player": "Patrick Ngongba II",
+   "prop_market": "Rebounds",
+   "athleteId": 216,
+   "home_cbbd": "Florida",
+   "away_cbbd": "Duke",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 6.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     6.5,
+     7.4,
+     26.2,
+     "B",
+     1,
+     -106
+    ]
+   ]
+  },
+  "prop|Florida Gators|Duke Blue Devils|2026-12-02T02:30:00Z|under|Rueben Chinyelu|Rebounds": {
+   "market": "prop",
+   "home": "Florida Gators",
+   "away": "Duke Blue Devils",
+   "kickoff": "2026-12-02T02:30:00Z",
+   "side": "under",
+   "player": "Rueben Chinyelu",
+   "prop_market": "Rebounds",
+   "athleteId": 497,
+   "home_cbbd": "Florida",
+   "away_cbbd": "Duke",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 8.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     8.5,
+     7.7,
+     11.5,
+     "B",
+     1,
+     -138
+    ]
+   ]
+  },
+  "prop|UCLA Bruins|Oregon Ducks|2026-12-02T03:00:00Z|under|Trent Perry|Points": {
+   "market": "prop",
+   "home": "UCLA Bruins",
+   "away": "Oregon Ducks",
+   "kickoff": "2026-12-02T03:00:00Z",
+   "side": "under",
+   "player": "Trent Perry",
+   "prop_market": "Points",
+   "athleteId": 536,
+   "home_cbbd": "UCLA",
+   "away_cbbd": "Oregon",
+   "first": {
+    "at": "2026-12-01T06:17:07.987291+00:00",
+    "line": 14.5
+   },
+   "h": [
+    [
+     "2026-12-01T06:17:07.987291+00:00",
+     14.5,
+     12.6,
+     14.7,
+     "B",
+     1,
+     -128
+    ]
+   ]
   }
  },
- "updated": "2026-11-30T03:11:10.155607+00:00"
+ "updated": "2026-12-01T06:17:07.987291+00:00"
 }
