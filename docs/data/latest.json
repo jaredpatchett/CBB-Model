@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T06:17:07.987291+00:00",
+  "generated_at": "2026-12-01T10:23:54.387150+00:00",
   "season": 2027,
   "demo": false,
   "rules": {
@@ -91,8 +91,8 @@
    "neutral": false,
    "market_spread": -2.5,
    "market_total": 148.5,
-   "ml_home": -148.0,
-   "ml_away": 124.0,
+   "ml_home": -142.0,
+   "ml_away": 120.0,
    "enough_games": true,
    "model_margin": 3.6,
    "model_spread": -3.6,
@@ -302,7 +302,7 @@
    "book": "draftkings",
    "neutral": false,
    "market_spread": -2.5,
-   "market_total": 148.5,
+   "market_total": 149.5,
    "ml_home": -142.0,
    "ml_away": 120.0,
    "enough_games": true,
@@ -396,11 +396,11 @@
    },
    "total_play": {
     "side": "over",
-    "edge": 1.2,
+    "edge": 0.2,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 1.2 (needs 5+)",
+    "why_not": "edge 0.2 (needs 5+)",
     "grade": "B",
     "move": 0
    }
@@ -413,7 +413,7 @@
    "kickoff": "2026-12-01T23:30:00Z",
    "book": "draftkings",
    "neutral": false,
-   "market_spread": -28.5,
+   "market_spread": -27.5,
    "market_total": 156.5,
    "ml_home": -50000.0,
    "ml_away": 4000.0,
@@ -498,11 +498,11 @@
    "away_rest": 3.2,
    "spread_play": {
     "side": "away",
-    "edge": 9.0,
+    "edge": 8.0,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 9.0 (needs 10+)",
+    "why_not": "edge 8.0 (needs 10+)",
     "grade": "B",
     "move": 0
    },
@@ -1164,7 +1164,7 @@
    "enough_games": true,
    "model_margin": 0.2,
    "model_spread": -0.2,
-   "model_total": 150.4,
+   "model_total": 150.3,
    "home_win_prob": 0.508,
    "drivers_spread": [
     [
@@ -1244,11 +1244,11 @@
    },
    "total_play": {
     "side": "over",
-    "edge": 0.9,
+    "edge": 0.8,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 0.9 (needs 5+)",
+    "why_not": "edge 0.8 (needs 5+)",
     "grade": "B",
     "move": 0
    }
@@ -1262,9 +1262,9 @@
    "book": "draftkings",
    "neutral": false,
    "market_spread": -5.5,
-   "market_total": 150.5,
-   "ml_home": -238.0,
-   "ml_away": 195.0,
+   "market_total": 149.5,
+   "ml_home": -250.0,
+   "ml_away": 205.0,
    "enough_games": true,
    "model_margin": 6.7,
    "model_spread": -6.7,
@@ -1356,11 +1356,11 @@
    },
    "total_play": {
     "side": "under",
-    "edge": 4.2,
+    "edge": 3.2,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 4.2 (needs 5+)",
+    "why_not": "edge 3.2 (needs 5+)",
     "grade": "B",
     "move": 0
    }
@@ -1898,7 +1898,7 @@
    "book": "draftkings",
    "neutral": false,
    "market_spread": -30.5,
-   "market_total": 132.5,
+   "market_total": 133.5,
    "ml_home": null,
    "ml_away": null,
    "enough_games": true,
@@ -1988,11 +1988,11 @@
    },
    "total_play": {
     "side": "over",
-    "edge": 5.8,
-    "tier": "5-10",
-    "tier_pts": 1,
+    "edge": 4.8,
+    "tier": null,
+    "tier_pts": 0,
     "official": false,
-    "why_not": "overs never official (backtest)",
+    "why_not": "edge 4.8 (needs 5+)",
     "grade": "B",
     "move": 0
    }
@@ -2209,7 +2209,7 @@
    "kickoff": "2026-12-02T00:00:00Z",
    "book": "draftkings",
    "neutral": false,
-   "market_spread": -32.5,
+   "market_spread": -31.5,
    "market_total": 143.5,
    "ml_home": null,
    "ml_away": null,
@@ -2290,11 +2290,11 @@
    "away_rest": 3.0,
    "spread_play": {
     "side": "away",
-    "edge": 11.6,
+    "edge": 10.6,
     "tier": "10+",
     "tier_pts": 2,
     "official": false,
-    "why_not": "spread 32.5+ (faded)",
+    "why_not": "spread 31.5+ (faded)",
     "grade": "A",
     "move": 0
    },
@@ -2514,7 +2514,7 @@
    "book": "draftkings",
    "neutral": false,
    "market_spread": -1.5,
-   "market_total": 130.5,
+   "market_total": 129.5,
    "ml_home": -120.0,
    "ml_away": 100.0,
    "enough_games": true,
@@ -2596,11 +2596,11 @@
    },
    "total_play": {
     "side": "over",
-    "edge": 3.5,
+    "edge": 4.5,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 3.5 (needs 5+)",
+    "why_not": "edge 4.5 (needs 5+)",
     "grade": "B",
     "move": 0
    }
@@ -2613,8 +2613,8 @@
    "kickoff": "2026-12-02T00:30:00Z",
    "book": "draftkings",
    "neutral": false,
-   "market_spread": -37.5,
-   "market_total": 137.5,
+   "market_spread": -36.5,
+   "market_total": 136.5,
    "ml_home": null,
    "ml_away": null,
    "enough_games": true,
@@ -2690,21 +2690,21 @@
    "away_rest": 7.1,
    "spread_play": {
     "side": "away",
-    "edge": 18.3,
+    "edge": 17.3,
     "tier": "10+",
     "tier_pts": 2,
     "official": false,
-    "why_not": "spread 37.5+ (faded)",
+    "why_not": "spread 36.5+ (faded)",
     "grade": "A",
     "move": 0
    },
    "total_play": {
     "side": "over",
-    "edge": 1.3,
+    "edge": 2.3,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 1.3 (needs 5+)",
+    "why_not": "edge 2.3 (needs 5+)",
     "grade": "B",
     "move": 0
    }
@@ -2821,8 +2821,8 @@
    "kickoff": "2026-12-02T01:00:00Z",
    "book": "draftkings",
    "neutral": false,
-   "market_spread": 5.5,
-   "market_total": 152.5,
+   "market_spread": 4.5,
+   "market_total": 151.5,
    "ml_home": 180.0,
    "ml_away": -218.0,
    "enough_games": true,
@@ -2894,17 +2894,17 @@
    "away_rest": 3.3,
    "spread_play": {
     "side": "home",
-    "edge": 10.7,
-    "tier": "10+",
-    "tier_pts": 2,
-    "official": true,
-    "why_not": "",
-    "grade": "A",
-    "move": 0
+    "edge": 9.7,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 9.7 (needs 10+)",
+    "grade": "B",
+    "move": 1
    },
    "total_play": {
     "side": "over",
-    "edge": 6.9,
+    "edge": 7.9,
     "tier": "5-10",
     "tier_pts": 1,
     "official": false,
@@ -3254,7 +3254,7 @@
    "book": "draftkings",
    "neutral": false,
    "market_spread": -30.5,
-   "market_total": 158.5,
+   "market_total": 159.5,
    "ml_home": null,
    "ml_away": null,
    "enough_games": true,
@@ -3344,13 +3344,13 @@
    },
    "total_play": {
     "side": "under",
-    "edge": 7.1,
+    "edge": 8.1,
     "tier": "5-10",
     "tier_pts": 1,
     "official": true,
     "why_not": "",
     "grade": "B",
-    "move": 0
+    "move": -1
    }
   },
   {
@@ -3559,7 +3559,7 @@
    "home_school": "Arizona",
    "away_school": "New Orleans",
    "kickoff": "2026-12-02T02:00:00Z",
-   "book": "draftkings",
+   "book": "fanduel",
    "neutral": false,
    "market_spread": -36.5,
    "market_total": 160.5,
@@ -3568,7 +3568,7 @@
    "enough_games": true,
    "model_margin": 26.2,
    "model_spread": -26.2,
-   "model_total": 155.3,
+   "model_total": 155.1,
    "home_win_prob": 0.986,
    "drivers_spread": [
     [
@@ -3648,7 +3648,7 @@
    },
    "total_play": {
     "side": "under",
-    "edge": 5.2,
+    "edge": 5.4,
     "tier": "5-10",
     "tier_pts": 1,
     "official": true,
@@ -3665,10 +3665,10 @@
    "kickoff": "2026-12-02T02:00:00Z",
    "book": "draftkings",
    "neutral": false,
-   "market_spread": -7.5,
+   "market_spread": -8.5,
    "market_total": 143.5,
-   "ml_home": -340.0,
-   "ml_away": 270.0,
+   "ml_home": -360.0,
+   "ml_away": 285.0,
    "enough_games": true,
    "model_margin": 11.1,
    "model_spread": -11.1,
@@ -3742,11 +3742,11 @@
    "away_rest": 6.0,
    "spread_play": {
     "side": "home",
-    "edge": 3.6,
+    "edge": 2.6,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 3.6 (needs 10+)",
+    "why_not": "edge 2.6 (needs 10+)",
     "grade": "B",
     "move": 0
    },
@@ -3770,7 +3770,7 @@
    "book": "draftkings",
    "neutral": false,
    "market_spread": -10.5,
-   "market_total": 153.5,
+   "market_total": 152.5,
    "ml_home": -650.0,
    "ml_away": 470.0,
    "enough_games": true,
@@ -3860,11 +3860,11 @@
    },
    "total_play": {
     "side": "over",
-    "edge": 0.8,
+    "edge": 1.8,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 0.8 (needs 5+)",
+    "why_not": "edge 1.8 (needs 5+)",
     "grade": "B",
     "move": 0
    }
@@ -3981,10 +3981,10 @@
    "kickoff": "2026-12-02T02:00:00Z",
    "book": "draftkings",
    "neutral": false,
-   "market_spread": 6.5,
+   "market_spread": 5.5,
    "market_total": 138.5,
-   "ml_home": 235.0,
-   "ml_away": -290.0,
+   "ml_home": 225.0,
+   "ml_away": -278.0,
    "enough_games": true,
    "model_margin": -0.2,
    "model_spread": 0.2,
@@ -4054,11 +4054,11 @@
    "away_rest": 6.1,
    "spread_play": {
     "side": "home",
-    "edge": 6.3,
+    "edge": 5.3,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 6.3 (needs 10+)",
+    "why_not": "edge 5.3 (needs 10+)",
     "grade": "B",
     "move": 0
    },
@@ -4478,8 +4478,8 @@
    "neutral": false,
    "market_spread": -5.5,
    "market_total": 141.5,
-   "ml_home": -250.0,
-   "ml_away": 205.0,
+   "ml_home": -238.0,
+   "ml_away": 195.0,
    "enough_games": true,
    "model_margin": 2.7,
    "model_spread": -2.7,
@@ -4672,10 +4672,10 @@
    "kickoff": "2026-12-02T03:00:00Z",
    "book": "draftkings",
    "neutral": false,
-   "market_spread": -12.5,
+   "market_spread": -11.5,
    "market_total": 146.5,
-   "ml_home": -900.0,
-   "ml_away": 600.0,
+   "ml_home": -850.0,
+   "ml_away": 575.0,
    "enough_games": true,
    "model_margin": 9.1,
    "model_spread": -9.1,
@@ -4749,11 +4749,11 @@
    "away_rest": 4.3,
    "spread_play": {
     "side": "away",
-    "edge": 3.4,
+    "edge": 2.4,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 3.4 (needs 10+)",
+    "why_not": "edge 2.4 (needs 10+)",
     "grade": "B",
     "move": 0
    },
@@ -4769,28 +4769,7 @@
    }
   }
  ],
- "spreads": [
-  {
-   "market": "spread",
-   "home": "Abilene Christian Wildcats",
-   "away": "Pepperdine Waves",
-   "home_cbbd": "Abilene Christian",
-   "away_cbbd": "Pepperdine",
-   "kickoff": "2026-12-02T01:00:00Z",
-   "side": "home",
-   "line": 5.5,
-   "model": -5.2,
-   "edge": 10.7,
-   "tier": "10+",
-   "tier_pts": 2,
-   "official": true,
-   "why_not": "",
-   "grade": "A",
-   "move": 0,
-   "cover_prob": 0.814,
-   "new": true
-  }
- ],
+ "spreads": [],
  "totals": [
   {
    "market": "total",
@@ -4800,16 +4779,16 @@
    "away_cbbd": "Northern Iowa",
    "kickoff": "2026-12-02T01:00:00Z",
    "side": "under",
-   "line": 158.5,
+   "line": 159.5,
    "model": 151.4,
-   "edge": 7.1,
+   "edge": 8.1,
    "tier": "5-10",
    "tier_pts": 1,
    "official": true,
    "why_not": "",
    "grade": "B",
-   "move": 0,
-   "new": true
+   "move": -1,
+   "new": false
   },
   {
    "market": "total",
@@ -4828,7 +4807,7 @@
    "why_not": "",
    "grade": "B",
    "move": 0,
-   "new": true
+   "new": false
   },
   {
    "market": "total",
@@ -4847,7 +4826,7 @@
    "why_not": "",
    "grade": "B",
    "move": 0,
-   "new": true
+   "new": false
   },
   {
    "market": "total",
@@ -4866,7 +4845,7 @@
    "why_not": "",
    "grade": "B",
    "move": 0,
-   "new": true
+   "new": false
   },
   {
    "market": "total",
@@ -4877,15 +4856,15 @@
    "kickoff": "2026-12-02T02:00:00Z",
    "side": "under",
    "line": 160.5,
-   "model": 155.3,
-   "edge": 5.2,
+   "model": 155.1,
+   "edge": 5.4,
    "tier": "5-10",
    "tier_pts": 1,
    "official": true,
    "why_not": "",
    "grade": "B",
    "move": 0,
-   "new": true
+   "new": false
   },
   {
    "market": "total",
@@ -4904,7 +4883,7 @@
    "why_not": "",
    "grade": "B",
    "move": 0,
-   "new": true
+   "new": false
   }
  ],
  "props": [
@@ -4939,7 +4918,7 @@
    "avg": 6.4,
    "games": 8,
    "book": "fanduel",
-   "new": true
+   "new": false
   },
   {
    "market": "prop",
@@ -4970,6 +4949,39 @@
    "hit_prob": 0.735,
    "minutes": 29.7,
    "avg": 12.9,
+   "games": 7,
+   "book": "fanduel",
+   "new": false
+  },
+  {
+   "market": "prop",
+   "home": "North Carolina Tar Heels",
+   "away": "Arkansas Razorbacks",
+   "home_cbbd": "North Carolina",
+   "away_cbbd": "Arkansas",
+   "kickoff": "2026-12-02T00:30:00Z",
+   "side": "under",
+   "line": 18.5,
+   "player": "Terrence Brown",
+   "prop_market": "Points",
+   "athleteId": 3062,
+   "model": 16.0,
+   "price": -122,
+   "edge": 26.2,
+   "tier": "20-30",
+   "tier_pts": 1,
+   "official": true,
+   "why_not": "",
+   "grade": "B",
+   "cap": "Points props capped at B",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "North Carolina",
+   "opponent": "Arkansas",
+   "hit_prob": 0.693,
+   "minutes": 26.7,
+   "avg": 15.9,
    "games": 7,
    "book": "fanduel",
    "new": true
@@ -5005,6 +5017,39 @@
    "avg": 8.3,
    "games": 7,
    "book": "fanduel",
+   "new": false
+  },
+  {
+   "market": "prop",
+   "home": "North Carolina Tar Heels",
+   "away": "Arkansas Razorbacks",
+   "home_cbbd": "North Carolina",
+   "away_cbbd": "Arkansas",
+   "kickoff": "2026-12-02T00:30:00Z",
+   "side": "under",
+   "line": 15.5,
+   "player": "Jordan Smith Jr.",
+   "prop_market": "Points",
+   "athleteId": 223197,
+   "model": 13.7,
+   "price": -104,
+   "edge": 25.5,
+   "tier": "20-30",
+   "tier_pts": 1,
+   "official": true,
+   "why_not": "",
+   "grade": "B",
+   "cap": "Points props capped at B",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Arkansas",
+   "opponent": "North Carolina",
+   "hit_prob": 0.64,
+   "minutes": 30.2,
+   "avg": 15.6,
+   "games": 6,
+   "book": "fanduel",
    "new": true
   },
   {
@@ -5038,7 +5083,7 @@
    "avg": 16.2,
    "games": 8,
    "book": "fanduel",
-   "new": true
+   "new": false
   },
   {
    "market": "prop",
@@ -5070,6 +5115,39 @@
    "minutes": 28.1,
    "avg": 9.7,
    "games": 8,
+   "book": "fanduel",
+   "new": false
+  },
+  {
+   "market": "prop",
+   "home": "North Carolina Tar Heels",
+   "away": "Arkansas Razorbacks",
+   "home_cbbd": "North Carolina",
+   "away_cbbd": "Arkansas",
+   "kickoff": "2026-12-02T00:30:00Z",
+   "side": "under",
+   "line": 6.5,
+   "player": "Billy Richmond III",
+   "prop_market": "Rebounds",
+   "athleteId": 7825,
+   "model": 5.5,
+   "price": -132,
+   "edge": 19.1,
+   "tier": "10-20",
+   "tier_pts": 0,
+   "official": true,
+   "why_not": "",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Arkansas",
+   "opponent": "North Carolina",
+   "hit_prob": 0.678,
+   "minutes": 32.0,
+   "avg": 6.2,
+   "games": 7,
    "book": "fanduel",
    "new": true
   },
@@ -5104,7 +5182,7 @@
    "avg": 19.7,
    "games": 8,
    "book": "fanduel",
-   "new": true
+   "new": false
   },
   {
    "market": "prop",
@@ -5135,6 +5213,39 @@
    "hit_prob": 0.656,
    "minutes": 25.9,
    "avg": 9.4,
+   "games": 7,
+   "book": "fanduel",
+   "new": false
+  },
+  {
+   "market": "prop",
+   "home": "North Carolina Tar Heels",
+   "away": "Arkansas Razorbacks",
+   "home_cbbd": "North Carolina",
+   "away_cbbd": "Arkansas",
+   "kickoff": "2026-12-02T00:30:00Z",
+   "side": "under",
+   "line": 15.5,
+   "player": "Billy Richmond III",
+   "prop_market": "Points",
+   "athleteId": 7825,
+   "model": 13.5,
+   "price": -128,
+   "edge": 16.0,
+   "tier": "10-20",
+   "tier_pts": 0,
+   "official": true,
+   "why_not": "",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Arkansas",
+   "opponent": "North Carolina",
+   "hit_prob": 0.651,
+   "minutes": 32.0,
+   "avg": 15.9,
    "games": 7,
    "book": "fanduel",
    "new": true
@@ -5170,7 +5281,7 @@
    "avg": 12.0,
    "games": 8,
    "book": "fanduel",
-   "new": true
+   "new": false
   },
   {
    "market": "prop",
@@ -5203,7 +5314,7 @@
    "avg": 17.5,
    "games": 8,
    "book": "fanduel",
-   "new": true
+   "new": false
   },
   {
    "market": "prop",
@@ -5236,7 +5347,7 @@
    "avg": 21.7,
    "games": 8,
    "book": "fanduel",
-   "new": true
+   "new": false
   },
   {
    "market": "prop",
@@ -5269,7 +5380,7 @@
    "avg": 8.2,
    "games": 8,
    "book": "fanduel",
-   "new": true
+   "new": false
   },
   {
    "market": "prop",
@@ -5302,7 +5413,7 @@
    "avg": 13.0,
    "games": 8,
    "book": "fanduel",
-   "new": true
+   "new": false
   },
   {
    "market": "prop",
@@ -5335,7 +5446,7 @@
    "avg": 19.7,
    "games": 7,
    "book": "fanduel",
-   "new": true
+   "new": false
   },
   {
    "market": "prop",
@@ -5368,7 +5479,7 @@
    "avg": 8.2,
    "games": 8,
    "book": "fanduel",
-   "new": true
+   "new": false
   },
   {
    "market": "prop",
@@ -5401,7 +5512,7 @@
    "avg": 16.0,
    "games": 8,
    "book": "fanduel",
-   "new": true
+   "new": false
   },
   {
    "market": "prop",
@@ -5434,7 +5545,7 @@
    "avg": 9.0,
    "games": 8,
    "book": "fanduel",
-   "new": true
+   "new": false
   },
   {
    "market": "prop",
@@ -5467,7 +5578,7 @@
    "avg": 13.7,
    "games": 8,
    "book": "fanduel",
-   "new": true
+   "new": false
   },
   {
    "market": "prop",
@@ -5500,7 +5611,7 @@
    "avg": 11.3,
    "games": 8,
    "book": "fanduel",
-   "new": true
+   "new": false
   },
   {
    "market": "prop",
@@ -6012,6 +6123,38 @@
    "minutes": 31.2,
    "avg": 14.0,
    "games": 8,
+   "book": "fanduel"
+  },
+  {
+   "market": "prop",
+   "home": "North Carolina Tar Heels",
+   "away": "Arkansas Razorbacks",
+   "home_cbbd": "North Carolina",
+   "away_cbbd": "Arkansas",
+   "kickoff": "2026-12-02T00:30:00Z",
+   "side": "over",
+   "line": 11.5,
+   "player": "Matt Able",
+   "prop_market": "Points",
+   "athleteId": 200773,
+   "model": 11.4,
+   "price": 102,
+   "edge": -0.8,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "North Carolina",
+   "opponent": "Arkansas",
+   "hit_prob": 0.491,
+   "minutes": 27.1,
+   "avg": 12.3,
+   "games": 7,
    "book": "fanduel"
   },
   {
@@ -16893,17 +17036,17 @@
   }
  },
  "prop_lab": {
-  "generated_at": "2026-12-01T06:18:36.200747+00:00",
-  "rows": 2681,
-  "props_seen": 1853,
+  "generated_at": "2026-12-01T10:25:05.322077+00:00",
+  "rows": 2725,
+  "props_seen": 1858,
   "at_tip": {
    "all": {
     "n": 1799,
-    "w": 1006,
-    "l": 793,
+    "w": 1005,
+    "l": 794,
     "hit": 0.559,
-    "units": 69.0,
-    "roi": 3.8
+    "units": 67.2,
+    "roi": 3.7
    },
    "official": {
     "n": 685,
@@ -16962,11 +17105,11 @@
     {
      "label": "40%+",
      "n": 79,
-     "w": 49,
-     "l": 30,
-     "hit": 0.62,
-     "units": 17.3,
-     "roi": 21.9
+     "w": 48,
+     "l": 31,
+     "hit": 0.608,
+     "units": 15.5,
+     "roi": 19.7
     }
    ],
    "by_side": {
@@ -16980,11 +17123,11 @@
     },
     "under": {
      "n": 982,
-     "w": 576,
-     "l": 406,
-     "hit": 0.587,
-     "units": 62.5,
-     "roi": 6.4
+     "w": 575,
+     "l": 407,
+     "hit": 0.586,
+     "units": 60.7,
+     "roi": 6.2
     }
    },
    "by_stat": {
@@ -16998,11 +17141,11 @@
     },
     "Points": {
      "n": 549,
-     "w": 308,
-     "l": 241,
-     "hit": 0.561,
-     "units": 25.0,
-     "roi": 4.6
+     "w": 307,
+     "l": 242,
+     "hit": 0.559,
+     "units": 23.2,
+     "roi": 4.2
     },
     "Rebounds": {
      "n": 487,
@@ -17051,11 +17194,11 @@
   "first_seen": {
    "all": {
     "n": 1799,
-    "w": 1002,
-    "l": 797,
-    "hit": 0.557,
-    "units": 67.6,
-    "roi": 3.8
+    "w": 1003,
+    "l": 796,
+    "hit": 0.558,
+    "units": 69.4,
+    "roi": 3.9
    },
    "official": {
     "n": 687,
@@ -17114,11 +17257,11 @@
     {
      "label": "40%+",
      "n": 85,
-     "w": 53,
-     "l": 32,
-     "hit": 0.624,
-     "units": 19.3,
-     "roi": 22.7
+     "w": 54,
+     "l": 31,
+     "hit": 0.635,
+     "units": 21.0,
+     "roi": 24.7
     }
    ],
    "by_side": {
@@ -17132,11 +17275,11 @@
     },
     "under": {
      "n": 992,
-     "w": 580,
-     "l": 412,
-     "hit": 0.585,
-     "units": 61.8,
-     "roi": 6.2
+     "w": 581,
+     "l": 411,
+     "hit": 0.586,
+     "units": 63.6,
+     "roi": 6.4
     }
    },
    "by_stat": {
@@ -17150,11 +17293,11 @@
     },
     "Points": {
      "n": 549,
-     "w": 305,
-     "l": 244,
-     "hit": 0.556,
-     "units": 20.3,
-     "roi": 3.7
+     "w": 306,
+     "l": 243,
+     "hit": 0.557,
+     "units": 22.0,
+     "roi": 4.0
     },
     "Rebounds": {
      "n": 487,
