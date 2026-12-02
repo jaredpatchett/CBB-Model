@@ -2641,86 +2641,101 @@ run_at,kickoff,home,away,home_cbbd,away_cbbd,player,athleteId,prop_market,line,o
 2026-11-29T22:39:30.084769+00:00,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,Washington,Norfolk State,LeJuan Watts,7323,Rebounds,6.5,109,-141.0,betonlineag,5.7,0.367,under,8.3,7,average D,0,B,11.0,L
 2026-11-29T22:39:30.084769+00:00,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,Washington,Norfolk State,LeJuan Watts,7323,Threes,0.5,112,-145.0,betonlineag,0.5,0.485,over,2.8,7,average D,0,B,0.0,L
 2026-11-29T22:39:30.084769+00:00,2026-11-30T00:30:00Z,Washington Huskies,Norfolk St Spartans,Washington,Norfolk State,Nikola Dzepina,216575,Threes,2.5,100,-130.0,betonlineag,2.1,0.332,under,18.2,7,average D,1,B,2.0,W
-2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Sebastian Rancik,6706,Points,17.5,-128,-102.0,fanduel,16.6,0.428,under,13.4,8,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Anthony Robinson II,5496,Points,11.5,-114,-114.0,fanduel,10.7,0.434,under,6.2,7,tough D,0,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Terrence Hill Jr.,3488,Points,15.5,-110,-118.0,fanduel,14.3,0.406,under,9.8,8,tough D,0,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Dai Dai Ames,8196,Points,13.5,-110,-118.0,fanduel,12.1,0.389,under,12.8,8,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Juke Harris,5773,Points,11.5,-114,-114.0,fanduel,10.4,0.411,under,10.5,8,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Sebastian Rancik,6706,Rebounds,5.5,128,-172.0,fanduel,5.0,0.421,over,-4.1,8,tough D,0,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Juke Harris,5773,Rebounds,5.5,128,-172.0,fanduel,5.9,0.576,over,31.4,8,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,DeWayne Brown II,202447,Rebounds,7.5,-130,-102.0,fanduel,8.5,0.679,over,20.1,8,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Seth Trimble,238,Points,18.5,-102,-128.0,fanduel,16.9,0.373,under,11.8,7,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Jackson Shelstad,7242,Points,12.5,102,-132.0,fanduel,13.6,0.589,over,19.0,8,tough D,1,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Adrian Wooley,7518,Points,12.5,-130,100.0,fanduel,13.3,0.562,over,-0.6,8,tough D,0,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Flory Bidunga,53,Points,12.5,-108,-120.0,fanduel,11.8,0.442,under,2.3,8,tough D,0,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Karter Knox,7826,Points,15.5,-102,-128.0,fanduel,14.0,0.379,under,10.6,8,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Matas Vokietaitis,3922,Points,18.5,-114,-114.0,fanduel,16.9,0.374,under,17.6,8,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Isaiah Johnson,198733,Points,17.5,-102,-128.0,fanduel,14.9,0.304,under,23.9,8,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,David Punch,5674,Points,10.5,100,-130.0,fanduel,10.9,0.529,over,5.8,8,tough D,0,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Flory Bidunga,53,Rebounds,7.5,-122,-108.0,fanduel,7.8,0.558,over,1.5,8,tough D,0,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Matas Vokietaitis,3922,Rebounds,8.5,112,-148.0,fanduel,7.5,0.324,under,13.3,8,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Alex Condon,496,Assists,4.5,134,-180.0,fanduel,4.3,0.451,over,5.5,8,tough D,0,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Dame Sarr,198985,Points,10.5,100,-130.0,fanduel,8.5,0.344,under,16.1,7,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,John Blackwell,5418,Points,15.5,-102,-128.0,fanduel,12.3,0.265,under,31.0,7,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Patrick Ngongba II,216,Points,13.5,-104,-125.0,fanduel,14.2,0.555,over,8.8,7,tough D,0,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Joaquim Boumtje Boumtje,224079,Points,10.5,-130,100.0,fanduel,11.2,0.556,over,-1.6,7,tough D,0,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Rueben Chinyelu,497,Points,9.5,-114,-114.0,fanduel,11.1,0.625,over,17.3,8,tough D,1,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Alex Condon,496,Points,12.5,-130,100.0,fanduel,12.8,0.527,under,-5.4,8,tough D,0,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Thomas Haugh,502,Points,17.5,-102,-128.0,fanduel,15.7,0.357,under,14.5,8,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Urban Klavzar,507,Points,11.5,-125,-104.0,fanduel,12.0,0.536,over,-3.4,8,tough D,0,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Denzel Aberdeen,503,Points,12.5,-108,-120.0,fanduel,12.4,0.495,over,-4.7,8,tough D,0,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Patrick Ngongba II,216,Rebounds,6.5,-106,-125.0,fanduel,7.4,0.649,over,26.2,7,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Rueben Chinyelu,497,Rebounds,8.5,104,-138.0,fanduel,7.7,0.353,under,11.5,8,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Alex Condon,496,Rebounds,7.5,100,-132.0,fanduel,7.6,0.526,over,5.2,8,tough D,0,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Thomas Haugh,502,Rebounds,6.5,-106,-125.0,fanduel,6.0,0.408,under,6.6,8,tough D,0,B,,
+2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Sebastian Rancik,6706,Points,17.5,-128,-102.0,fanduel,16.6,0.428,under,13.4,8,tough D,1,B,14.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Anthony Robinson II,5496,Points,11.5,-114,-114.0,fanduel,10.7,0.434,under,6.2,7,tough D,0,B,20.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Terrence Hill Jr.,3488,Points,15.5,-110,-118.0,fanduel,14.3,0.406,under,9.8,8,tough D,0,B,9.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Dai Dai Ames,8196,Points,13.5,-110,-118.0,fanduel,12.1,0.389,under,12.8,8,tough D,1,B,10.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Juke Harris,5773,Points,11.5,-114,-114.0,fanduel,10.4,0.411,under,10.5,8,tough D,1,B,16.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Sebastian Rancik,6706,Rebounds,5.5,128,-172.0,fanduel,5.0,0.421,over,-4.1,8,tough D,0,C,6.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Juke Harris,5773,Rebounds,5.5,128,-172.0,fanduel,5.9,0.576,over,31.4,8,tough D,1,B,5.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,DeWayne Brown II,202447,Rebounds,7.5,-130,-102.0,fanduel,8.5,0.679,over,20.1,8,tough D,1,B,11.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Seth Trimble,238,Points,18.5,-102,-128.0,fanduel,16.9,0.373,under,11.8,7,tough D,1,B,7.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Jackson Shelstad,7242,Points,12.5,102,-132.0,fanduel,13.6,0.589,over,19.0,8,tough D,1,C,8.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Adrian Wooley,7518,Points,12.5,-130,100.0,fanduel,13.3,0.562,over,-0.6,8,tough D,0,C,17.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Flory Bidunga,53,Points,12.5,-108,-120.0,fanduel,11.8,0.442,under,2.3,8,tough D,0,B,12.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Karter Knox,7826,Points,15.5,-102,-128.0,fanduel,14.0,0.379,under,10.6,8,tough D,1,B,10.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Matas Vokietaitis,3922,Points,18.5,-114,-114.0,fanduel,16.9,0.374,under,17.6,8,tough D,1,B,15.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Isaiah Johnson,198733,Points,17.5,-102,-128.0,fanduel,14.9,0.304,under,23.9,8,tough D,1,B,18.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,David Punch,5674,Points,10.5,100,-130.0,fanduel,10.9,0.529,over,5.8,8,tough D,0,C,13.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Flory Bidunga,53,Rebounds,7.5,-122,-108.0,fanduel,7.8,0.558,over,1.5,8,tough D,0,C,5.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Matas Vokietaitis,3922,Rebounds,8.5,112,-148.0,fanduel,7.5,0.324,under,13.3,8,tough D,1,B,16.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Alex Condon,496,Assists,4.5,134,-180.0,fanduel,4.3,0.451,over,5.5,8,tough D,0,C,3.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Dame Sarr,198985,Points,10.5,100,-130.0,fanduel,8.5,0.344,under,16.1,7,tough D,1,B,10.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,John Blackwell,5418,Points,15.5,-102,-128.0,fanduel,12.3,0.265,under,31.0,7,tough D,1,B,11.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Patrick Ngongba II,216,Points,13.5,-104,-125.0,fanduel,14.2,0.555,over,8.8,7,tough D,0,C,18.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Joaquim Boumtje Boumtje,224079,Points,10.5,-130,100.0,fanduel,11.2,0.556,over,-1.6,7,tough D,0,C,3.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Rueben Chinyelu,497,Points,9.5,-114,-114.0,fanduel,11.1,0.625,over,17.3,8,tough D,1,C,16.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Alex Condon,496,Points,12.5,-130,100.0,fanduel,12.8,0.527,under,-5.4,8,tough D,0,B,13.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Thomas Haugh,502,Points,17.5,-102,-128.0,fanduel,15.7,0.357,under,14.5,8,tough D,1,B,6.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Urban Klavzar,507,Points,11.5,-125,-104.0,fanduel,12.0,0.536,over,-3.4,8,tough D,0,C,4.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Denzel Aberdeen,503,Points,12.5,-108,-120.0,fanduel,12.4,0.495,over,-4.7,8,tough D,0,C,7.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Patrick Ngongba II,216,Rebounds,6.5,-106,-125.0,fanduel,7.4,0.649,over,26.2,7,tough D,1,B,5.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Rueben Chinyelu,497,Rebounds,8.5,104,-138.0,fanduel,7.7,0.353,under,11.5,8,tough D,1,B,15.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Alex Condon,496,Rebounds,7.5,100,-132.0,fanduel,7.6,0.526,over,5.2,8,tough D,0,C,10.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Thomas Haugh,502,Rebounds,6.5,-106,-125.0,fanduel,6.0,0.408,under,6.6,8,tough D,0,B,6.0,W
 2026-12-01T06:17:07.987291+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Jasper Johnson,199961,Points,12.5,-114,-114.0,fanduel,11.5,0.418,under,9.3,7,tough D,0,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Andrew Meadow,8352,Points,11.5,100,-130.0,fanduel,11.2,0.475,over,-5.0,7,tough D,0,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Eric Dailey Jr.,530,Points,12.5,-108,-120.0,fanduel,12.7,0.517,over,-0.5,8,tough D,0,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Jaylen Petty,202578,Points,12.5,100,-130.0,fanduel,12.5,0.5,under,-11.6,7,tough D,0,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Fred Payne,5746,Points,11.5,-130,100.0,fanduel,12.5,0.578,over,2.2,7,tough D,0,C,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Trent Perry,536,Points,14.5,-102,-128.0,fanduel,12.6,0.356,under,14.7,8,tough D,1,B,,
-2026-12-01T06:17:07.987291+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Nikola Kusturica,233062,Points,11.5,-114,-114.0,fanduel,12.1,0.548,over,2.8,8,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Sebastian Rancik,6706,Points,17.5,-128,-102.0,fanduel,16.6,0.428,under,13.4,8,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Anthony Robinson II,5496,Points,11.5,-114,-114.0,fanduel,10.7,0.434,under,6.2,7,tough D,0,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Terrence Hill Jr.,3488,Points,15.5,-110,-118.0,fanduel,14.3,0.406,under,9.8,8,tough D,0,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Dai Dai Ames,8196,Points,13.5,-110,-118.0,fanduel,12.1,0.389,under,12.8,8,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Juke Harris,5773,Points,11.5,-114,-114.0,fanduel,10.4,0.411,under,10.5,8,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Sebastian Rancik,6706,Rebounds,5.5,128,-172.0,fanduel,5.0,0.421,over,-4.1,8,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Juke Harris,5773,Rebounds,5.5,128,-172.0,fanduel,5.9,0.576,over,31.4,8,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,DeWayne Brown II,202447,Rebounds,7.5,-130,-102.0,fanduel,8.5,0.679,over,20.1,8,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T00:30:00Z,North Carolina Tar Heels,Arkansas Razorbacks,North Carolina,Arkansas,Matt Able,200773,Points,11.5,102,-132.0,fanduel,11.4,0.491,over,-0.8,7,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T00:30:00Z,North Carolina Tar Heels,Arkansas Razorbacks,North Carolina,Arkansas,Terrence Brown,3062,Points,18.5,-106,-122.0,fanduel,16.0,0.307,under,26.2,7,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T00:30:00Z,North Carolina Tar Heels,Arkansas Razorbacks,North Carolina,Arkansas,Jordan Smith Jr.,223197,Points,15.5,-125,-104.0,fanduel,13.7,0.36,under,25.5,6,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T00:30:00Z,North Carolina Tar Heels,Arkansas Razorbacks,North Carolina,Arkansas,Billy Richmond III,7825,Points,15.5,-102,-128.0,fanduel,13.5,0.349,under,16.0,7,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T00:30:00Z,North Carolina Tar Heels,Arkansas Razorbacks,North Carolina,Arkansas,Billy Richmond III,7825,Rebounds,6.5,100,-132.0,fanduel,5.5,0.322,under,19.1,7,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Seth Trimble,238,Points,18.5,-102,-128.0,fanduel,16.9,0.373,under,11.8,7,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Jackson Shelstad,7242,Points,12.5,102,-132.0,fanduel,13.6,0.589,over,19.0,8,tough D,1,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Adrian Wooley,7518,Points,12.5,-130,100.0,fanduel,13.3,0.562,over,-0.6,8,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Flory Bidunga,53,Points,12.5,-108,-120.0,fanduel,11.8,0.442,under,2.3,8,tough D,0,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Karter Knox,7826,Points,15.5,-102,-128.0,fanduel,14.0,0.379,under,10.6,8,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Matas Vokietaitis,3922,Points,18.5,-114,-114.0,fanduel,16.9,0.374,under,17.6,8,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Isaiah Johnson,198733,Points,17.5,-102,-128.0,fanduel,14.9,0.304,under,23.9,8,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,David Punch,5674,Points,10.5,100,-130.0,fanduel,10.9,0.529,over,5.8,8,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Flory Bidunga,53,Rebounds,7.5,-122,-108.0,fanduel,7.8,0.558,over,1.5,8,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Matas Vokietaitis,3922,Rebounds,8.5,112,-148.0,fanduel,7.5,0.324,under,13.3,8,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Alex Condon,496,Assists,4.5,134,-180.0,fanduel,4.3,0.451,over,5.5,8,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Dame Sarr,198985,Points,10.5,100,-130.0,fanduel,8.5,0.344,under,16.1,7,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,John Blackwell,5418,Points,15.5,-102,-128.0,fanduel,12.3,0.265,under,31.0,7,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Patrick Ngongba II,216,Points,13.5,-104,-125.0,fanduel,14.2,0.555,over,8.8,7,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Joaquim Boumtje Boumtje,224079,Points,10.5,-130,100.0,fanduel,11.2,0.556,over,-1.6,7,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Rueben Chinyelu,497,Points,9.5,-114,-114.0,fanduel,11.1,0.625,over,17.3,8,tough D,1,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Alex Condon,496,Points,12.5,-130,100.0,fanduel,12.8,0.527,under,-5.4,8,tough D,0,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Thomas Haugh,502,Points,17.5,-102,-128.0,fanduel,15.7,0.357,under,14.5,8,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Urban Klavzar,507,Points,11.5,-125,-104.0,fanduel,12.0,0.536,over,-3.4,8,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Denzel Aberdeen,503,Points,12.5,-108,-120.0,fanduel,12.4,0.495,over,-4.7,8,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Patrick Ngongba II,216,Rebounds,6.5,-106,-125.0,fanduel,7.4,0.649,over,26.2,7,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Rueben Chinyelu,497,Rebounds,8.5,104,-138.0,fanduel,7.7,0.353,under,11.5,8,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Alex Condon,496,Rebounds,7.5,100,-132.0,fanduel,7.6,0.526,over,5.2,8,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Thomas Haugh,502,Rebounds,6.5,-106,-125.0,fanduel,6.0,0.408,under,6.6,8,tough D,0,B,,
+2026-12-01T06:17:07.987291+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Andrew Meadow,8352,Points,11.5,100,-130.0,fanduel,11.2,0.475,over,-5.0,7,tough D,0,C,13.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Eric Dailey Jr.,530,Points,12.5,-108,-120.0,fanduel,12.7,0.517,over,-0.5,8,tough D,0,C,8.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Jaylen Petty,202578,Points,12.5,100,-130.0,fanduel,12.5,0.5,under,-11.6,7,tough D,0,B,13.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Fred Payne,5746,Points,11.5,-130,100.0,fanduel,12.5,0.578,over,2.2,7,tough D,0,C,10.0,L
+2026-12-01T06:17:07.987291+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Trent Perry,536,Points,14.5,-102,-128.0,fanduel,12.6,0.356,under,14.7,8,tough D,1,B,14.0,W
+2026-12-01T06:17:07.987291+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Nikola Kusturica,233062,Points,11.5,-114,-114.0,fanduel,12.1,0.548,over,2.8,8,tough D,0,C,6.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Sebastian Rancik,6706,Points,17.5,-128,-102.0,fanduel,16.6,0.428,under,13.4,8,tough D,1,B,14.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Anthony Robinson II,5496,Points,11.5,-114,-114.0,fanduel,10.7,0.434,under,6.2,7,tough D,0,B,20.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Terrence Hill Jr.,3488,Points,15.5,-110,-118.0,fanduel,14.3,0.406,under,9.8,8,tough D,0,B,9.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Dai Dai Ames,8196,Points,13.5,-110,-118.0,fanduel,12.1,0.389,under,12.8,8,tough D,1,B,10.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Juke Harris,5773,Points,11.5,-114,-114.0,fanduel,10.4,0.411,under,10.5,8,tough D,1,B,16.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Sebastian Rancik,6706,Rebounds,5.5,128,-172.0,fanduel,5.0,0.421,over,-4.1,8,tough D,0,C,6.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,Juke Harris,5773,Rebounds,5.5,128,-172.0,fanduel,5.9,0.576,over,31.4,8,tough D,1,B,5.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T00:00:00Z,Tennessee Volunteers,Florida St Seminoles,Tennessee,Florida State,DeWayne Brown II,202447,Rebounds,7.5,-130,-102.0,fanduel,8.5,0.679,over,20.1,8,tough D,1,B,11.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T00:30:00Z,North Carolina Tar Heels,Arkansas Razorbacks,North Carolina,Arkansas,Matt Able,200773,Points,11.5,102,-132.0,fanduel,11.4,0.491,over,-0.8,7,tough D,0,C,13.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T00:30:00Z,North Carolina Tar Heels,Arkansas Razorbacks,North Carolina,Arkansas,Terrence Brown,3062,Points,18.5,-106,-122.0,fanduel,16.0,0.307,under,26.2,7,tough D,1,B,17.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T00:30:00Z,North Carolina Tar Heels,Arkansas Razorbacks,North Carolina,Arkansas,Jordan Smith Jr.,223197,Points,15.5,-125,-104.0,fanduel,13.7,0.36,under,25.5,6,tough D,1,B,16.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T00:30:00Z,North Carolina Tar Heels,Arkansas Razorbacks,North Carolina,Arkansas,Billy Richmond III,7825,Points,15.5,-102,-128.0,fanduel,13.5,0.349,under,16.0,7,tough D,1,B,20.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T00:30:00Z,North Carolina Tar Heels,Arkansas Razorbacks,North Carolina,Arkansas,Billy Richmond III,7825,Rebounds,6.5,100,-132.0,fanduel,5.5,0.322,under,19.1,7,tough D,1,B,6.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Seth Trimble,238,Points,18.5,-102,-128.0,fanduel,16.9,0.373,under,11.8,7,tough D,1,B,7.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Jackson Shelstad,7242,Points,12.5,102,-132.0,fanduel,13.6,0.589,over,19.0,8,tough D,1,C,8.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Adrian Wooley,7518,Points,12.5,-130,100.0,fanduel,13.3,0.562,over,-0.6,8,tough D,0,C,17.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Flory Bidunga,53,Points,12.5,-108,-120.0,fanduel,11.8,0.442,under,2.3,8,tough D,0,B,12.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Karter Knox,7826,Points,15.5,-102,-128.0,fanduel,14.0,0.379,under,10.6,8,tough D,1,B,10.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Matas Vokietaitis,3922,Points,18.5,-114,-114.0,fanduel,16.9,0.374,under,17.6,8,tough D,1,B,15.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Isaiah Johnson,198733,Points,17.5,-102,-128.0,fanduel,14.9,0.304,under,23.9,8,tough D,1,B,18.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,David Punch,5674,Points,10.5,100,-130.0,fanduel,10.9,0.529,over,5.8,8,tough D,0,C,13.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Flory Bidunga,53,Rebounds,7.5,-122,-108.0,fanduel,7.8,0.558,over,1.5,8,tough D,0,C,5.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:00:00Z,Louisville Cardinals,Texas Longhorns,Louisville,Texas,Matas Vokietaitis,3922,Rebounds,8.5,112,-148.0,fanduel,7.5,0.324,under,13.3,8,tough D,1,B,16.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Alex Condon,496,Assists,4.5,134,-180.0,fanduel,4.3,0.451,over,5.5,8,tough D,0,C,3.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Dame Sarr,198985,Points,10.5,100,-130.0,fanduel,8.5,0.344,under,16.1,7,tough D,1,B,10.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,John Blackwell,5418,Points,15.5,-102,-128.0,fanduel,12.3,0.265,under,31.0,7,tough D,1,B,11.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Patrick Ngongba II,216,Points,13.5,-104,-125.0,fanduel,14.2,0.555,over,8.8,7,tough D,0,C,18.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Joaquim Boumtje Boumtje,224079,Points,10.5,-130,100.0,fanduel,11.2,0.556,over,-1.6,7,tough D,0,C,3.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Rueben Chinyelu,497,Points,9.5,-114,-114.0,fanduel,11.1,0.625,over,17.3,8,tough D,1,C,16.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Alex Condon,496,Points,12.5,-130,100.0,fanduel,12.8,0.527,under,-5.4,8,tough D,0,B,13.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Thomas Haugh,502,Points,17.5,-102,-128.0,fanduel,15.7,0.357,under,14.5,8,tough D,1,B,6.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Urban Klavzar,507,Points,11.5,-125,-104.0,fanduel,12.0,0.536,over,-3.4,8,tough D,0,C,4.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Denzel Aberdeen,503,Points,12.5,-108,-120.0,fanduel,12.4,0.495,over,-4.7,8,tough D,0,C,7.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Patrick Ngongba II,216,Rebounds,6.5,-106,-125.0,fanduel,7.4,0.649,over,26.2,7,tough D,1,B,5.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Rueben Chinyelu,497,Rebounds,8.5,104,-138.0,fanduel,7.7,0.353,under,11.5,8,tough D,1,B,15.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Alex Condon,496,Rebounds,7.5,100,-132.0,fanduel,7.6,0.526,over,5.2,8,tough D,0,C,10.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T02:30:00Z,Florida Gators,Duke Blue Devils,Florida,Duke,Thomas Haugh,502,Rebounds,6.5,-106,-125.0,fanduel,6.0,0.408,under,6.6,8,tough D,0,B,6.0,W
 2026-12-01T10:23:54.387150+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Jasper Johnson,199961,Points,12.5,-114,-114.0,fanduel,11.5,0.418,under,9.3,7,tough D,0,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Andrew Meadow,8352,Points,11.5,100,-130.0,fanduel,11.2,0.475,over,-5.0,7,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Eric Dailey Jr.,530,Points,12.5,-108,-120.0,fanduel,12.7,0.517,over,-0.5,8,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Jaylen Petty,202578,Points,12.5,100,-130.0,fanduel,12.5,0.5,under,-11.6,7,tough D,0,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Fred Payne,5746,Points,11.5,-130,100.0,fanduel,12.5,0.578,over,2.2,7,tough D,0,C,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Trent Perry,536,Points,14.5,-102,-128.0,fanduel,12.6,0.356,under,14.7,8,tough D,1,B,,
-2026-12-01T10:23:54.387150+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Nikola Kusturica,233062,Points,11.5,-114,-114.0,fanduel,12.1,0.548,over,2.8,8,tough D,0,C,,
+2026-12-01T10:23:54.387150+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Andrew Meadow,8352,Points,11.5,100,-130.0,fanduel,11.2,0.475,over,-5.0,7,tough D,0,C,13.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Eric Dailey Jr.,530,Points,12.5,-108,-120.0,fanduel,12.7,0.517,over,-0.5,8,tough D,0,C,8.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Jaylen Petty,202578,Points,12.5,100,-130.0,fanduel,12.5,0.5,under,-11.6,7,tough D,0,B,13.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Fred Payne,5746,Points,11.5,-130,100.0,fanduel,12.5,0.578,over,2.2,7,tough D,0,C,10.0,L
+2026-12-01T10:23:54.387150+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Trent Perry,536,Points,14.5,-102,-128.0,fanduel,12.6,0.356,under,14.7,8,tough D,1,B,14.0,W
+2026-12-01T10:23:54.387150+00:00,2026-12-02T03:00:00Z,UCLA Bruins,Oregon Ducks,UCLA,Oregon,Nikola Kusturica,233062,Points,11.5,-114,-114.0,fanduel,12.1,0.548,over,2.8,8,tough D,0,C,6.0,L
+2026-12-02T13:33:47.854878+00:00,2026-12-02T23:30:00Z,Michigan St Spartans,Minnesota Golden Gophers,Michigan State,Minnesota,Jeremy Fears Jr.,2474,Assists,8.5,-132,-108.0,fanduel,8.2,0.422,under,11.3,7,tough D,1,B,,
+2026-12-02T13:33:47.854878+00:00,2026-12-02T23:30:00Z,Michigan St Spartans,Minnesota Golden Gophers,Michigan State,Minnesota,Jordan Scott,200529,Points,8.5,-120,-110.0,fanduel,9.4,0.569,over,4.2,6,tough D,0,C,,
+2026-12-02T13:33:47.854878+00:00,2026-12-02T23:30:00Z,Michigan St Spartans,Minnesota Golden Gophers,Michigan State,Minnesota,Jeremy Fears Jr.,2474,Points,16.5,-105,-125.0,fanduel,15.7,0.434,under,1.8,7,tough D,0,B,,
+2026-12-02T13:33:47.854878+00:00,2026-12-02T23:30:00Z,Michigan St Spartans,Minnesota Golden Gophers,Michigan State,Minnesota,Jordan Scott,200529,Rebounds,5.5,-108,-130.0,fanduel,5.4,0.478,under,-7.7,6,tough D,0,B,,
+2026-12-02T13:33:47.854878+00:00,2026-12-02T23:30:00Z,Michigan St Spartans,Minnesota Golden Gophers,Michigan State,Minnesota,Jeremy Fears Jr.,2474,Assists,9.5,-102,-132.0,williamhill_us,8.2,0.175,under,45.0,7,tough D,0,A,,
+2026-12-02T13:33:47.854878+00:00,2026-12-03T00:15:00Z,Virginia Cavaliers,Kentucky Wildcats,Virginia,Kentucky,Chance Mallory,203196,Assists,5.5,116,-164.0,fanduel,5.5,0.501,over,8.2,9,average D,0,B,,
+2026-12-02T13:33:47.854878+00:00,2026-12-03T00:15:00Z,Virginia Cavaliers,Kentucky Wildcats,Virginia,Kentucky,Thijs De Ridder,203190,Points,16.5,-115,-115.0,fanduel,15.6,0.425,under,7.4,9,average D,0,B,,
+2026-12-02T13:33:47.854878+00:00,2026-12-03T00:15:00Z,Virginia Cavaliers,Kentucky Wildcats,Virginia,Kentucky,Sam Lewis,2519,Points,15.5,-125,-105.0,fanduel,16.0,0.538,over,-3.2,9,average D,0,B,,
+2026-12-02T13:33:47.854878+00:00,2026-12-03T00:15:00Z,Virginia Cavaliers,Kentucky Wildcats,Virginia,Kentucky,Chance Mallory,203196,Points,11.5,-120,-110.0,fanduel,11.8,0.524,over,-3.8,9,average D,0,B,,
+2026-12-02T13:33:47.854878+00:00,2026-12-03T00:15:00Z,Virginia Cavaliers,Kentucky Wildcats,Virginia,Kentucky,Milan Momcilovic,149,Points,13.5,100,-130.0,fanduel,13.4,0.491,over,-1.8,7,tough D,0,C,,
+2026-12-02T13:33:47.854878+00:00,2026-12-03T00:15:00Z,Virginia Cavaliers,Kentucky Wildcats,Virginia,Kentucky,Malachi Moreno,199963,Points,12.5,-120,-110.0,fanduel,12.5,0.5,under,-4.5,6,tough D,0,B,,
+2026-12-02T13:33:47.854878+00:00,2026-12-03T00:15:00Z,Virginia Cavaliers,Kentucky Wildcats,Virginia,Kentucky,Thijs De Ridder,203190,Rebounds,7.5,-116,-122.0,fanduel,7.4,0.479,under,-5.2,9,average D,0,B,,
+2026-12-02T13:33:47.854878+00:00,2026-12-03T00:15:00Z,Virginia Cavaliers,Kentucky Wildcats,Virginia,Kentucky,Malachi Moreno,199963,Rebounds,7.5,-122,-116.0,fanduel,7.6,0.512,over,-6.9,6,tough D,0,C,,
+2026-12-02T13:33:47.854878+00:00,2026-12-03T00:15:00Z,Virginia Cavaliers,Kentucky Wildcats,Virginia,Kentucky,Sam Lewis,2519,Points,16.5,-109,-122.0,williamhill_us,16.0,0.459,under,-1.5,9,average D,0,B,,
+2026-12-02T13:33:47.854878+00:00,2026-12-03T00:15:00Z,Notre Dame Fighting Irish,Vanderbilt Commodores,Notre Dame,Vanderbilt,Tyler Tanner,4562,Points,18.5,-105,-125.0,fanduel,15.5,0.276,under,30.3,8,tough D,1,B,,
