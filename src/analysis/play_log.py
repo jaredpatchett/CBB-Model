@@ -90,42 +90,79 @@ def _units(result, price):
     return round(price / 100 if price > 0 else 100 / abs(price), 4)
 
 
-def grade_results(log, games: pd.DataFrame, players: pd.DataFrame = None):
+VOID_AFTER = pd.Timedelta(hours=18)   # a player missing from a final box this long after tip = did not play
+
+
+def _find_game(g, p, k):
+    """The finished game for a play. CBBD sometimes lists neutral-site games
+    with home/away the other way round from the odds feed, so both
+    orientations are tried; `flipped` says the scores need swapping."""
+    h, a = p.get("home_cbbd") or p["home"], p.get("away_cbbd") or p["away"]
+    near = g[(g._start - k).abs() < pd.Timedelta(days=1)]
+    m = near[(near.homeTeam == h) & (near.awayTeam == a)]
+    if len(m):
+        return m.iloc[0], False
+    m = near[(near.homeTeam == a) & (near.awayTeam == h)]
+    if len(m):
+        return m.iloc[0], True
+    return None, False
+
+
+def grade_results(log, games: pd.DataFrame, players: pd.DataFrame = None, now=None):
     """games: CBBD /games rows (homeTeam, awayTeam, homePoints, awayPoints,
-    startDate). players: flattened /games/players rows for props."""
+    startDate). players: flattened /games/players rows for props.
+    Results: W / L / P, V = void (player did not play, 0 units).
+    A play whose last entry before tip was no longer official is marked
+    dropped (never bet, never graded)."""
     if games is None or games.empty:
         return 0
+    now = now or pd.Timestamp.now(tz="UTC")
     g = games.dropna(subset=["homePoints", "awayPoints"]).copy()
     # CBBD lists games not played yet with a 0-0 score (not blank): only grade finished games
     g = g[(pd.to_numeric(g["homePoints"], errors="coerce") + pd.to_numeric(g["awayPoints"], errors="coerce")) > 0]
     if "status" in g.columns:
         g = g[~g["status"].astype(str).str.lower().isin(["scheduled", "in_progress", "inprogress", "live", "postponed", "canceled", "cancelled"])]
     g["_start"] = pd.to_datetime(g["startDate"], utc=True, errors="coerce")
+    have_box = players is not None and not players.empty
+    if have_box:
+        players = players.copy()
+        players["_start"] = pd.to_datetime(players["startDate"], utc=True, errors="coerce")
     n = 0
     for p in log.get("plays", {}).values():
-        if p.get("result"):
-            continue
-        f = _final(p)
-        if not f or not f[5]:
+        if p.get("result") or p.get("dropped"):
             continue
         k = pd.to_datetime(p["kickoff"], utc=True)
-        m = g[(g.homeTeam == p.get("home_cbbd", p["home"])) & (g.awayTeam == p.get("away_cbbd", p["away"]))]
-        m = m[(m._start - k).abs() < pd.Timedelta(days=1)]
-        if m.empty:
+        f = _final(p)
+        if not f or not f[5]:
+            if k < now and f is not None:
+                p["dropped"] = True              # pulled before tip: not a bet
             continue
-        hp, ap = float(m.iloc[0].homePoints), float(m.iloc[0].awayPoints)
+        game, flipped = _find_game(g, p, k)
+        if game is None:
+            continue                             # not final yet, or not in the schedule pull
+        hp, ap = float(game.homePoints), float(game.awayPoints)
+        if flipped:
+            hp, ap = ap, hp
         line = float(f[1])
         if p["market"] == "spread":
             cover = (hp - ap) + line                     # home spread
             diff = cover if p["side"] == "home" else -cover
         elif p["market"] == "total":
             diff = (hp + ap - line) * (1 if p["side"] == "over" else -1)
-        elif p["market"] == "prop" and players is not None and not players.empty:
+        elif p["market"] == "prop" and have_box:
             stat = {"Points": "points", "Rebounds": "rebounds", "Assists": "assists", "Threes": "threes"}.get(p.get("prop_market"))
-            pm = players[(players.get("athleteId") == p.get("athleteId"))] if p.get("athleteId") is not None else pd.DataFrame()
-            pm = pm[(pd.to_datetime(pm["startDate"], utc=True) - k).abs() < pd.Timedelta(days=1)] if len(pm) else pm
+            box = players[(players["_start"] - game._start).abs() < pd.Timedelta(hours=12)]
+            if "gameId" in box.columns and "id" in game.index and pd.notna(game.get("id")):
+                box = box[box["gameId"] == game["id"]] if (box["gameId"] == game["id"]).any() else box.iloc[0:0]
+            pm = box[box["athleteId"] == p.get("athleteId")] if p.get("athleteId") is not None else box.iloc[0:0]
             if pm.empty:
-                continue                                  # did not play / not in box yet: void later if never
+                # box score for this game is in, he isn't in it, and the game is long over: did not play
+                if len(box) and now - k > VOID_AFTER and p.get("athleteId") is not None:
+                    p["result"], p["units"] = "V", 0.0
+                    p["final_grade"], p["final_line"] = f[4], line
+                    p["final_score"] = f"{int(ap)}-{int(hp)}"
+                    n += 1
+                continue
             val = float(pm.iloc[0][stat])
             p["actual"] = val
             diff = (val - line) * (1 if p["side"] == "over" else -1)
@@ -140,7 +177,7 @@ def grade_results(log, games: pd.DataFrame, players: pd.DataFrame = None):
 
 
 def record(log):
-    done = [p for p in log.get("plays", {}).values() if p.get("result")]
+    done = [p for p in log.get("plays", {}).values() if p.get("result") in ("W", "L", "P")]   # voids (V) don't count
 
     def summ(lst):
         w = sum(p["result"] == "W" for p in lst)

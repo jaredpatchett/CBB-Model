@@ -29,6 +29,9 @@ from src.data import cbbd_client as cbbd
 DATA_VERSION = "4"
 
 
+REFRESH_DAYS = 10
+
+
 def _vfile(season):
     return f"{config.DATA_RAW_DIR}/.v{DATA_VERSION}_{season}"
 
@@ -44,7 +47,15 @@ def incremental(season):
     each) and only the last few days of box scores, merged into the files."""
     print(f"--- {season}: incremental ---")
     old_t = pd.read_csv(f"{config.DATA_RAW_DIR}/game_teams_{season}.csv", low_memory=False)
-    since = pd.to_datetime(old_t["startDate"], utc=True).max() - pd.Timedelta(days=3) if len(old_t) else None
+    # Re-pull the last 10 days of box scores every run, not just 3 days back from
+    # the newest saved row. The newest row can be a game not played yet, and a
+    # missed or crashed run left gaps that never filled, so ~200 plays from
+    # Nov 19-29 never graded (found 12/3/2026). About 4-6 extra calls per run.
+    if len(old_t):
+        newest = pd.to_datetime(old_t["startDate"], utc=True).max() - pd.Timedelta(days=3)
+        since = min(newest, pd.Timestamp.now(tz="UTC") - pd.Timedelta(days=REFRESH_DAYS))
+    else:
+        since = None
     cbbd.get_games(season).to_csv(f"{config.DATA_RAW_DIR}/games_{season}.csv", index=False)
     json.dump(cbbd.get_lines(season), open(f"{config.DATA_RAW_DIR}/lines_raw_{season}.json", "w"))
     for name, fn, keys in (("game_teams", cbbd.get_game_teams, ["gameId", "team"]), ("players", cbbd.get_game_players, ["gameId", "athleteId"])):
