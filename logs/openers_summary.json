@@ -1,114 +1,30 @@
 {
- "generated_at": "2026-12-03T16:56:16.212166+00:00",
- "credits_spent_this_run": 17880,
+ "generated_at": "2026-12-03T18:51:53.383174+00:00",
+ "credits_spent_this_run": 0,
  "all_snapshots_pulled": true,
  "seasons": [
   {
    "season": 2024,
    "odds_games": 5760,
-   "matched": 4969,
-   "unmatched": 789,
-   "with_spread": 4967,
-   "with_total": 4967,
+   "matched": 5627,
+   "unmatched": 123,
+   "with_spread": 5625,
+   "with_total": 5624,
    "cbbd_games": 6249,
    "snapshots": 296,
+   "match_types": {
+    "exact": 4971,
+    "one_team": 650,
+    "none": 123,
+    "fuzzy": 16
+   },
    "unmatched_examples": [
-    [
-     "SIU-Edwardsville Cougars",
-     "Dayton Flyers",
-     "2023-11-07T00:00:00Z"
-    ],
-    [
-     "American Eagles",
-     "Villanova Wildcats",
-     "2023-11-07T00:30:00Z"
-    ],
-    [
-     "Maryland-Eastern Shore Hawks",
-     "Temple Owls",
-     "2023-11-07T00:30:00Z"
-    ],
-    [
-     "Texas State Bobcats",
-     "Arkansas-Little Rock Trojans",
-     "2023-11-07T01:00:00Z"
-    ],
-    [
-     "Boston Univ. Terriers",
-     "Northeastern Huskies",
-     "2023-11-07T01:00:00Z"
-    ],
-    [
-     "Loyola (MD) Greyhounds",
-     "Florida Gators",
-     "2023-11-07T01:00:00Z"
-    ],
-    [
-     "Miss Valley St Delta Devils",
-     "LSU Tigers",
-     "2023-11-07T01:00:00Z"
-    ],
-    [
-     "Oral Roberts Golden Eagles",
-     "UT-Arlington Mavericks",
-     "2023-11-07T01:00:00Z"
-    ],
-    [
-     "Houston Baptist Huskies",
-     "BYU Cougars",
-     "2023-11-07T02:00:00Z"
-    ],
-    [
-     "St. Thomas (MN) Tommies",
-     "California Golden Bears",
-     "2023-11-07T02:00:00Z"
-    ],
-    [
-     "SE Missouri St Redhawks",
-     "Grand Canyon Antelopes",
-     "2023-11-07T02:00:00Z"
-    ],
-    [
-     "Southern Utah Thunderbirds",
-     "CSU Bakersfield Roadrunners",
-     "2023-11-07T03:00:00Z"
-    ],
-    [
-     "CSU Fullerton Titans",
-     "San Diego St Aztecs",
-     "2023-11-07T03:30:00Z"
-    ],
-    [
-     "CSU Northridge Matadors",
-     "Stanford Cardinal",
-     "2023-11-07T04:00:00Z"
-    ],
     [
      "Albany Great Danes",
      "Massachusetts Minutemen",
      "2023-11-08T00:00:00Z"
     ],
     [
-     "Mt. St. Mary's Mountaineers",
-     "Maryland Terrapins",
-     "2023-11-08T00:00:00Z"
-    ],
-    [
-     "Fort Wayne Mastodons",
-     "DePaul Blue Demons",
-     "2023-11-08T02:00:00Z"
-    ],
-    [
-     "Florida Atlantic Owls",
-     "Loyola (Chi) Ramblers",
-     "2023-11-09T00:00:00Z"
-    ],
-    [
-     "Troy Trojans",
-     "Ohio State Buckeyes",
-     "2023-11-09T00:00:00Z"
-    ],
-    [
      "Prairie View Panthers",
      "Seattle Redhawks",
      "2023-11-09T03:00:00Z"
@@ -119,151 +35,137 @@
      "2023-11-09T03:00:00Z"
     ],
     [
+     "Albany Great Danes",
+     "Columbia Lions",
+     "2023-11-12T00:00:00Z"
+    ],
+    [
+     "UMKC Kangaroos",
+     "Baylor Bears",
+     "2023-11-15T03:00:00Z"
+    ],
+    [
+     "Albany Great Danes",
+     "Seton Hall Pirates",
+     "2023-11-15T23:30:00Z"
+    ],
+    [
+     "UMKC Kangaroos",
+     "Colorado St Rams",
+     "2023-11-18T02:00:00Z"
+    ],
+    [
+     "St. Thomas (MN) Tommies",
+     "Cal Baptist Lancers",
+     "2023-11-19T01:00:00Z"
+    ],
+    [
+     "Holy Cross Crusaders",
+     "IUPUI Jaguars",
+     "2023-11-19T17:00:00Z"
+    ],
+    [
+     "Prairie View Panthers",
+     "Tenn-Martin Skyhawks",
+     "2023-11-19T17:00:00Z"
+    ],
+    [
+     "Albany Great Danes",
+     "Quinnipiac Bobcats",
+     "2023-11-19T19:00:00Z"
+    ],
+    [
+     "Albany Great Danes",
+     "Army Knights",
+     "2023-11-22T00:00:00Z"
+    ],
+    [
+     "Mt. St. Mary's Mountaineers",
      "American Eagles",
-     "William & Mary Tribe",
-     "2023-11-10T00:00:00Z"
+     "2023-11-22T21:30:00Z"
     ],
     [
-     "Southern Indiana Screaming Eagles",
-     "Penn State Nittany Lions",
-     "2023-11-10T00:00:00Z"
+     "UNC Greensboro Spartans",
+     "UMKC Kangaroos",
+     "2023-11-24T16:00:00Z"
     ],
     [
-     "Western Kentucky Hilltoppers",
-     "Weber State Wildcats",
-     "2023-11-10T00:30:00Z"
+     "UMKC Kangaroos",
+     "Brown Bears",
+     "2023-11-25T16:00:00Z"
     ],
     [
-     "Towson Tigers",
-     "Iowa State Cyclones",
-     "2023-11-10T01:00:00Z"
+     "Albany Great Danes",
+     "Siena Saints",
+     "2023-11-26T22:00:00Z"
+    ],
+    [
+     "UMKC Kangaroos",
+     "Middle Tennessee Blue Raiders",
+     "2023-11-26T16:00:00Z"
+    ],
+    [
+     "Boston Univ. Terriers",
+     "Albany Great Danes",
+     "2023-11-30T00:00:00Z"
+    ],
+    [
+     "SE Missouri St Redhawks",
+     "UMKC Kangaroos",
+     "2023-12-01T01:00:00Z"
+    ],
+    [
+     "CSU Northridge Matadors",
+     "N Colorado Bears",
+     "2023-12-02T21:00:00Z"
+    ],
+    [
+     "Dartmouth Big Green",
+     "Albany Great Danes",
+     "2023-12-03T01:00:00Z"
+    ],
+    [
+     "UMKC Kangaroos",
+     "Kansas Jayhawks",
+     "2023-12-06T01:00:00Z"
+    ],
+    [
+     "UMKC Kangaroos",
+     "Lindenwood Lions",
+     "2023-12-09T21:30:00Z"
+    ],
+    [
+     "Mt. St. Mary's Mountaineers",
+     "Loyola (MD) Greyhounds",
+     "2023-12-09T22:00:00Z"
+    ],
+    [
+     "SE Missouri St Redhawks",
+     "Fort Wayne Mastodons",
+     "2023-12-10T00:00:00Z"
     ]
    ]
   },
   {
    "season": 2025,
    "odds_games": 5790,
-   "matched": 5015,
-   "unmatched": 774,
-   "with_spread": 5015,
-   "with_total": 5015,
+   "matched": 5646,
+   "unmatched": 140,
+   "with_spread": 5646,
+   "with_total": 5646,
    "cbbd_games": 6299,
    "snapshots": 304,
+   "match_types": {
+    "exact": 5016,
+    "one_team": 615,
+    "none": 140,
+    "fuzzy": 19
+   },
    "unmatched_examples": [
-    [
-     "CSU Northridge Matadors",
-     "St. Bonaventure Bonnies",
-     "2024-11-05T00:00:00Z"
-    ],
-    [
-     "SE Missouri St Redhawks",
-     "Bradley Braves",
-     "2024-11-05T01:00:00Z"
-    ],
-    [
-     "Tenn-Martin Skyhawks",
-     "Illinois St Redbirds",
-     "2024-11-05T01:00:00Z"
-    ],
-    [
-     "Miss Valley St Delta Devils",
-     "Iowa State Cyclones",
-     "2024-11-05T01:00:00Z"
-    ],
-    [
-     "LIU Sharks",
-     "Ole Miss Rebels",
-     "2024-11-05T01:30:00Z"
-    ],
-    [
-     "CSU Fullerton Titans",
-     "Grand Canyon Antelopes",
-     "2024-11-05T02:00:00Z"
-    ],
-    [
-     "CSU Bakersfield Roadrunners",
-     "California Golden Bears",
-     "2024-11-05T04:30:00Z"
-    ],
-    [
-     "American Eagles",
-     "La Salle Explorers",
-     "2024-11-05T00:00:00Z"
-    ],
-    [
-     "Columbia Lions",
-     "Loyola (MD) Greyhounds",
-     "2024-11-05T00:00:00Z"
-    ],
-    [
-     "Northeastern Huskies",
-     "Boston Univ. Terriers",
-     "2024-11-05T00:30:00Z"
-    ],
     [
      "Albany Great Danes",
      "Army Knights",
      "2024-11-05T01:00:00Z"
-    ],
-    [
-     "Maryland-Eastern Shore Hawks",
-     "Vanderbilt Commodores",
-     "2024-11-05T01:00:00Z"
-    ],
-    [
-     "Chicago St Cougars",
-     "Loyola (Chi) Ramblers",
-     "2024-11-05T01:30:00Z"
-    ],
-    [
-     "Incarnate Word Cardinals",
-     "Cal Baptist Lancers",
-     "2024-11-05T03:00:00Z"
-    ],
-    [
-     "CSU Northridge Matadors",
-     "Le Moyne Dolphins",
-     "2024-11-07T00:00:00Z"
-    ],
-    [
-     "SIU-Edwardsville Cougars",
-     "Indiana Hoosiers",
-     "2024-11-07T01:00:00Z"
-    ],
-    [
-     "Seattle Redhawks",
-     "Eastern Washington Eagles",
-     "2024-11-07T02:00:00Z"
-    ],
-    [
-     "Maryland-Eastern Shore Hawks",
-     "Pennsylvania Quakers",
-     "2024-11-08T00:00:00Z"
-    ],
-    [
-     "Prairie View Panthers",
-     "DePaul Blue Demons",
-     "2024-11-08T01:00:00Z"
-    ],
-    [
-     "Detroit Mercy Titans",
-     "Loyola (Chi) Ramblers",
-     "2024-11-08T01:00:00Z"
-    ],
-    [
-     "CSU Fullerton Titans",
-     "Stanford Cardinal",
-     "2024-11-08T21:00:00Z"
-    ],
-    [
-     "IUPUI Jaguars",
-     "Xavier Musketeers",
-     "2024-11-08T23:00:00Z"
-    ],
-    [
-     "Fort Wayne Mastodons",
-     "UCF Knights",
-     "2024-11-09T00:00:00Z"
     ],
     [
      "Hampton Pirates",
@@ -271,80 +173,141 @@
      "2024-11-09T00:00:00Z"
     ],
     [
+     "UMKC Kangaroos",
+     "Iowa State Cyclones",
+     "2024-11-12T01:00:00Z"
+    ],
+    [
+     "North Carolina A&T Aggies",
+     "GW Revolutionaries",
+     "2024-11-13T00:00:00Z"
+    ],
+    [
+     "Albany Great Danes",
+     "Dartmouth Big Green",
+     "2024-11-13T22:00:00Z"
+    ],
+    [
+     "UMKC Kangaroos",
+     "Creighton Bluejays",
+     "2024-11-17T00:00:00Z"
+    ],
+    [
+     "Siena Saints",
+     "Albany Great Danes",
+     "2024-11-17T00:00:00Z"
+    ],
+    [
+     "NJIT Highlanders",
+     "GW Revolutionaries",
+     "2024-11-19T00:00:00Z"
+    ],
+    [
+     "N Colorado Bears",
+     "Cal Baptist Lancers",
+     "2024-11-21T03:30:00Z"
+    ],
+    [
+     "GW Revolutionaries",
+     "Kansas St Wildcats",
+     "2024-11-23T01:00:00Z"
+    ],
+    [
+     "UMKC Kangaroos",
+     "American Eagles",
+     "2024-11-22T21:30:00Z"
+    ],
+    [
+     "UMKC Kangaroos",
+     "Albany Great Danes",
+     "2024-11-23T18:00:00Z"
+    ],
+    [
+     "Portland St Vikings",
      "St. Thomas (MN) Tommies",
-     "Green Bay Phoenix",
-     "2024-11-09T00:00:00Z"
+     "2024-11-23T18:00:00Z"
+    ],
+    [
+     "Louisiana Ragin' Cajuns",
+     "GW Revolutionaries",
+     "2024-11-23T22:30:55Z"
+    ],
+    [
+     "Prairie View Panthers",
+     "N Colorado Bears",
+     "2024-11-24T01:00:00Z"
+    ],
+    [
+     "Albany Great Danes",
+     "American Eagles",
+     "2024-11-24T17:00:00Z"
+    ],
+    [
+     "Illinois St Redbirds",
+     "GW Revolutionaries",
+     "2024-11-25T20:00:00Z"
+    ],
+    [
+     "VMI Keydets",
+     "GW Revolutionaries",
+     "2024-11-29T19:00:00Z"
+    ],
+    [
+     "Albany Great Danes",
+     "Georgetown Hoyas",
+     "2024-11-30T21:00:00Z"
+    ],
+    [
+     "UMKC Kangaroos",
+     "SE Missouri St Redhawks",
+     "2024-12-01T01:30:00Z"
+    ],
+    [
+     "Columbia Lions",
+     "Albany Great Danes",
+     "2024-12-04T23:30:00Z"
+    ],
+    [
+     "GW Revolutionaries",
+     "American Eagles",
+     "2024-12-05T00:00:00Z"
+    ],
+    [
+     "Idaho Vandals",
+     "UMKC Kangaroos",
+     "2024-12-05T01:00:00Z"
+    ],
+    [
+     "St. Thomas (MN) Tommies",
+     "N Colorado Bears",
+     "2024-12-05T01:00:00Z"
+    ],
+    [
+     "Albany Great Danes",
+     "Boston Univ. Terriers",
+     "2024-12-07T18:00:00Z"
     ]
    ]
   },
   {
    "season": 2026,
    "odds_games": 5777,
-   "matched": 4989,
-   "unmatched": 786,
-   "with_spread": 4989,
-   "with_total": 4989,
+   "matched": 5629,
+   "unmatched": 144,
+   "with_spread": 5629,
+   "with_total": 5629,
    "cbbd_games": 6318,
    "snapshots": 294,
+   "match_types": {
+    "exact": 4991,
+    "one_team": 626,
+    "none": 144,
+    "fuzzy": 16
+   },
    "unmatched_examples": [
-    [
-     "IUPUI Jaguars",
-     "Ohio State Buckeyes",
-     "2025-11-03T23:30:00Z"
-    ],
-    [
-     "Cleveland St Vikings",
-     "Loyola (Chi) Ramblers",
-     "2025-11-04T01:00:00Z"
-    ],
-    [
-     "SE Missouri St Redhawks",
-     "Saint Louis Billikens",
-     "2025-11-04T01:00:00Z"
-    ],
-    [
-     "Fort Wayne Mastodons",
-     "Grand Canyon Antelopes",
-     "2025-11-04T02:00:00Z"
-    ],
-    [
-     "CSU Bakersfield Roadrunners",
-     "California Golden Bears",
-     "2025-11-04T03:00:00Z"
-    ],
-    [
-     "Denver Pioneers",
-     "Seattle Redhawks",
-     "2025-11-04T03:00:00Z"
-    ],
-    [
-     "St. Thomas (MN) Tommies",
-     "Saint Mary's Gaels",
-     "2025-11-04T03:00:00Z"
-    ],
-    [
-     "LIU Sharks",
-     "Notre Dame Fighting Irish",
-     "2025-11-04T00:00:00Z"
-    ],
-    [
-     "Boston Univ. Terriers",
-     "Northeastern Huskies",
-     "2025-11-04T00:30:00Z"
-    ],
-    [
-     "Maryland-Eastern Shore Hawks",
-     "Georgia Tech Yellow Jackets",
-     "2025-11-04T00:30:00Z"
-    ],
     [
      "Albany Great Danes",
      "Marquette Golden Eagles",
-     "2025-11-04T01:00:00Z"
-    ],
-    [
-     "American Eagles",
-     "Wake Forest Demon Deacons",
      "2025-11-04T01:00:00Z"
     ],
     [
@@ -353,64 +316,119 @@
      "2025-11-04T01:00:00Z"
     ],
     [
-     "Miss Valley St Delta Devils",
-     "UAB Blazers",
-     "2025-11-04T01:00:00Z"
+     "UMKC Kangaroos",
+     "Southern Illinois Salukis",
+     "2025-11-08T01:00:00Z"
     ],
     [
-     "Towson Tigers",
-     "Loyola (MD) Greyhounds",
-     "2025-11-04T02:00:00Z"
+     "South Florida Bulls",
+     "GW Revolutionaries",
+     "2025-11-08T18:30:00Z"
     ],
     [
-     "South Carolina Upstate Spartans",
-     "Cal Baptist Lancers",
-     "2025-11-04T03:30:00Z"
+     "Albany Great Danes",
+     "Massachusetts Minutemen",
+     "2025-11-08T23:00:00Z"
     ],
     [
-     "Mt. St. Mary's Mountaineers",
-     "West Virginia Mountaineers",
-     "2025-11-05T00:00:00Z"
+     "Iona Gaels",
+     "UMKC Kangaroos",
+     "2025-11-11T18:00:00Z"
     ],
     [
-     "Tenn-Martin Skyhawks",
-     "UNLV Rebels",
-     "2025-11-05T03:00:00Z"
+     "American Eagles",
+     "GW Revolutionaries",
+     "2025-11-13T00:00:00Z"
     ],
     [
-     "Maryland-Eastern Shore Hawks",
-     "Georgia Bulldogs",
-     "2025-11-06T00:00:00Z"
+     "Albany Great Danes",
+     "Rhode Island Rams",
+     "2025-11-15T00:00:00Z"
     ],
     [
-     "Delaware Blue Hens",
-     "Temple Owls",
-     "2025-11-06T00:00:00Z"
+     "UMKC Kangaroos",
+     "Texas Longhorns",
+     "2025-11-15T18:00:30Z"
     ],
     [
-     "CSU Northridge Matadors",
-     "Northern Iowa Panthers",
-     "2025-11-07T01:00:00Z"
-    ],
-    [
-     "Mercyhurst Lakers",
-     "Loyola (Chi) Ramblers",
-     "2025-11-07T02:00:00Z"
-    ],
-    [
-     "SIU-Edwardsville Cougars",
-     "UTSA Roadrunners",
-     "2025-11-07T18:30:00Z"
-    ],
-    [
-     "Fort Wayne Mastodons",
-     "Ohio State Buckeyes",
-     "2025-11-07T23:30:00Z"
-    ],
-    [
+     "St. Thomas (MN) Tommies",
      "SE Missouri St Redhawks",
-     "Missouri Tigers",
-     "2025-11-08T01:00:25Z"
+     "2025-11-15T20:00:00Z"
+    ],
+    [
+     "Old Dominion Monarchs",
+     "GW Revolutionaries",
+     "2025-11-15T23:00:00Z"
+    ],
+    [
+     "UMKC Kangaroos",
+     "TCU Horned Frogs",
+     "2025-11-20T01:00:07Z"
+    ],
+    [
+     "UMBC Retrievers",
+     "GW Revolutionaries",
+     "2025-11-20T00:00:00Z"
+    ],
+    [
+     "Albany Great Danes",
+     "Siena Saints",
+     "2025-11-22T00:00:00Z"
+    ],
+    [
+     "St. Thomas (MN) Tommies",
+     "N Colorado Bears",
+     "2025-11-22T00:30:00Z"
+    ],
+    [
+     "Prairie View Panthers",
+     "Tenn-Martin Skyhawks",
+     "2025-11-22T22:00:00Z"
+    ],
+    [
+     "St. Thomas (MN) Tommies",
+     "CSU Fullerton Titans",
+     "2025-11-22T22:30:00Z"
+    ],
+    [
+     "Prairie View Panthers",
+     "North Florida Ospreys",
+     "2025-11-23T18:30:00Z"
+    ],
+    [
+     "N Colorado Bears",
+     "CSU Fullerton Titans",
+     "2025-11-23T19:00:00Z"
+    ],
+    [
+     "GW Revolutionaries",
+     "McNeese Cowboys",
+     "2025-11-23T22:00:00Z"
+    ],
+    [
+     "UMKC Kangaroos",
+     "Lindenwood Lions",
+     "2025-11-25T00:00:00Z"
+    ],
+    [
+     "GW Revolutionaries",
+     "Murray St Racers",
+     "2025-11-26T00:30:00Z"
+    ],
+    [
+     "Colgate Raiders",
+     "Albany Great Danes",
+     "2025-11-29T00:30:33Z"
+    ],
+    [
+     "UMKC Kangaroos",
+     "Weber State Wildcats",
+     "2025-11-29T21:00:00Z"
+    ],
+    [
+     "Albany Great Danes",
+     "Fordham Rams",
+     "2025-11-30T00:30:17Z"
     ]
    ]
   }
