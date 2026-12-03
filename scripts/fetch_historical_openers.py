@@ -120,6 +120,63 @@ def lines_in(game):
     return _median(sp), _median(tot), len(game.get("bookmakers") or [])
 
 
+EXPAND = {"csu": "cal state", "liu": "long island university", "tenn": "tennessee", "se": "southeast",
+          "miss": "mississippi", "univ": "university", "u": "university", "intl": "international"}
+
+
+def _fuzzy(odds_name, school):
+    """How well an Odds API name ("Miss Valley St Delta Devils") fits a CBBD
+    school ("Mississippi Valley State"): share of the school's words found at
+    the front of the Odds API name, allowing abbreviations (St, Univ, Miss)."""
+    from export_dashboard_data import norm_name
+    def words(x):
+        out = []
+        for w in norm_name(str(x).replace("-", " ").replace("(", " ").replace(")", " ")).split():
+            out += EXPAND.get(w, w).split()
+        return out
+    o, sw = words(odds_name), words(school)
+    if not sw:
+        return 0.0
+    hit = 0
+    for w in sw:
+        if any(x == w or (len(x) >= 2 and (w.startswith(x) or x.startswith(w))) for x in o[:len(sw) + 2]):
+            hit += 1
+    return hit / len(sw)
+
+
+def match_game(g, start, home, away, home_cbbd, away_cbbd):
+    """CBBD game id for an Odds API game: (id, flipped, how). Tries exact
+    names both ways round; then one exact team plus the only game it has that
+    day; then the best fuzzy fit for both teams among that day's games."""
+    near = g[(g._start - start).abs() < pd.Timedelta(hours=18)]
+    if near.empty:
+        return None, False, "none"
+    for hc, ac, f in ((home_cbbd, away_cbbd, False), (away_cbbd, home_cbbd, True)):
+        m = near[(near.homeTeam == hc) & (near.awayTeam == ac)]
+        if hc and ac and len(m):
+            return int(m.iloc[0]["id"]), f, "exact"
+    for team, odds_side in ((home_cbbd, "home"), (away_cbbd, "away")):
+        if not team:
+            continue
+        m = near[(near.homeTeam == team) | (near.awayTeam == team)]
+        if len(m) == 1:
+            row = m.iloc[0]
+            other_odds = away if odds_side == "home" else home
+            other_cbbd = row.awayTeam if row.homeTeam == team else row.homeTeam
+            if _fuzzy(other_odds, other_cbbd) >= 0.5:      # the other name has to fit too
+                f = (row.homeTeam == team) != (odds_side == "home")
+                return int(row["id"]), f, "one_team"
+    best, score = None, 0.0
+    for row in near.itertuples():
+        for f, (hc, ac) in ((False, (row.homeTeam, row.awayTeam)), (True, (row.awayTeam, row.homeTeam))):
+            sc = min(_fuzzy(home, hc), _fuzzy(away, ac))
+            if sc > score:
+                best, score = (int(row.id), f), sc
+    if best and score >= 0.67:
+        return best[0], best[1], "fuzzy"
+    return None, False, "none"
+
+
 def build_openers(season):
     from export_dashboard_data import matcher        # same Odds API -> CBBD name matching as the live run
     files = sorted(glob.glob(f"{SNAP_DIR}/{season}/*.json.gz"))
@@ -148,15 +205,11 @@ def build_openers(season):
     match = matcher(pd.concat([g.homeTeam, g.awayTeam]).unique())
     op["home_cbbd"], op["away_cbbd"] = op.home.map(match), op.away.map(match)
     op["start_ts"] = pd.to_datetime(op.commence_time, utc=True)
-    ids, flipped = [], []
+    ids, flipped, how = [], [], []
     for r in op.itertuples():
-        near = g[(g._start - r.start_ts).abs() < pd.Timedelta(hours=18)]
-        m = near[(near.homeTeam == r.home_cbbd) & (near.awayTeam == r.away_cbbd)]
-        f = False
-        if m.empty:                                      # neutral site listed the other way round
-            m, f = near[(near.homeTeam == r.away_cbbd) & (near.awayTeam == r.home_cbbd)], True
-        ids.append(m.iloc[0]["id"] if len(m) else None)
-        flipped.append(f and len(m) > 0)
+        gid, f, h = match_game(g, r.start_ts, r.home, r.away, r.home_cbbd, r.away_cbbd)
+        ids.append(gid); flipped.append(f); how.append(h)
+    op["match"] = how
     op["id"], op["flipped"] = ids, flipped
     # spreads are the Odds API home team's; flip the sign when CBBD lists the other team at home
     if "spread_open" in op:
@@ -170,6 +223,7 @@ def build_openers(season):
             "unmatched": int(op["id"].isna().sum()), "with_spread": int(out.get("spread_open", pd.Series()).notna().sum()),
             "with_total": int(out.get("total_open", pd.Series()).notna().sum()),
             "cbbd_games": len(g), "snapshots": len(files),
+            "match_types": op["match"].value_counts().to_dict(),
             "unmatched_examples": op[op["id"].isna()][["away", "home", "commence_time"]].head(25).values.tolist()}
 
 
