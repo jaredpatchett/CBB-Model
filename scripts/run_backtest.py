@@ -279,7 +279,12 @@ def main():
     out["props_accuracy"] = props_accuracy(test_seasons, cfg.get("features", "base"))
     os.makedirs(config.DOCS_DATA_DIR, exist_ok=True)
     json.dump(out, open(f"{config.DOCS_DATA_DIR}/lab.json", "w"), indent=1)
-    pd.concat(details, ignore_index=True).to_csv(f"{config.DOCS_DATA_DIR}/lab_detail.csv", index=False)
+    det = pd.concat(details, ignore_index=True)
+    det.to_csv(f"{config.DATA_PROCESSED_DIR}/lab_detail_full.csv", index=False)   # full copy, not committed
+    # public copy: opening lines now come from The Odds API, whose terms don't allow
+    # republishing its odds, so the vs-open rows go out without the line itself
+    det.loc[det["vs"] == "open", "line"] = None
+    det.to_csv(f"{config.DOCS_DATA_DIR}/lab_detail.csv", index=False)
     for m in ("spread", "total"):
         for lab in ("close", "open"):
             b = out[m][f"vs_{lab}"]

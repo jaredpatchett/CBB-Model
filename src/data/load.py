@@ -34,6 +34,22 @@ def adjusted(seasons):
     return _cat("adjusted", seasons)
 
 
+def _with_odds_openers(df, season):
+    """Use The Odds API openers (scripts/fetch_historical_openers.py) in place
+    of CBBD's for a season that has them, so every past season's vs-open test
+    uses one source. Games the pull missed keep no opener rather than mixing
+    in CBBD's. Seasons without the file keep CBBD's openers."""
+    df["open_source"] = "cbbd"
+    p = f"{config.DATA_RAW_DIR}/odds_openers_{season}.csv"
+    if not os.path.exists(p) or df.empty:
+        return df
+    op = pd.read_csv(p)[["id", "spread_open", "total_open"]]
+    df = df.drop(columns=["market_spread_open_home", "market_total_open"]).merge(op, on="id", how="left")
+    df = df.rename(columns={"spread_open": "market_spread_open_home", "total_open": "market_total_open"})
+    df["open_source"] = "odds_api"
+    return df
+
+
 def lines(seasons):
     frames = []
     for s in seasons:
@@ -41,7 +57,7 @@ def lines(seasons):
         if os.path.exists(p):
             df = lines_to_dataframe(json.load(open(p)))
             df["season"] = s
-            frames.append(df)
+            frames.append(_with_odds_openers(df, s))
     return pd.concat(frames, ignore_index=True) if frames else pd.DataFrame()
 
 

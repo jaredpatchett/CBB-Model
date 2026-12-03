@@ -1,0 +1,83 @@
+name: Past opening lines (Odds API) + backtest
+
+# One-time pull of past opening spreads/totals from The Odds API's historical
+# endpoint (about 6,000 credits a season), then the backtest lab is rerun so
+# the vs-open results use them. Saves as it goes and stops at the credit cap;
+# rerunning picks up where it stopped and never pays for a snapshot twice.
+# Snapshots live in the data/raw Actions cache (shared with the daily run),
+# not in the public repo.
+on:
+  workflow_dispatch:
+    inputs:
+      seasons:
+        description: "Seasons, labeled by the year they end (2024 = 2023-24)"
+        default: "2024 2025 2026"
+      max_credits:
+        description: "Most Odds API credits to spend this run"
+        default: "20000"
+      keep_at_least:
+        description: "Stop if the account would drop below this many credits"
+        default: "50000"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-run          # never overlaps the daily run, so neither overwrites the other's saved data
+  cancel-in-progress: false
+
+jobs:
+  openers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
+      ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/raw
+          key: cbbd-raw-v2-${{ github.run_id }}
+          restore-keys: cbbd-raw-v2-
+      - name: Make sure CBBD seasons are saved (cached seasons cost nothing)
+        run: |
+          CUR=$(python -c "import config; print(config.current_season())")
+          python scripts/fetch_historical_data.py --seasons $((CUR-4)) $((CUR-3)) $((CUR-2)) $((CUR-1)) $CUR
+      - name: Pull past openers
+        run: python scripts/fetch_historical_openers.py --seasons ${{ inputs.seasons }} --max-credits ${{ inputs.max_credits }} --keep-at-least ${{ inputs.keep_at_least }}
+      - name: Save data (runs even if the pull stopped partway)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/raw
+          key: cbbd-raw-v2-${{ github.run_id }}
+      - name: Backup copy of the openers (90 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: odds-openers
+          path: |
+            data/raw/odds_openers_*.csv
+            data/raw/odds_hist/
+          retention-days: 90
+          if-no-files-found: ignore
+      - run: python scripts/build_features.py
+      - run: python scripts/run_backtest.py
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data/lab.json docs/data/lab_detail.csv logs/openers_summary.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Backtest with Odds API openers [skip ci]"
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            if git merge -X ours --no-edit origin/main -m "Merge origin/main [skip ci]" && git push origin main; then break; fi
+            [ "$i" -eq 5 ] && exit 1
+            sleep $((RANDOM % 10 + 5))
+          done
