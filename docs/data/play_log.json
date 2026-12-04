@@ -33516,6 +33516,15 @@
      "B",
      1,
      null
+    ],
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     166.5,
+     159.5,
+     7.0,
+     "B",
+     1,
+     null
     ]
    ]
   },
@@ -33543,6 +33552,24 @@
      "A",
      1,
      108
+    ],
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     5.5,
+     5.1,
+     25.5,
+     "A",
+     1,
+     105.0
+    ],
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     6.5,
+     5.1,
+     33.1,
+     "B",
+     1,
+     -175.0
     ]
    ]
   },
@@ -33570,6 +33597,15 @@
      "B",
      1,
      -125
+    ],
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     9.5,
+     11.8,
+     34.9,
+     "B",
+     1,
+     100
     ]
    ]
   },
@@ -33597,6 +33633,15 @@
      "A",
      1,
      -120
+    ],
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     18.5,
+     15.4,
+     42.1,
+     "A",
+     0,
+     -106.0
     ]
    ]
   },
@@ -33618,6 +33663,15 @@
    "h": [
     [
      "2026-12-04T11:05:03.152152+00:00",
+     9.5,
+     10.3,
+     13.1,
+     "C",
+     1,
+     102
+    ],
+    [
+     "2026-12-04T22:59:25.064737+00:00",
      9.5,
      10.3,
      13.1,
@@ -33651,6 +33705,15 @@
      "A",
      1,
      -113
+    ],
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     19.5,
+     17.7,
+     14.1,
+     "B",
+     1,
+     -128.0
     ]
    ]
   },
@@ -33678,6 +33741,15 @@
      "B",
      1,
      -120
+    ],
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     11.5,
+     13.9,
+     31.6,
+     "B",
+     1,
+     -108
     ]
    ]
   },
@@ -33707,7 +33779,2176 @@
      110
     ]
    ]
+  },
+  "total|Baylor Bears|Memphis Tigers|2026-12-05T17:00:00Z|under": {
+   "market": "total",
+   "home": "Baylor Bears",
+   "away": "Memphis Tigers",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Baylor",
+   "away_cbbd": "Memphis",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 158.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     158.5,
+     150.5,
+     8.0,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "spread|Michigan Wolverines|Louisville Cardinals|2026-12-05T17:00:00Z|home": {
+   "market": "spread",
+   "home": "Michigan Wolverines",
+   "away": "Louisville Cardinals",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Michigan",
+   "away_cbbd": "Louisville",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     5.5,
+     -4.7,
+     10.2,
+     "A",
+     1,
+     null
+    ]
+   ]
+  },
+  "total|Utah Utes|Washington Huskies|2026-12-05T20:00:00Z|under": {
+   "market": "total",
+   "home": "Utah Utes",
+   "away": "Washington Huskies",
+   "kickoff": "2026-12-05T20:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Utah",
+   "away_cbbd": "Washington",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 143.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     143.5,
+     138.5,
+     5.0,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "spread|Oregon Ducks|USC Trojans|2026-12-05T21:00:00Z|home": {
+   "market": "spread",
+   "home": "Oregon Ducks",
+   "away": "USC Trojans",
+   "kickoff": "2026-12-05T21:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Oregon",
+   "away_cbbd": "USC",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 4.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     4.5,
+     -8.0,
+     12.5,
+     "A",
+     1,
+     null
+    ]
+   ]
+  },
+  "spread|Saint Joseph's Hawks|Villanova Wildcats|2026-12-06T00:30:00Z|home": {
+   "market": "spread",
+   "home": "Saint Joseph's Hawks",
+   "away": "Villanova Wildcats",
+   "kickoff": "2026-12-06T00:30:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Saint Joseph's",
+   "away_cbbd": "Villanova",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 10.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     10.5,
+     -3.0,
+     13.5,
+     "A",
+     1,
+     null
+    ]
+   ]
+  },
+  "prop|Duke Blue Devils|Harvard Crimson|2026-12-05T00:00:00Z|under|Cayden Boozer|Assists": {
+   "market": "prop",
+   "home": "Duke Blue Devils",
+   "away": "Harvard Crimson",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "player": "Cayden Boozer",
+   "prop_market": "Assists",
+   "athleteId": 198978,
+   "home_cbbd": "Duke",
+   "away_cbbd": "Harvard",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 4.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     4.5,
+     3.9,
+     25.3,
+     "B",
+     1,
+     -118.0
+    ]
+   ]
+  },
+  "prop|Duke Blue Devils|Harvard Crimson|2026-12-05T00:00:00Z|over|Patrick Ngongba II|Assists": {
+   "market": "prop",
+   "home": "Duke Blue Devils",
+   "away": "Harvard Crimson",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "player": "Patrick Ngongba II",
+   "prop_market": "Assists",
+   "athleteId": 216,
+   "home_cbbd": "Duke",
+   "away_cbbd": "Harvard",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 2.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     2.5,
+     3.5,
+     32.5,
+     "B",
+     1,
+     -136
+    ]
+   ]
+  },
+  "prop|Duke Blue Devils|Harvard Crimson|2026-12-05T00:00:00Z|over|John Blackwell|Rebounds": {
+   "market": "prop",
+   "home": "Duke Blue Devils",
+   "away": "Harvard Crimson",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "player": "John Blackwell",
+   "prop_market": "Rebounds",
+   "athleteId": 5418,
+   "home_cbbd": "Duke",
+   "away_cbbd": "Harvard",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     3.5,
+     3.7,
+     21.8,
+     "B",
+     1,
+     128
+    ]
+   ]
+  },
+  "prop|Duke Blue Devils|Harvard Crimson|2026-12-05T00:00:00Z|over|Dame Sarr|Assists": {
+   "market": "prop",
+   "home": "Duke Blue Devils",
+   "away": "Harvard Crimson",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "player": "Dame Sarr",
+   "prop_market": "Assists",
+   "athleteId": 198985,
+   "home_cbbd": "Duke",
+   "away_cbbd": "Harvard",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     1.9,
+     15.9,
+     "B",
+     1,
+     -119
+    ]
+   ]
+  },
+  "prop|Duke Blue Devils|Harvard Crimson|2026-12-05T00:00:00Z|over|Patrick Ngongba II|Rebounds": {
+   "market": "prop",
+   "home": "Duke Blue Devils",
+   "away": "Harvard Crimson",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "player": "Patrick Ngongba II",
+   "prop_market": "Rebounds",
+   "athleteId": 216,
+   "home_cbbd": "Duke",
+   "away_cbbd": "Harvard",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 6.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     6.5,
+     7.4,
+     11.8,
+     "B",
+     1,
+     -145
+    ]
+   ]
+  },
+  "prop|Duke Blue Devils|Harvard Crimson|2026-12-05T00:00:00Z|under|Joaquim Boumtje Boumtje|Rebounds": {
+   "market": "prop",
+   "home": "Duke Blue Devils",
+   "away": "Harvard Crimson",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "player": "Joaquim Boumtje Boumtje",
+   "prop_market": "Rebounds",
+   "athleteId": 224079,
+   "home_cbbd": "Duke",
+   "away_cbbd": "Harvard",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     5.5,
+     4.7,
+     15.2,
+     "B",
+     1,
+     -128.0
+    ]
+   ]
+  },
+  "prop|Illinois Fighting Illini|UConn Huskies|2026-12-05T00:00:00Z|under|Colben Landrew|Points": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "player": "Colben Landrew",
+   "prop_market": "Points",
+   "athleteId": 227611,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 11.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     11.5,
+     10.7,
+     12.3,
+     "B",
+     1,
+     100.0
+    ]
+   ]
+  },
+  "prop|Illinois Fighting Illini|UConn Huskies|2026-12-05T00:00:00Z|under|Silas Demary Jr.|Points": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "player": "Silas Demary Jr.",
+   "prop_market": "Points",
+   "athleteId": 22,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 15.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     15.5,
+     13.7,
+     20.4,
+     "A",
+     1,
+     -114.0
+    ]
+   ]
+  },
+  "prop|Illinois Fighting Illini|UConn Huskies|2026-12-05T00:00:00Z|over|Andrej Stojakovic|Rebounds": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "player": "Andrej Stojakovic",
+   "prop_market": "Rebounds",
+   "athleteId": 7384,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 4.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     4.5,
+     5.2,
+     11.4,
+     "C",
+     1,
+     -130
+    ]
+   ]
+  },
+  "prop|Illinois Fighting Illini|UConn Huskies|2026-12-05T00:00:00Z|under|Andrej Stojakovic|Assists": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "player": "Andrej Stojakovic",
+   "prop_market": "Assists",
+   "athleteId": 7384,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     3.5,
+     2.8,
+     30.5,
+     "A",
+     1,
+     -118.0
+    ]
+   ]
+  },
+  "prop|Illinois Fighting Illini|UConn Huskies|2026-12-05T00:00:00Z|over|Jayden Ross|Points": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "player": "Jayden Ross",
+   "prop_market": "Points",
+   "athleteId": 7802,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 7.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     7.5,
+     10.4,
+     26.9,
+     "B",
+     1,
+     -130
+    ]
+   ]
+  },
+  "prop|Illinois Fighting Illini|UConn Huskies|2026-12-05T00:00:00Z|over|Tomislav Ivisic|Threes": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "player": "Tomislav Ivisic",
+   "prop_market": "Threes",
+   "athleteId": 5640,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     1.6,
+     11.8,
+     "C",
+     1,
+     112
+    ]
+   ]
+  },
+  "prop|Illinois Fighting Illini|UConn Huskies|2026-12-05T00:00:00Z|over|Andrej Stojakovic|Threes": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "player": "Andrej Stojakovic",
+   "prop_market": "Threes",
+   "athleteId": 7384,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 0.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     0.5,
+     1.0,
+     12.1,
+     "C",
+     1,
+     -161
+    ]
+   ]
+  },
+  "prop|Seton Hall Pirates|Kansas St Wildcats|2026-12-05T00:00:00Z|under|Brandon Rechsteiner|Assists": {
+   "market": "prop",
+   "home": "Seton Hall Pirates",
+   "away": "Kansas St Wildcats",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "player": "Brandon Rechsteiner",
+   "prop_market": "Assists",
+   "athleteId": 5704,
+   "home_cbbd": "Seton Hall",
+   "away_cbbd": "Kansas State",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     3.5,
+     3.0,
+     14.7,
+     "B",
+     1,
+     -125.0
+    ]
+   ]
+  },
+  "prop|Seton Hall Pirates|Kansas St Wildcats|2026-12-05T00:00:00Z|over|Elijah Fisher|Points": {
+   "market": "prop",
+   "home": "Seton Hall Pirates",
+   "away": "Kansas St Wildcats",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "player": "Elijah Fisher",
+   "prop_market": "Points",
+   "athleteId": 6921,
+   "home_cbbd": "Seton Hall",
+   "away_cbbd": "Kansas State",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 10.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     10.5,
+     11.6,
+     15.1,
+     "C",
+     1,
+     -104
+    ],
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     9.5,
+     11.6,
+     20.0,
+     "B",
+     1,
+     -123
+    ]
+   ]
+  },
+  "prop|Seton Hall Pirates|Kansas St Wildcats|2026-12-05T00:00:00Z|under|Brock Vice|Rebounds": {
+   "market": "prop",
+   "home": "Seton Hall Pirates",
+   "away": "Kansas St Wildcats",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "player": "Brock Vice",
+   "prop_market": "Rebounds",
+   "athleteId": 7561,
+   "home_cbbd": "Seton Hall",
+   "away_cbbd": "Kansas State",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 6.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     6.5,
+     5.8,
+     14.5,
+     "B",
+     1,
+     -118.0
+    ]
+   ]
+  },
+  "prop|Seton Hall Pirates|Kansas St Wildcats|2026-12-05T00:00:00Z|under|Isaiah Abraham|Rebounds": {
+   "market": "prop",
+   "home": "Seton Hall Pirates",
+   "away": "Kansas St Wildcats",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "player": "Isaiah Abraham",
+   "prop_market": "Rebounds",
+   "athleteId": 7796,
+   "home_cbbd": "Seton Hall",
+   "away_cbbd": "Kansas State",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     3.5,
+     3.1,
+     17.1,
+     "B",
+     1,
+     106.0
+    ]
+   ]
+  },
+  "prop|Seton Hall Pirates|Kansas St Wildcats|2026-12-05T00:00:00Z|over|Timo Malovec|Threes": {
+   "market": "prop",
+   "home": "Seton Hall Pirates",
+   "away": "Kansas St Wildcats",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "player": "Timo Malovec",
+   "prop_market": "Threes",
+   "athleteId": 200482,
+   "home_cbbd": "Seton Hall",
+   "away_cbbd": "Kansas State",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 0.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     0.5,
+     1.2,
+     12.8,
+     "C",
+     1,
+     -197
+    ]
+   ]
+  },
+  "prop|Seton Hall Pirates|Kansas St Wildcats|2026-12-05T00:00:00Z|over|Jaylen Alexander|Assists": {
+   "market": "prop",
+   "home": "Seton Hall Pirates",
+   "away": "Kansas St Wildcats",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "player": "Jaylen Alexander",
+   "prop_market": "Assists",
+   "athleteId": 230315,
+   "home_cbbd": "Seton Hall",
+   "away_cbbd": "Kansas State",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     1.9,
+     10.3,
+     "C",
+     1,
+     -130
+    ]
+   ]
+  },
+  "prop|Oklahoma Sooners|Arizona St Sun Devils|2026-12-05T17:00:00Z|over|Paulius Murauskas|Assists": {
+   "market": "prop",
+   "home": "Oklahoma Sooners",
+   "away": "Arizona St Sun Devils",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "over",
+   "player": "Paulius Murauskas",
+   "prop_market": "Assists",
+   "athleteId": 6885,
+   "home_cbbd": "Oklahoma",
+   "away_cbbd": "Arizona State",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     2.4,
+     19.5,
+     "C",
+     1,
+     -164
+    ]
+   ]
+  },
+  "prop|Oklahoma Sooners|Arizona St Sun Devils|2026-12-05T17:00:00Z|over|Pop Isaacs|Assists": {
+   "market": "prop",
+   "home": "Oklahoma Sooners",
+   "away": "Arizona St Sun Devils",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "over",
+   "player": "Pop Isaacs",
+   "prop_market": "Assists",
+   "athleteId": 7819,
+   "home_cbbd": "Oklahoma",
+   "away_cbbd": "Arizona State",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     3.5,
+     3.7,
+     18.5,
+     "C",
+     1,
+     112
+    ]
+   ]
+  },
+  "prop|Oklahoma Sooners|Arizona St Sun Devils|2026-12-05T17:00:00Z|under|Dillan Shaw|Rebounds": {
+   "market": "prop",
+   "home": "Oklahoma Sooners",
+   "away": "Arizona St Sun Devils",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": "Dillan Shaw",
+   "prop_market": "Rebounds",
+   "athleteId": 201808,
+   "home_cbbd": "Oklahoma",
+   "away_cbbd": "Arizona State",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 9.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     9.5,
+     8.7,
+     20.4,
+     "A",
+     1,
+     -112.0
+    ]
+   ]
+  },
+  "prop|Oklahoma Sooners|Arizona St Sun Devils|2026-12-05T17:00:00Z|over|Paulius Murauskas|Threes": {
+   "market": "prop",
+   "home": "Oklahoma Sooners",
+   "away": "Arizona St Sun Devils",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "over",
+   "player": "Paulius Murauskas",
+   "prop_market": "Threes",
+   "athleteId": 6885,
+   "home_cbbd": "Oklahoma",
+   "away_cbbd": "Arizona State",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     1.7,
+     31.2,
+     "B",
+     1,
+     120
+    ]
+   ]
+  },
+  "prop|Oklahoma Sooners|Arizona St Sun Devils|2026-12-05T17:00:00Z|over|Dillan Shaw|Threes": {
+   "market": "prop",
+   "home": "Oklahoma Sooners",
+   "away": "Arizona St Sun Devils",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "over",
+   "player": "Dillan Shaw",
+   "prop_market": "Threes",
+   "athleteId": 201808,
+   "home_cbbd": "Oklahoma",
+   "away_cbbd": "Arizona State",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     1.8,
+     15.4,
+     "C",
+     1,
+     -123
+    ]
+   ]
+  },
+  "prop|Oklahoma Sooners|Arizona St Sun Devils|2026-12-05T17:00:00Z|over|Xzayvier Brown|Threes": {
+   "market": "prop",
+   "home": "Oklahoma Sooners",
+   "away": "Arizona St Sun Devils",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "over",
+   "player": "Xzayvier Brown",
+   "prop_market": "Threes",
+   "athleteId": 3520,
+   "home_cbbd": "Oklahoma",
+   "away_cbbd": "Arizona State",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     1.9,
+     15.5,
+     "C",
+     1,
+     -135
+    ]
+   ]
+  },
+  "prop|Oklahoma Sooners|Arizona St Sun Devils|2026-12-05T17:00:00Z|over|B.J. Edwards|Threes": {
+   "market": "prop",
+   "home": "Oklahoma Sooners",
+   "away": "Arizona St Sun Devils",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "over",
+   "player": "B.J. Edwards",
+   "prop_market": "Threes",
+   "athleteId": 6148,
+   "home_cbbd": "Oklahoma",
+   "away_cbbd": "Arizona State",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     1.4,
+     12.1,
+     "C",
+     1,
+     146
+    ]
+   ]
+  },
+  "prop|St. John's Red Storm|Arizona Wildcats|2026-12-05T17:00:00Z|under|Quinn Ellis|Assists": {
+   "market": "prop",
+   "home": "St. John's Red Storm",
+   "away": "Arizona Wildcats",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": "Quinn Ellis",
+   "prop_market": "Assists",
+   "athleteId": 232635,
+   "home_cbbd": "St. John's",
+   "away_cbbd": "Arizona",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 6.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     6.5,
+     5.7,
+     24.4,
+     "A",
+     1,
+     -144.0
+    ]
+   ]
+  },
+  "prop|St. John's Red Storm|Arizona Wildcats|2026-12-05T17:00:00Z|under|Tounde Yessoufou|Rebounds": {
+   "market": "prop",
+   "home": "St. John's Red Storm",
+   "away": "Arizona Wildcats",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": "Tounde Yessoufou",
+   "prop_market": "Rebounds",
+   "athleteId": 198155,
+   "home_cbbd": "St. John's",
+   "away_cbbd": "Arizona",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 6.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     6.5,
+     5.6,
+     11.7,
+     "B",
+     1,
+     -144.0
+    ]
+   ]
+  },
+  "prop|St. John's Red Storm|Arizona Wildcats|2026-12-05T17:00:00Z|under|Motiejus Krivas|Points": {
+   "market": "prop",
+   "home": "St. John's Red Storm",
+   "away": "Arizona Wildcats",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": "Motiejus Krivas",
+   "prop_market": "Points",
+   "athleteId": 274,
+   "home_cbbd": "St. John's",
+   "away_cbbd": "Arizona",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 18.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     18.5,
+     17.0,
+     18.9,
+     "B",
+     1,
+     -108.0
+    ]
+   ]
+  },
+  "prop|St. John's Red Storm|Arizona Wildcats|2026-12-05T17:00:00Z|under|Derek Dixon|Points": {
+   "market": "prop",
+   "home": "St. John's Red Storm",
+   "away": "Arizona Wildcats",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": "Derek Dixon",
+   "prop_market": "Points",
+   "athleteId": 200978,
+   "home_cbbd": "St. John's",
+   "away_cbbd": "Arizona",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 11.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     11.5,
+     11.0,
+     12.7,
+     "B",
+     1,
+     108.0
+    ]
+   ]
+  },
+  "prop|St. John's Red Storm|Arizona Wildcats|2026-12-05T17:00:00Z|under|Caleb Holt|Points": {
+   "market": "prop",
+   "home": "St. John's Red Storm",
+   "away": "Arizona Wildcats",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": "Caleb Holt",
+   "prop_market": "Points",
+   "athleteId": 223164,
+   "home_cbbd": "St. John's",
+   "away_cbbd": "Arizona",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 19.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     19.5,
+     16.8,
+     38.1,
+     "A",
+     1,
+     -105.0
+    ]
+   ]
+  },
+  "prop|St. John's Red Storm|Arizona Wildcats|2026-12-05T17:00:00Z|under|Caleb Holt|Threes": {
+   "market": "prop",
+   "home": "St. John's Red Storm",
+   "away": "Arizona Wildcats",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": "Caleb Holt",
+   "prop_market": "Threes",
+   "athleteId": 223164,
+   "home_cbbd": "St. John's",
+   "away_cbbd": "Arizona",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     1.3,
+     11.5,
+     "B",
+     1,
+     -112.0
+    ]
+   ]
+  },
+  "prop|Baylor Bears|Memphis Tigers|2026-12-05T17:00:00Z|over|Brett Decker Jr.|Assists": {
+   "market": "prop",
+   "home": "Baylor Bears",
+   "away": "Memphis Tigers",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "over",
+   "player": "Brett Decker Jr.",
+   "prop_market": "Assists",
+   "athleteId": 1097,
+   "home_cbbd": "Baylor",
+   "away_cbbd": "Memphis",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     1.4,
+     19.7,
+     "C",
+     1,
+     152
+    ]
+   ]
+  },
+  "prop|Baylor Bears|Memphis Tigers|2026-12-05T17:00:00Z|under|Kayden Mingo|Assists": {
+   "market": "prop",
+   "home": "Baylor Bears",
+   "away": "Memphis Tigers",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": "Kayden Mingo",
+   "prop_market": "Assists",
+   "athleteId": 201412,
+   "home_cbbd": "Baylor",
+   "away_cbbd": "Memphis",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 4.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     4.5,
+     4.4,
+     11.5,
+     "B",
+     1,
+     107.0
+    ]
+   ]
+  },
+  "prop|Baylor Bears|Memphis Tigers|2026-12-05T17:00:00Z|under|Dylan Mingo|Points": {
+   "market": "prop",
+   "home": "Baylor Bears",
+   "away": "Memphis Tigers",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": "Dylan Mingo",
+   "prop_market": "Points",
+   "athleteId": 223300,
+   "home_cbbd": "Baylor",
+   "away_cbbd": "Memphis",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 12.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     12.5,
+     11.1,
+     13.5,
+     "B",
+     1,
+     -115.0
+    ]
+   ]
+  },
+  "prop|Baylor Bears|Memphis Tigers|2026-12-05T17:00:00Z|under|Isaac Williams IV|Points": {
+   "market": "prop",
+   "home": "Baylor Bears",
+   "away": "Memphis Tigers",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": "Isaac Williams IV",
+   "prop_market": "Points",
+   "athleteId": 352,
+   "home_cbbd": "Baylor",
+   "away_cbbd": "Memphis",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 11.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     11.5,
+     9.7,
+     17.7,
+     "B",
+     1,
+     -118.0
+    ]
+   ]
+  },
+  "prop|Baylor Bears|Memphis Tigers|2026-12-05T17:00:00Z|over|Isaac Williams IV|Threes": {
+   "market": "prop",
+   "home": "Baylor Bears",
+   "away": "Memphis Tigers",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "over",
+   "player": "Isaac Williams IV",
+   "prop_market": "Threes",
+   "athleteId": 352,
+   "home_cbbd": "Baylor",
+   "away_cbbd": "Memphis",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 0.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     0.5,
+     0.9,
+     19.2,
+     "C",
+     1,
+     -130
+    ]
+   ]
+  },
+  "prop|Baylor Bears|Memphis Tigers|2026-12-05T17:00:00Z|over|Kayden Mingo|Threes": {
+   "market": "prop",
+   "home": "Baylor Bears",
+   "away": "Memphis Tigers",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "over",
+   "player": "Kayden Mingo",
+   "prop_market": "Threes",
+   "athleteId": 201412,
+   "home_cbbd": "Baylor",
+   "away_cbbd": "Memphis",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     1.9,
+     11.0,
+     "C",
+     1,
+     -149
+    ]
+   ]
+  },
+  "prop|Michigan Wolverines|Louisville Cardinals|2026-12-05T17:00:00Z|under|Elliot Cadeau|Assists": {
+   "market": "prop",
+   "home": "Michigan Wolverines",
+   "away": "Louisville Cardinals",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": "Elliot Cadeau",
+   "prop_market": "Assists",
+   "athleteId": 237,
+   "home_cbbd": "Michigan",
+   "away_cbbd": "Louisville",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 7.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     7.5,
+     6.3,
+     31.3,
+     "B",
+     1,
+     -160.0
+    ]
+   ]
+  },
+  "prop|Michigan Wolverines|Louisville Cardinals|2026-12-05T17:00:00Z|under|J.P. Estrella|Points": {
+   "market": "prop",
+   "home": "Michigan Wolverines",
+   "away": "Louisville Cardinals",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": "J.P. Estrella",
+   "prop_market": "Points",
+   "athleteId": 307,
+   "home_cbbd": "Michigan",
+   "away_cbbd": "Louisville",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 16.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     16.5,
+     14.6,
+     23.2,
+     "A",
+     1,
+     -110.0
+    ]
+   ]
+  },
+  "prop|Michigan Wolverines|Louisville Cardinals|2026-12-05T17:00:00Z|over|Elliot Cadeau|Points": {
+   "market": "prop",
+   "home": "Michigan Wolverines",
+   "away": "Louisville Cardinals",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "over",
+   "player": "Elliot Cadeau",
+   "prop_market": "Points",
+   "athleteId": 237,
+   "home_cbbd": "Michigan",
+   "away_cbbd": "Louisville",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 13.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     13.5,
+     14.1,
+     10.9,
+     "C",
+     1,
+     102
+    ]
+   ]
+  },
+  "prop|Michigan Wolverines|Louisville Cardinals|2026-12-05T17:00:00Z|under|Moustapha Thiam|Rebounds": {
+   "market": "prop",
+   "home": "Michigan Wolverines",
+   "away": "Louisville Cardinals",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": "Moustapha Thiam",
+   "prop_market": "Rebounds",
+   "athleteId": 333,
+   "home_cbbd": "Michigan",
+   "away_cbbd": "Louisville",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 9.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     9.5,
+     8.4,
+     24.6,
+     "A",
+     1,
+     -122.0
+    ]
+   ]
+  },
+  "prop|Michigan Wolverines|Louisville Cardinals|2026-12-05T17:00:00Z|over|Elliot Cadeau|Threes": {
+   "market": "prop",
+   "home": "Michigan Wolverines",
+   "away": "Louisville Cardinals",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "over",
+   "player": "Elliot Cadeau",
+   "prop_market": "Threes",
+   "athleteId": 237,
+   "home_cbbd": "Michigan",
+   "away_cbbd": "Louisville",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     2.0,
+     23.0,
+     "B",
+     1,
+     -130
+    ]
+   ]
+  },
+  "prop|Michigan Wolverines|Louisville Cardinals|2026-12-05T17:00:00Z|over|J.P. Estrella|Threes": {
+   "market": "prop",
+   "home": "Michigan Wolverines",
+   "away": "Louisville Cardinals",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "over",
+   "player": "J.P. Estrella",
+   "prop_market": "Threes",
+   "athleteId": 307,
+   "home_cbbd": "Michigan",
+   "away_cbbd": "Louisville",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 0.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     0.5,
+     0.6,
+     17.0,
+     "C",
+     1,
+     110
+    ]
+   ]
+  },
+  "prop|Creighton Bluejays|Nebraska Cornhuskers|2026-12-05T18:00:00Z|under|Boden Kapke|Points": {
+   "market": "prop",
+   "home": "Creighton Bluejays",
+   "away": "Nebraska Cornhuskers",
+   "kickoff": "2026-12-05T18:00:00Z",
+   "side": "under",
+   "player": "Boden Kapke",
+   "prop_market": "Points",
+   "athleteId": 1500,
+   "home_cbbd": "Creighton",
+   "away_cbbd": "Nebraska",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 11.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     11.5,
+     9.8,
+     11.3,
+     "B",
+     1,
+     -130.0
+    ]
+   ]
+  },
+  "prop|Creighton Bluejays|Nebraska Cornhuskers|2026-12-05T18:00:00Z|under|Pryce Sandfort|Points": {
+   "market": "prop",
+   "home": "Creighton Bluejays",
+   "away": "Nebraska Cornhuskers",
+   "kickoff": "2026-12-05T18:00:00Z",
+   "side": "under",
+   "player": "Pryce Sandfort",
+   "prop_market": "Points",
+   "athleteId": 5485,
+   "home_cbbd": "Creighton",
+   "away_cbbd": "Nebraska",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 20.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     20.5,
+     17.4,
+     36.3,
+     "A",
+     1,
+     -115.0
+    ]
+   ]
+  },
+  "prop|Creighton Bluejays|Nebraska Cornhuskers|2026-12-05T18:00:00Z|under|Wes Enis|Points": {
+   "market": "prop",
+   "home": "Creighton Bluejays",
+   "away": "Nebraska Cornhuskers",
+   "kickoff": "2026-12-05T18:00:00Z",
+   "side": "under",
+   "player": "Wes Enis",
+   "prop_market": "Points",
+   "athleteId": 202225,
+   "home_cbbd": "Creighton",
+   "away_cbbd": "Nebraska",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 19.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     19.5,
+     17.5,
+     18.1,
+     "B",
+     1,
+     -123.0
+    ]
+   ]
+  },
+  "prop|Creighton Bluejays|Nebraska Cornhuskers|2026-12-05T18:00:00Z|under|Pryce Sandfort|Rebounds": {
+   "market": "prop",
+   "home": "Creighton Bluejays",
+   "away": "Nebraska Cornhuskers",
+   "kickoff": "2026-12-05T18:00:00Z",
+   "side": "under",
+   "player": "Pryce Sandfort",
+   "prop_market": "Rebounds",
+   "athleteId": 5485,
+   "home_cbbd": "Creighton",
+   "away_cbbd": "Nebraska",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     5.5,
+     4.8,
+     17.1,
+     "B",
+     1,
+     -112.0
+    ]
+   ]
+  },
+  "prop|Creighton Bluejays|Nebraska Cornhuskers|2026-12-05T18:00:00Z|under|Boden Kapke|Rebounds": {
+   "market": "prop",
+   "home": "Creighton Bluejays",
+   "away": "Nebraska Cornhuskers",
+   "kickoff": "2026-12-05T18:00:00Z",
+   "side": "under",
+   "player": "Boden Kapke",
+   "prop_market": "Rebounds",
+   "athleteId": 1500,
+   "home_cbbd": "Creighton",
+   "away_cbbd": "Nebraska",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 4.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     4.5,
+     4.2,
+     15.7,
+     "B",
+     1,
+     108.0
+    ]
+   ]
+  },
+  "prop|Creighton Bluejays|Nebraska Cornhuskers|2026-12-05T18:00:00Z|over|BJ Davis|Rebounds": {
+   "market": "prop",
+   "home": "Creighton Bluejays",
+   "away": "Nebraska Cornhuskers",
+   "kickoff": "2026-12-05T18:00:00Z",
+   "side": "over",
+   "player": "BJ Davis",
+   "prop_market": "Rebounds",
+   "athleteId": 8456,
+   "home_cbbd": "Creighton",
+   "away_cbbd": "Nebraska",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 4.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     4.5,
+     4.8,
+     23.5,
+     "B",
+     1,
+     124
+    ]
+   ]
+  },
+  "prop|Creighton Bluejays|Nebraska Cornhuskers|2026-12-05T18:00:00Z|under|Braden Frager|Threes": {
+   "market": "prop",
+   "home": "Creighton Bluejays",
+   "away": "Nebraska Cornhuskers",
+   "kickoff": "2026-12-05T18:00:00Z",
+   "side": "under",
+   "player": "Braden Frager",
+   "prop_market": "Threes",
+   "athleteId": 5587,
+   "home_cbbd": "Creighton",
+   "away_cbbd": "Nebraska",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 2.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     2.5,
+     2.2,
+     11.0,
+     "B",
+     1,
+     -120.0
+    ]
+   ]
+  },
+  "prop|Creighton Bluejays|Nebraska Cornhuskers|2026-12-05T18:00:00Z|under|Austin Swartz|Threes": {
+   "market": "prop",
+   "home": "Creighton Bluejays",
+   "away": "Nebraska Cornhuskers",
+   "kickoff": "2026-12-05T18:00:00Z",
+   "side": "under",
+   "player": "Austin Swartz",
+   "prop_market": "Threes",
+   "athleteId": 3080,
+   "home_cbbd": "Creighton",
+   "away_cbbd": "Nebraska",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 2.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     2.5,
+     1.5,
+     21.7,
+     "B",
+     1,
+     -222.0
+    ]
+   ]
+  },
+  "prop|Notre Dame Fighting Irish|TCU Horned Frogs|2026-12-05T19:00:00Z|over|Tanner Toolson|Assists": {
+   "market": "prop",
+   "home": "Notre Dame Fighting Irish",
+   "away": "TCU Horned Frogs",
+   "kickoff": "2026-12-05T19:00:00Z",
+   "side": "over",
+   "player": "Tanner Toolson",
+   "prop_market": "Assists",
+   "athleteId": 4438,
+   "home_cbbd": "Notre Dame",
+   "away_cbbd": "TCU",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     1.3,
+     11.8,
+     "C",
+     1,
+     161
+    ]
+   ]
+  },
+  "prop|Notre Dame Fighting Irish|TCU Horned Frogs|2026-12-05T19:00:00Z|over|Brock Harding|Threes": {
+   "market": "prop",
+   "home": "Notre Dame Fighting Irish",
+   "away": "TCU Horned Frogs",
+   "kickoff": "2026-12-05T19:00:00Z",
+   "side": "over",
+   "player": "Brock Harding",
+   "prop_market": "Threes",
+   "athleteId": 5482,
+   "home_cbbd": "Notre Dame",
+   "away_cbbd": "TCU",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     1.5,
+     13.4,
+     "C",
+     1,
+     124
+    ]
+   ]
+  },
+  "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|under|Tamin Lipsey|Assists": {
+   "market": "prop",
+   "home": "Iowa State Cyclones",
+   "away": "Purdue Boilermakers",
+   "kickoff": "2026-12-06T01:00:00Z",
+   "side": "under",
+   "player": "Tamin Lipsey",
+   "prop_market": "Assists",
+   "athleteId": 144,
+   "home_cbbd": "Iowa State",
+   "away_cbbd": "Purdue",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     5.5,
+     5.1,
+     15.9,
+     "B",
+     1,
+     -112.0
+    ]
+   ]
+  },
+  "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|over|Ryan Prather Jr.|Assists": {
+   "market": "prop",
+   "home": "Iowa State Cyclones",
+   "away": "Purdue Boilermakers",
+   "kickoff": "2026-12-06T01:00:00Z",
+   "side": "over",
+   "player": "Ryan Prather Jr.",
+   "prop_market": "Assists",
+   "athleteId": 3305,
+   "home_cbbd": "Iowa State",
+   "away_cbbd": "Purdue",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     2.4,
+     18.3,
+     "C",
+     1,
+     -172
+    ]
+   ]
+  },
+  "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|under|Antione West Jr|Assists": {
+   "market": "prop",
+   "home": "Iowa State Cyclones",
+   "away": "Purdue Boilermakers",
+   "kickoff": "2026-12-06T01:00:00Z",
+   "side": "under",
+   "player": "Antione West Jr",
+   "prop_market": "Assists",
+   "athleteId": 201573,
+   "home_cbbd": "Iowa State",
+   "away_cbbd": "Purdue",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 2.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     2.5,
+     2.3,
+     14.4,
+     "B",
+     1,
+     104.0
+    ]
+   ]
+  },
+  "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|over|C.J. Cox|Assists": {
+   "market": "prop",
+   "home": "Iowa State Cyclones",
+   "away": "Purdue Boilermakers",
+   "kickoff": "2026-12-06T01:00:00Z",
+   "side": "over",
+   "player": "C.J. Cox",
+   "prop_market": "Assists",
+   "athleteId": 375,
+   "home_cbbd": "Iowa State",
+   "away_cbbd": "Purdue",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     1.7,
+     17.2,
+     "C",
+     1,
+     107
+    ]
+   ]
+  },
+  "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|under|Tre Singleton|Points": {
+   "market": "prop",
+   "home": "Iowa State Cyclones",
+   "away": "Purdue Boilermakers",
+   "kickoff": "2026-12-06T01:00:00Z",
+   "side": "under",
+   "player": "Tre Singleton",
+   "prop_market": "Points",
+   "athleteId": 201177,
+   "home_cbbd": "Iowa State",
+   "away_cbbd": "Purdue",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 17.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     17.5,
+     15.2,
+     27.5,
+     "A",
+     1,
+     -112.0
+    ]
+   ]
+  },
+  "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|under|Antione West Jr|Points": {
+   "market": "prop",
+   "home": "Iowa State Cyclones",
+   "away": "Purdue Boilermakers",
+   "kickoff": "2026-12-06T01:00:00Z",
+   "side": "under",
+   "player": "Antione West Jr",
+   "prop_market": "Points",
+   "athleteId": 201573,
+   "home_cbbd": "Iowa State",
+   "away_cbbd": "Purdue",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 15.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     15.5,
+     14.1,
+     14.8,
+     "B",
+     1,
+     -112.0
+    ]
+   ]
+  },
+  "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|under|Daniel Jacobsen|Points": {
+   "market": "prop",
+   "home": "Iowa State Cyclones",
+   "away": "Purdue Boilermakers",
+   "kickoff": "2026-12-06T01:00:00Z",
+   "side": "under",
+   "player": "Daniel Jacobsen",
+   "prop_market": "Points",
+   "athleteId": 367,
+   "home_cbbd": "Iowa State",
+   "away_cbbd": "Purdue",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 12.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     12.5,
+     11.6,
+     11.1,
+     "B",
+     1,
+     -106.0
+    ]
+   ]
+  },
+  "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|under|Daniel Jacobsen|Rebounds": {
+   "market": "prop",
+   "home": "Iowa State Cyclones",
+   "away": "Purdue Boilermakers",
+   "kickoff": "2026-12-06T01:00:00Z",
+   "side": "under",
+   "player": "Daniel Jacobsen",
+   "prop_market": "Rebounds",
+   "athleteId": 367,
+   "home_cbbd": "Iowa State",
+   "away_cbbd": "Purdue",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 6.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     6.5,
+     5.2,
+     33.5,
+     "A",
+     1,
+     -114.0
+    ]
+   ]
+  },
+  "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|under|Ryan Prather Jr.|Threes": {
+   "market": "prop",
+   "home": "Iowa State Cyclones",
+   "away": "Purdue Boilermakers",
+   "kickoff": "2026-12-06T01:00:00Z",
+   "side": "under",
+   "player": "Ryan Prather Jr.",
+   "prop_market": "Threes",
+   "athleteId": 3305,
+   "home_cbbd": "Iowa State",
+   "away_cbbd": "Purdue",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 2.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     2.5,
+     2.2,
+     10.1,
+     "B",
+     1,
+     -133.0
+    ]
+   ]
+  },
+  "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|under|Davis Fogle|Assists": {
+   "market": "prop",
+   "home": "UCLA Bruins",
+   "away": "Gonzaga Bulldogs",
+   "kickoff": "2026-12-06T04:30:00Z",
+   "side": "under",
+   "player": "Davis Fogle",
+   "prop_market": "Assists",
+   "athleteId": 199439,
+   "home_cbbd": "UCLA",
+   "away_cbbd": "Gonzaga",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     3.5,
+     3.1,
+     18.6,
+     "B",
+     1,
+     -105.0
+    ]
+   ]
+  },
+  "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Eric Dailey Jr.|Assists": {
+   "market": "prop",
+   "home": "UCLA Bruins",
+   "away": "Gonzaga Bulldogs",
+   "kickoff": "2026-12-06T04:30:00Z",
+   "side": "over",
+   "player": "Eric Dailey Jr.",
+   "prop_market": "Assists",
+   "athleteId": 530,
+   "home_cbbd": "UCLA",
+   "away_cbbd": "Gonzaga",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     2.0,
+     22.3,
+     "B",
+     1,
+     -112
+    ]
+   ]
+  },
+  "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Jaylen Petty|Assists": {
+   "market": "prop",
+   "home": "UCLA Bruins",
+   "away": "Gonzaga Bulldogs",
+   "kickoff": "2026-12-06T04:30:00Z",
+   "side": "over",
+   "player": "Jaylen Petty",
+   "prop_market": "Assists",
+   "athleteId": 202578,
+   "home_cbbd": "UCLA",
+   "away_cbbd": "Gonzaga",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 2.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     2.5,
+     2.4,
+     10.0,
+     "C",
+     1,
+     136
+    ]
+   ]
+  },
+  "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|under|Xaivian Lee|Assists": {
+   "market": "prop",
+   "home": "UCLA Bruins",
+   "away": "Gonzaga Bulldogs",
+   "kickoff": "2026-12-06T04:30:00Z",
+   "side": "under",
+   "player": "Xaivian Lee",
+   "prop_market": "Assists",
+   "athleteId": 3386,
+   "home_cbbd": "UCLA",
+   "away_cbbd": "Gonzaga",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     5.5,
+     4.8,
+     13.5,
+     "B",
+     1,
+     -156.0
+    ]
+   ]
+  },
+  "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|under|Davis Fogle|Points": {
+   "market": "prop",
+   "home": "UCLA Bruins",
+   "away": "Gonzaga Bulldogs",
+   "kickoff": "2026-12-06T04:30:00Z",
+   "side": "under",
+   "player": "Davis Fogle",
+   "prop_market": "Points",
+   "athleteId": 199439,
+   "home_cbbd": "UCLA",
+   "away_cbbd": "Gonzaga",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 15.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     15.5,
+     13.1,
+     31.4,
+     "A",
+     1,
+     -108.0
+    ]
+   ]
+  },
+  "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|under|Trent Perry|Points": {
+   "market": "prop",
+   "home": "UCLA Bruins",
+   "away": "Gonzaga Bulldogs",
+   "kickoff": "2026-12-06T04:30:00Z",
+   "side": "under",
+   "player": "Trent Perry",
+   "prop_market": "Points",
+   "athleteId": 536,
+   "home_cbbd": "UCLA",
+   "away_cbbd": "Gonzaga",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 14.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     14.5,
+     12.9,
+     18.9,
+     "B",
+     1,
+     -112.0
+    ]
+   ]
+  },
+  "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|under|Braden Huff|Rebounds": {
+   "market": "prop",
+   "home": "UCLA Bruins",
+   "away": "Gonzaga Bulldogs",
+   "kickoff": "2026-12-06T04:30:00Z",
+   "side": "under",
+   "player": "Braden Huff",
+   "prop_market": "Rebounds",
+   "athleteId": 177,
+   "home_cbbd": "UCLA",
+   "away_cbbd": "Gonzaga",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     5.5,
+     4.9,
+     15.1,
+     "B",
+     1,
+     -108.0
+    ]
+   ]
+  },
+  "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Jaylen Petty|Rebounds": {
+   "market": "prop",
+   "home": "UCLA Bruins",
+   "away": "Gonzaga Bulldogs",
+   "kickoff": "2026-12-06T04:30:00Z",
+   "side": "over",
+   "player": "Jaylen Petty",
+   "prop_market": "Rebounds",
+   "athleteId": 202578,
+   "home_cbbd": "UCLA",
+   "away_cbbd": "Gonzaga",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     3.5,
+     4.5,
+     14.1,
+     "C",
+     1,
+     -141
+    ]
+   ]
+  },
+  "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Trent Perry|Rebounds": {
+   "market": "prop",
+   "home": "UCLA Bruins",
+   "away": "Gonzaga Bulldogs",
+   "kickoff": "2026-12-06T04:30:00Z",
+   "side": "over",
+   "player": "Trent Perry",
+   "prop_market": "Rebounds",
+   "athleteId": 536,
+   "home_cbbd": "UCLA",
+   "away_cbbd": "Gonzaga",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     3.5,
+     3.9,
+     10.5,
+     "C",
+     1,
+     -105
+    ]
+   ]
+  },
+  "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Eric Dailey Jr.|Threes": {
+   "market": "prop",
+   "home": "UCLA Bruins",
+   "away": "Gonzaga Bulldogs",
+   "kickoff": "2026-12-06T04:30:00Z",
+   "side": "over",
+   "player": "Eric Dailey Jr.",
+   "prop_market": "Threes",
+   "athleteId": 530,
+   "home_cbbd": "UCLA",
+   "away_cbbd": "Gonzaga",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 0.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     0.5,
+     0.9,
+     11.3,
+     "C",
+     1,
+     -135
+    ]
+   ]
+  },
+  "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Jaylen Petty|Threes": {
+   "market": "prop",
+   "home": "UCLA Bruins",
+   "away": "Gonzaga Bulldogs",
+   "kickoff": "2026-12-06T04:30:00Z",
+   "side": "over",
+   "player": "Jaylen Petty",
+   "prop_market": "Threes",
+   "athleteId": 202578,
+   "home_cbbd": "UCLA",
+   "away_cbbd": "Gonzaga",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     1.5,
+     2.2,
+     24.9,
+     "B",
+     1,
+     -159
+    ]
+   ]
+  },
+  "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Xavier Booker|Threes": {
+   "market": "prop",
+   "home": "UCLA Bruins",
+   "away": "Gonzaga Bulldogs",
+   "kickoff": "2026-12-06T04:30:00Z",
+   "side": "over",
+   "player": "Xavier Booker",
+   "prop_market": "Threes",
+   "athleteId": 2472,
+   "home_cbbd": "UCLA",
+   "away_cbbd": "Gonzaga",
+   "first": {
+    "at": "2026-12-04T22:59:25.064737+00:00",
+    "line": 0.5
+   },
+   "h": [
+    [
+     "2026-12-04T22:59:25.064737+00:00",
+     0.5,
+     0.9,
+     11.5,
+     "C",
+     1,
+     -141
+    ]
+   ]
   }
  },
- "updated": "2026-12-04T11:05:03.152152+00:00"
+ "updated": "2026-12-04T22:59:25.064737+00:00"
 }
