@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T21:35:26.538947+00:00",
+  "generated_at": "2026-12-04T11:05:03.152152+00:00",
   "season": 2027,
   "demo": false,
   "rules": {
@@ -68,268 +68,43 @@
    "moneyline_official": false
   },
   "unmatched": [
-   "Idaho Vandals at N Colorado Bears",
-   "UC Santa Barbara Gauchos at CSU Bakersfield Roadrunners",
-   "Sacramento St Hornets at CSU Fullerton Titans",
-   "Cal Poly Mustangs at CSU Northridge Matadors",
-   "Cal Baptist Lancers at UC San Diego Tritons",
    "Mt. St. Mary's Mountaineers at Niagara Purple Eagles"
   ],
   "spread_sd": 11.96
  },
  "games": [
   {
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_school": "Indiana",
-   "away_school": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": -37.5,
-   "market_total": 143.5,
-   "ml_home": null,
-   "ml_away": null,
-   "enough_games": true,
-   "model_margin": 38.5,
-   "model_spread": -38.5,
-   "model_total": 143.6,
-   "home_win_prob": 0.999,
-   "drivers_spread": [
-    [
-     "Elo",
-     12.0
-    ],
-    [
-     "Last season",
-     3.9
-    ],
-    [
-     "Four factors",
-     -0.3
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Tempo",
-     -3.2
-    ],
-    [
-     "Last season",
-     2.9
-    ],
-    [
-     "Four factors",
-     -1.6
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     -1.2
-    ],
-    [
-     "Rest",
-     -0.7
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 126.9,
-    "r_adj_def": 96.0,
-    "r_tempo": 67.9,
-    "r_efg_o": 54.087,
-    "r_efg_d": 47.712,
-    "r_tov_o": 16.164,
-    "r_tov_d": 18.287,
-    "r_orb_o": 36.05,
-    "r_orb_d": 30.729,
-    "r_ftr_o": 48.771,
-    "r_ftr_d": 33.909,
-    "r_three_rate_o": 0.39,
-    "prior_net": 20.0,
-    "games_prior": 9.0
-   },
-   "home_rest": 1.9,
-   "away_stats": {
-    "r_adj_off": 97.0,
-    "r_adj_def": 112.2,
-    "r_tempo": 65.2,
-    "r_efg_o": 45.617,
-    "r_efg_d": 51.347,
-    "r_tov_o": 19.045,
-    "r_tov_d": 17.041,
-    "r_orb_o": 34.351,
-    "r_orb_d": 27.755,
-    "r_ftr_o": 39.561,
-    "r_ftr_d": 39.299,
-    "r_three_rate_o": 0.367,
-    "prior_net": -30.2,
-    "games_prior": 10.0
-   },
-   "away_rest": 2.9,
-   "spread_play": {
-    "side": "home",
-    "edge": 1.0,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 1.0 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "over",
-    "edge": 0.1,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 0.1 (needs 5+)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "Vermont Catamounts",
-   "away": "Princeton Tigers",
-   "home_school": "Vermont",
-   "away_school": "Princeton",
-   "kickoff": "2026-12-03T23:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": 2.5,
-   "market_total": 137.5,
-   "ml_home": 120.0,
-   "ml_away": -142.0,
-   "enough_games": true,
-   "model_margin": 3.7,
-   "model_spread": -3.7,
-   "model_total": 140.1,
-   "home_win_prob": 0.621,
-   "drivers_spread": [
-    [
-     "Elo",
-     -2.6
-    ],
-    [
-     "Four factors",
-     -0.6
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     -0.1
-    ],
-    [
-     "Rest",
-     0.1
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Tempo",
-     -4.1
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     -2.6
-    ],
-    [
-     "Last season",
-     1.8
-    ],
-    [
-     "Four factors",
-     0.8
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 112.4,
-    "r_adj_def": 118.4,
-    "r_tempo": 62.9,
-    "r_efg_o": 52.202,
-    "r_efg_d": 54.291,
-    "r_tov_o": 14.19,
-    "r_tov_d": 12.165,
-    "r_orb_o": 32.392,
-    "r_orb_d": 28.577,
-    "r_ftr_o": 28.92,
-    "r_ftr_d": 24.556,
-    "r_three_rate_o": 0.362,
-    "prior_net": -5.5,
-    "games_prior": 10.0
-   },
-   "home_rest": 4.1,
-   "away_stats": {
-    "r_adj_off": 110.4,
-    "r_adj_def": 102.0,
-    "r_tempo": 66.6,
-    "r_efg_o": 50.757,
-    "r_efg_d": 51.257,
-    "r_tov_o": 14.542,
-    "r_tov_d": 18.887,
-    "r_orb_o": 30.855,
-    "r_orb_d": 26.674,
-    "r_ftr_o": 29.105,
-    "r_ftr_d": 40.452,
-    "r_three_rate_o": 0.513,
-    "prior_net": -7.4,
-    "games_prior": 9.0
-   },
-   "away_rest": 5.2,
-   "spread_play": {
-    "side": "home",
-    "edge": 6.2,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 6.2 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "over",
-    "edge": 2.6,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 2.6 (needs 5+)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "Le Moyne Dolphins",
-   "away": "Binghamton Bearcats",
-   "home_school": "Le Moyne",
-   "away_school": "Binghamton",
-   "kickoff": "2026-12-04T00:00:00Z",
+   "home": "Bryant Bulldogs",
+   "away": "Brown Bears",
+   "home_school": "Bryant",
+   "away_school": "Brown",
+   "kickoff": "2026-12-04T23:00:00Z",
    "book": "draftkings",
    "neutral": false,
    "market_spread": -2.5,
-   "market_total": 147.5,
+   "market_total": 137.5,
    "ml_home": -142.0,
    "ml_away": 120.0,
    "enough_games": true,
-   "model_margin": 6.0,
-   "model_spread": -6.0,
-   "model_total": 139.3,
-   "home_win_prob": 0.692,
+   "model_margin": 4.4,
+   "model_spread": -4.4,
+   "model_total": 140.2,
+   "home_win_prob": 0.645,
    "drivers_spread": [
     [
-     "Elo",
-     -1.6
-    ],
-    [
      "Last season",
-     0.4
+     -1.5
     ],
     [
      "Four factors",
-     0.3
+     -1.0
     ],
     [
      "Efficiency (per 100 poss)",
-     -0.2
+     -0.3
     ],
     [
-     "Tempo",
+     "Elo",
      -0.2
     ]
    ],
@@ -339,807 +114,64 @@
      -2.4
     ],
     [
+     "Last season",
+     -2.2
+    ],
+    [
      "Tempo",
      -2.1
     ],
     [
-     "Last season",
-     -2.1
-    ],
-    [
      "Four factors",
-     -1.1
-    ],
-    [
-     "Rest",
-     0.2
+     0.5
     ]
    ],
    "home_stats": {
-    "r_adj_off": 100.8,
-    "r_adj_def": 111.9,
-    "r_tempo": 69.6,
-    "r_efg_o": 50.824,
-    "r_efg_d": 49.37,
-    "r_tov_o": 21.899,
-    "r_tov_d": 16.369,
-    "r_orb_o": 28.436,
-    "r_orb_d": 34.545,
-    "r_ftr_o": 31.514,
-    "r_ftr_d": 34.771,
-    "r_three_rate_o": 0.488,
-    "prior_net": -12.1,
+    "r_adj_off": 107.7,
+    "r_adj_def": 101.6,
+    "r_tempo": 65.9,
+    "r_efg_o": 52.221,
+    "r_efg_d": 47.579,
+    "r_tov_o": 16.595,
+    "r_tov_d": 15.939,
+    "r_orb_o": 26.867,
+    "r_orb_d": 28.608,
+    "r_ftr_o": 28.015,
+    "r_ftr_d": 33.186,
+    "r_three_rate_o": 0.542,
+    "prior_net": -22.9,
     "games_prior": 10.0
    },
-   "home_rest": 4.2,
+   "home_rest": 3.0,
    "away_stats": {
-    "r_adj_off": 103.2,
-    "r_adj_def": 111.9,
-    "r_tempo": 65.7,
-    "r_efg_o": 52.632,
-    "r_efg_d": 52.14,
-    "r_tov_o": 17.776,
-    "r_tov_d": 16.711,
-    "r_orb_o": 27.005,
-    "r_orb_d": 28.638,
-    "r_ftr_o": 35.862,
-    "r_ftr_d": 43.118,
-    "r_three_rate_o": 0.359,
-    "prior_net": -26.8,
-    "games_prior": 9.0
+    "r_adj_off": 104.2,
+    "r_adj_def": 112.7,
+    "r_tempo": 68.3,
+    "r_efg_o": 49.55,
+    "r_efg_d": 48.205,
+    "r_tov_o": 18.084,
+    "r_tov_d": 18.449,
+    "r_orb_o": 36.642,
+    "r_orb_d": 32.07,
+    "r_ftr_o": 29.966,
+    "r_ftr_d": 53.138,
+    "r_three_rate_o": 0.366,
+    "prior_net": -11.5,
+    "games_prior": 10.0
    },
    "away_rest": 3.0,
    "spread_play": {
     "side": "home",
-    "edge": 3.5,
+    "edge": 1.9,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 3.5 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "under",
-    "edge": 8.2,
-    "tier": "5-10",
-    "tier_pts": 1,
-    "official": true,
-    "why_not": "",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "VCU Rams",
-   "away": "Coppin St Eagles",
-   "home_school": "VCU",
-   "away_school": "Coppin State",
-   "kickoff": "2026-12-04T00:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": -30.5,
-   "market_total": 138.5,
-   "ml_home": null,
-   "ml_away": null,
-   "enough_games": true,
-   "model_margin": 23.3,
-   "model_spread": -23.3,
-   "model_total": 140.5,
-   "home_win_prob": 0.974,
-   "drivers_spread": [
-    [
-     "Last season",
-     7.0
-    ],
-    [
-     "Elo",
-     -0.6
-    ],
-    [
-     "Four factors",
-     -0.4
-    ],
-    [
-     "Rest",
-     0.3
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     -0.1
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Efficiency (per 100 poss)",
-     -2.7
-    ],
-    [
-     "Tempo",
-     -2.3
-    ],
-    [
-     "Last season",
-     1.1
-    ],
-    [
-     "Four factors",
-     -0.7
-    ],
-    [
-     "Rest",
-     -0.3
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 119.0,
-    "r_adj_def": 103.4,
-    "r_tempo": 66.8,
-    "r_efg_o": 54.147,
-    "r_efg_d": 54.438,
-    "r_tov_o": 15.222,
-    "r_tov_d": 20.423,
-    "r_orb_o": 30.577,
-    "r_orb_d": 26.742,
-    "r_ftr_o": 48.224,
-    "r_ftr_d": 37.544,
-    "r_three_rate_o": 0.449,
-    "prior_net": 17.2,
-    "games_prior": 7.0
-   },
-   "home_rest": 7.9,
-   "away_stats": {
-    "r_adj_off": 105.5,
-    "r_adj_def": 91.2,
-    "r_tempo": 67.6,
-    "r_efg_o": 47.661,
-    "r_efg_d": 42.42,
-    "r_tov_o": 18.791,
-    "r_tov_d": 20.632,
-    "r_orb_o": 30.859,
-    "r_orb_d": 33.813,
-    "r_ftr_o": 30.644,
-    "r_ftr_d": 39.736,
-    "r_three_rate_o": 0.271,
-    "prior_net": -29.9,
-    "games_prior": 9.0
-   },
-   "away_rest": 3.0,
-   "spread_play": {
-    "side": "away",
-    "edge": 7.2,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 7.2 (needs 10+)",
+    "why_not": "edge 1.9 (needs 10+)",
     "grade": "B",
     "move": 0
    },
    "total_play": {
     "side": "over",
-    "edge": 2.0,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 2.0 (needs 5+)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "Elon Phoenix",
-   "away": "James Madison Dukes",
-   "home_school": "Elon",
-   "away_school": "James Madison",
-   "kickoff": "2026-12-04T00:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": 2.5,
-   "market_total": 148.5,
-   "ml_home": 124.0,
-   "ml_away": -148.0,
-   "enough_games": true,
-   "model_margin": -1.8,
-   "model_spread": 1.8,
-   "model_total": 150.9,
-   "home_win_prob": 0.44,
-   "drivers_spread": [
-    [
-     "Elo",
-     -7.4
-    ],
-    [
-     "Last season",
-     -0.2
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     -0.1
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Last season",
-     1.5
-    ],
-    [
-     "Four factors",
-     1.4
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     -0.2
-    ],
-    [
-     "Tempo",
-     0.1
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 105.6,
-    "r_adj_def": 114.6,
-    "r_tempo": 66.1,
-    "r_efg_o": 48.615,
-    "r_efg_d": 53.124,
-    "r_tov_o": 16.329,
-    "r_tov_d": 17.308,
-    "r_orb_o": 35.41,
-    "r_orb_d": 28.825,
-    "r_ftr_o": 34.907,
-    "r_ftr_d": 49.416,
-    "r_three_rate_o": 0.43,
-    "prior_net": -5.6,
-    "games_prior": 8.0
-   },
-   "home_rest": 5.3,
-   "away_stats": {
-    "r_adj_off": 124.7,
-    "r_adj_def": 95.6,
-    "r_tempo": 70.6,
-    "r_efg_o": 54.648,
-    "r_efg_d": 44.547,
-    "r_tov_o": 15.541,
-    "r_tov_d": 17.068,
-    "r_orb_o": 33.048,
-    "r_orb_d": 32.662,
-    "r_ftr_o": 33.596,
-    "r_ftr_d": 28.899,
-    "r_three_rate_o": 0.516,
-    "prior_net": -4.1,
-    "games_prior": 8.0
-   },
-   "away_rest": 4.1,
-   "spread_play": {
-    "side": "home",
-    "edge": 0.7,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 0.7 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "over",
-    "edge": 2.4,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 2.4 (needs 5+)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "North Florida Ospreys",
-   "away": "South Dakota Coyotes",
-   "home_school": "North Florida",
-   "away_school": "South Dakota",
-   "kickoff": "2026-12-04T00:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": -1.5,
-   "market_total": 162.5,
-   "ml_home": -112.0,
-   "ml_away": -108.0,
-   "enough_games": true,
-   "model_margin": -1.1,
-   "model_spread": 1.1,
-   "model_total": 161.3,
-   "home_win_prob": 0.462,
-   "drivers_spread": [
-    [
-     "Elo",
-     -2.0
-    ],
-    [
-     "Tempo",
-     -1.4
-    ],
-    [
-     "Last season",
-     -0.8
-    ],
-    [
-     "Four factors",
-     0.7
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     -0.3
-    ],
-    [
-     "Rest",
-     0.1
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Tempo",
-     6.3
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     3.4
-    ],
-    [
-     "Four factors",
-     -1.2
-    ],
-    [
-     "Last season",
-     -0.5
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 109.1,
-    "r_adj_def": 106.0,
-    "r_tempo": 76.1,
-    "r_efg_o": 52.505,
-    "r_efg_d": 47.737,
-    "r_tov_o": 21.0,
-    "r_tov_d": 16.873,
-    "r_orb_o": 31.3,
-    "r_orb_d": 38.0,
-    "r_ftr_o": 36.547,
-    "r_ftr_d": 31.985,
-    "r_three_rate_o": 0.425,
-    "prior_net": -17.9,
-    "games_prior": 9.0
-   },
-   "home_rest": 5.2,
-   "away_stats": {
-    "r_adj_off": 114.1,
-    "r_adj_def": 101.2,
-    "r_tempo": 68.9,
-    "r_efg_o": 54.556,
-    "r_efg_d": 52.33,
-    "r_tov_o": 17.901,
-    "r_tov_d": 18.95,
-    "r_orb_o": 31.805,
-    "r_orb_d": 23.065,
-    "r_ftr_o": 39.122,
-    "r_ftr_d": 37.083,
-    "r_three_rate_o": 0.378,
-    "prior_net": -11.4,
-    "games_prior": 11.0
-   },
-   "away_rest": 3.0,
-   "spread_play": {
-    "side": "away",
-    "edge": 2.6,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 2.6 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "under",
-    "edge": 1.2,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 1.2 (needs 5+)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "Green Bay Phoenix",
-   "away": "Northern Illinois Huskies",
-   "home_school": "Green Bay",
-   "away_school": "Northern Illinois",
-   "kickoff": "2026-12-04T00:30:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": -1.5,
-   "market_total": 141.5,
-   "ml_home": -125.0,
-   "ml_away": 105.0,
-   "enough_games": true,
-   "model_margin": 0.6,
-   "model_spread": -0.6,
-   "model_total": 140.7,
-   "home_win_prob": 0.519,
-   "drivers_spread": [
-    [
-     "Four factors",
-     -1.1
-    ],
-    [
-     "Tempo",
-     -0.6
-    ],
-    [
-     "Last season",
-     0.3
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Tempo",
-     -3.7
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     -1.5
-    ],
-    [
-     "Four factors",
-     0.3
-    ],
-    [
-     "Last season",
-     0.1
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 103.9,
-    "r_adj_def": 109.2,
-    "r_tempo": 68.8,
-    "r_efg_o": 50.615,
-    "r_efg_d": 51.636,
-    "r_tov_o": 18.439,
-    "r_tov_d": 19.24,
-    "r_orb_o": 30.111,
-    "r_orb_d": 27.106,
-    "r_ftr_o": 34.385,
-    "r_ftr_d": 47.216,
-    "r_three_rate_o": 0.449,
-    "prior_net": -4.6,
-    "games_prior": 9.0
-   },
-   "home_rest": 4.2,
-   "away_stats": {
-    "r_adj_off": 117.7,
-    "r_adj_def": 111.4,
-    "r_tempo": 62.8,
-    "r_efg_o": 51.849,
-    "r_efg_d": 50.264,
-    "r_tov_o": 14.776,
-    "r_tov_d": 16.871,
-    "r_orb_o": 38.363,
-    "r_orb_d": 29.753,
-    "r_ftr_o": 30.42,
-    "r_ftr_d": 41.368,
-    "r_three_rate_o": 0.515,
-    "prior_net": -18.3,
-    "games_prior": 9.0
-   },
-   "away_rest": 5.2,
-   "spread_play": {
-    "side": "away",
-    "edge": 0.9,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 0.9 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "under",
-    "edge": 0.8,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 0.8 (needs 5+)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "Arkansas St Red Wolves",
-   "away": "Missouri St Bears",
-   "home_school": "Arkansas State",
-   "away_school": "Missouri State",
-   "kickoff": "2026-12-04T01:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": -10.5,
-   "market_total": 158.5,
-   "ml_home": -575.0,
-   "ml_away": 425.0,
-   "enough_games": true,
-   "model_margin": 6.2,
-   "model_spread": -6.2,
-   "model_total": 161.5,
-   "home_win_prob": 0.698,
-   "drivers_spread": [
-    [
-     "Tempo",
-     -1.7
-    ],
-    [
-     "Four factors",
-     0.4
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     -0.2
-    ],
-    [
-     "Rest",
-     0.1
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Tempo",
-     4.6
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     3.9
-    ],
-    [
-     "Last season",
-     0.7
-    ],
-    [
-     "Four factors",
-     -0.1
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 116.0,
-    "r_adj_def": 107.9,
-    "r_tempo": 78.1,
-    "r_efg_o": 54.197,
-    "r_efg_d": 48.576,
-    "r_tov_o": 16.479,
-    "r_tov_d": 18.68,
-    "r_orb_o": 38.311,
-    "r_orb_d": 36.057,
-    "r_ftr_o": 36.333,
-    "r_ftr_d": 38.243,
-    "r_three_rate_o": 0.431,
-    "prior_net": 1.0,
-    "games_prior": 9.0
-   },
-   "home_rest": 4.2,
-   "away_stats": {
-    "r_adj_off": 111.1,
-    "r_adj_def": 101.7,
-    "r_tempo": 66.5,
-    "r_efg_o": 55.573,
-    "r_efg_d": 41.521,
-    "r_tov_o": 16.925,
-    "r_tov_d": 15.663,
-    "r_orb_o": 28.385,
-    "r_orb_d": 36.75,
-    "r_ftr_o": 28.688,
-    "r_ftr_d": 39.885,
-    "r_three_rate_o": 0.379,
-    "prior_net": -2.1,
-    "games_prior": 6.0
-   },
-   "away_rest": 6.0,
-   "spread_play": {
-    "side": "away",
-    "edge": 4.3,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 4.3 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "over",
-    "edge": 3.0,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 3.0 (needs 5+)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "Howard Bison",
-   "away": "Grambling St Tigers",
-   "home_school": "Howard",
-   "away_school": "Grambling",
-   "kickoff": "2026-12-04T01:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": -8.5,
-   "market_total": 144.5,
-   "ml_home": -455.0,
-   "ml_away": 350.0,
-   "enough_games": true,
-   "model_margin": 5.9,
-   "model_spread": -5.9,
-   "model_total": 147.0,
-   "home_win_prob": 0.689,
-   "drivers_spread": [],
-   "drivers_total": [
-    [
-     "Last season",
-     -3.0
-    ],
-    [
-     "Four factors",
-     -1.4
-    ],
-    [
-     "Tempo",
-     0.6
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     0.2
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 110.2,
-    "r_adj_def": 106.8,
-    "r_tempo": 69.6,
-    "r_efg_o": 53.987,
-    "r_efg_d": 47.988,
-    "r_tov_o": 17.961,
-    "r_tov_d": 15.818,
-    "r_orb_o": 29.017,
-    "r_orb_d": 33.151,
-    "r_ftr_o": 40.223,
-    "r_ftr_d": 44.694,
-    "r_three_rate_o": 0.319,
-    "prior_net": -2.5,
-    "games_prior": 8.0
-   },
-   "home_rest": 4.2,
-   "away_stats": {
-    "r_adj_off": 109.7,
-    "r_adj_def": 99.5,
-    "r_tempo": 73.0,
-    "r_efg_o": 51.09,
-    "r_efg_d": 48.316,
-    "r_tov_o": 16.133,
-    "r_tov_d": 18.806,
-    "r_orb_o": 31.216,
-    "r_orb_d": 30.486,
-    "r_ftr_o": 39.074,
-    "r_ftr_d": 42.898,
-    "r_three_rate_o": 0.375,
-    "prior_net": -12.6,
-    "games_prior": 7.0
-   },
-   "away_rest": 4.2,
-   "spread_play": {
-    "side": "away",
-    "edge": 2.6,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 2.6 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "over",
-    "edge": 2.5,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 2.5 (needs 5+)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "Milwaukee Panthers",
-   "away": "Wright St Raiders",
-   "home_school": "Milwaukee",
-   "away_school": "Wright State",
-   "kickoff": "2026-12-04T01:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": 3.5,
-   "market_total": 147.5,
-   "ml_home": 154.0,
-   "ml_away": -185.0,
-   "enough_games": true,
-   "model_margin": -0.5,
-   "model_spread": 0.5,
-   "model_total": 144.8,
-   "home_win_prob": 0.485,
-   "drivers_spread": [
-    [
-     "Last season",
-     -1.2
-    ],
-    [
-     "Four factors",
-     -0.3
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     -0.2
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Tempo",
-     -3.7
-    ],
-    [
-     "Last season",
-     0.6
-    ],
-    [
-     "Four factors",
-     -0.5
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 110.8,
-    "r_adj_def": 110.4,
-    "r_tempo": 68.6,
-    "r_efg_o": 48.469,
-    "r_efg_d": 53.979,
-    "r_tov_o": 14.489,
-    "r_tov_d": 14.96,
-    "r_orb_o": 29.534,
-    "r_orb_d": 29.8,
-    "r_ftr_o": 23.89,
-    "r_ftr_d": 38.236,
-    "r_three_rate_o": 0.321,
-    "prior_net": -8.2,
-    "games_prior": 8.0
-   },
-   "home_rest": 4.2,
-   "away_stats": {
-    "r_adj_off": 114.7,
-    "r_adj_def": 98.0,
-    "r_tempo": 65.7,
-    "r_efg_o": 54.852,
-    "r_efg_d": 47.259,
-    "r_tov_o": 17.745,
-    "r_tov_d": 17.072,
-    "r_orb_o": 30.599,
-    "r_orb_d": 37.555,
-    "r_ftr_o": 35.247,
-    "r_ftr_d": 28.128,
-    "r_three_rate_o": 0.324,
-    "prior_net": 2.4,
-    "games_prior": 8.0
-   },
-   "away_rest": 8.3,
-   "spread_play": {
-    "side": "home",
-    "edge": 3.0,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 3.0 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "under",
     "edge": 2.7,
     "tier": null,
     "tier_pts": 0,
@@ -1150,528 +182,156 @@
    }
   },
   {
-   "home": "Northern Arizona Lumberjacks",
-   "away": "Montana Grizzlies",
-   "home_school": "Northern Arizona",
-   "away_school": "Montana",
-   "kickoff": "2026-12-04T01:00:00Z",
+   "home": "New Haven Chargers",
+   "away": "Columbia Lions",
+   "home_school": "New Haven",
+   "away_school": "Columbia",
+   "kickoff": "2026-12-04T23:00:00Z",
    "book": "draftkings",
    "neutral": false,
-   "market_spread": -1.5,
-   "market_total": 137.5,
-   "ml_home": -120.0,
-   "ml_away": 100.0,
+   "market_spread": 8.5,
+   "market_total": 130.5,
+   "ml_home": 320.0,
+   "ml_away": -410.0,
    "enough_games": true,
-   "model_margin": 1.0,
-   "model_spread": -1.0,
-   "model_total": 140.4,
-   "home_win_prob": 0.533,
-   "drivers_spread": [
-    [
-     "Last season",
-     -1.8
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     -0.5
-    ],
-    [
-     "Four factors",
-     -0.5
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Tempo",
-     -3.1
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     -2.5
-    ],
-    [
-     "Four factors",
-     0.6
-    ],
-    [
-     "Last season",
-     -0.6
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 112.5,
-    "r_adj_def": 114.2,
-    "r_tempo": 66.3,
-    "r_efg_o": 55.561,
-    "r_efg_d": 56.77,
-    "r_tov_o": 19.921,
-    "r_tov_d": 14.069,
-    "r_orb_o": 24.952,
-    "r_orb_d": 25.647,
-    "r_ftr_o": 41.082,
-    "r_ftr_d": 33.222,
-    "r_three_rate_o": 0.458,
-    "prior_net": -14.8,
-    "games_prior": 7.0
-   },
-   "home_rest": 5.1,
-   "away_stats": {
-    "r_adj_off": 104.7,
-    "r_adj_def": 101.2,
-    "r_tempo": 66.1,
-    "r_efg_o": 49.309,
-    "r_efg_d": 47.75,
-    "r_tov_o": 15.537,
-    "r_tov_d": 18.169,
-    "r_orb_o": 30.615,
-    "r_orb_d": 29.459,
-    "r_ftr_o": 24.65,
-    "r_ftr_d": 30.652,
-    "r_three_rate_o": 0.461,
-    "prior_net": -1.9,
-    "games_prior": 7.0
-   },
-   "away_rest": 3.0,
-   "spread_play": {
-    "side": "away",
-    "edge": 0.5,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 0.5 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "over",
-    "edge": 2.9,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 2.9 (needs 5+)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "Nicholls St Colonels",
-   "away": "UT Rio Grande Valley Vaqueros",
-   "home_school": "Nicholls",
-   "away_school": "UT Rio Grande Valley",
-   "kickoff": "2026-12-04T01:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": 2.5,
-   "market_total": 140.5,
-   "ml_home": 120.0,
-   "ml_away": -142.0,
-   "enough_games": true,
-   "model_margin": -2.6,
-   "model_spread": 2.6,
-   "model_total": 147.3,
-   "home_win_prob": 0.414,
-   "drivers_spread": [
-    [
-     "Last season",
-     -1.1
-    ],
-    [
-     "Four factors",
-     -0.6
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Four factors",
-     -0.7
-    ],
-    [
-     "Last season",
-     -0.6
-    ],
-    [
-     "Tempo",
-     0.3
-    ],
-    [
-     "Rest",
-     0.1
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 99.3,
-    "r_adj_def": 113.2,
-    "r_tempo": 68.5,
-    "r_efg_o": 50.519,
-    "r_efg_d": 53.142,
-    "r_tov_o": 20.248,
-    "r_tov_d": 20.145,
-    "r_orb_o": 27.953,
-    "r_orb_d": 31.659,
-    "r_ftr_o": 28.938,
-    "r_ftr_d": 42.042,
-    "r_three_rate_o": 0.492,
-    "prior_net": -6.5,
-    "games_prior": 8.0
-   },
-   "home_rest": 4.1,
-   "away_stats": {
-    "r_adj_off": 109.6,
-    "r_adj_def": 102.8,
-    "r_tempo": 70.4,
-    "r_efg_o": 48.559,
-    "r_efg_d": 48.55,
-    "r_tov_o": 17.431,
-    "r_tov_d": 20.716,
-    "r_orb_o": 38.403,
-    "r_orb_d": 29.045,
-    "r_ftr_o": 43.465,
-    "r_ftr_d": 38.154,
-    "r_three_rate_o": 0.317,
-    "prior_net": 4.3,
-    "games_prior": 7.0
-   },
-   "away_rest": 5.2,
-   "spread_play": {
-    "side": "away",
-    "edge": 0.1,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 0.1 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "over",
-    "edge": 6.8,
-    "tier": "5-10",
-    "tier_pts": 1,
-    "official": false,
-    "why_not": "overs never official (backtest)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "North Dakota St Bison",
-   "away": "UC Davis Aggies",
-   "home_school": "North Dakota State",
-   "away_school": "UC Davis",
-   "kickoff": "2026-12-04T01:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": -5.5,
-   "market_total": 143.5,
-   "ml_home": -218.0,
-   "ml_away": 180.0,
-   "enough_games": true,
-   "model_margin": 5.0,
-   "model_spread": -5.0,
-   "model_total": 141.2,
-   "home_win_prob": 0.663,
-   "drivers_spread": [
-    [
-     "Four factors",
-     -0.5
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Efficiency (per 100 poss)",
-     -3.3
-    ],
-    [
-     "Four factors",
-     -2.2
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 107.7,
-    "r_adj_def": 112.2,
-    "r_tempo": 68.8,
-    "r_efg_o": 49.325,
-    "r_efg_d": 56.724,
-    "r_tov_o": 17.788,
-    "r_tov_d": 17.992,
-    "r_orb_o": 33.729,
-    "r_orb_d": 27.087,
-    "r_ftr_o": 38.056,
-    "r_ftr_d": 29.969,
-    "r_three_rate_o": 0.435,
-    "prior_net": 4.4,
-    "games_prior": 11.0
-   },
-   "home_rest": 4.2,
-   "away_stats": {
-    "r_adj_off": 97.3,
-    "r_adj_def": 104.5,
-    "r_tempo": 68.0,
-    "r_efg_o": 47.886,
-    "r_efg_d": 48.663,
-    "r_tov_o": 20.38,
-    "r_tov_d": 16.5,
-    "r_orb_o": 29.514,
-    "r_orb_d": 28.672,
-    "r_ftr_o": 42.625,
-    "r_ftr_d": 38.343,
-    "r_three_rate_o": 0.4,
-    "prior_net": -0.4,
-    "games_prior": 9.0
-   },
-   "away_rest": 2.0,
-   "spread_play": {
-    "side": "away",
-    "edge": 0.5,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 0.5 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "under",
-    "edge": 2.3,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 2.3 (needs 5+)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "Southern Illinois Salukis",
-   "away": "Washington St Cougars",
-   "home_school": "Southern Illinois",
-   "away_school": "Washington State",
-   "kickoff": "2026-12-04T01:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": 1.5,
-   "market_total": 153.5,
-   "ml_home": 105.0,
-   "ml_away": -125.0,
-   "enough_games": true,
-   "model_margin": 6.6,
-   "model_spread": -6.6,
-   "model_total": 153.3,
-   "home_win_prob": 0.711,
-   "drivers_spread": [
-    [
-     "Four factors",
-     0.5
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Tempo",
-     2.6
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     2.5
-    ],
-    [
-     "Four factors",
-     -1.5
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 114.5,
-    "r_adj_def": 112.4,
-    "r_tempo": 70.3,
-    "r_efg_o": 52.685,
-    "r_efg_d": 49.379,
-    "r_tov_o": 16.713,
-    "r_tov_d": 16.374,
-    "r_orb_o": 30.781,
-    "r_orb_d": 36.958,
-    "r_ftr_o": 48.294,
-    "r_ftr_d": 38.986,
-    "r_three_rate_o": 0.428,
-    "prior_net": 5.2,
-    "games_prior": 8.0
-   },
-   "home_rest": 5.0,
-   "away_stats": {
-    "r_adj_off": 114.0,
-    "r_adj_def": 100.3,
-    "r_tempo": 69.9,
-    "r_efg_o": 53.803,
-    "r_efg_d": 49.947,
-    "r_tov_o": 20.51,
-    "r_tov_d": 20.831,
-    "r_orb_o": 31.845,
-    "r_orb_d": 36.638,
-    "r_ftr_o": 38.441,
-    "r_ftr_d": 40.466,
-    "r_three_rate_o": 0.369,
-    "prior_net": 3.0,
-    "games_prior": 9.0
-   },
-   "away_rest": 3.0,
-   "spread_play": {
-    "side": "home",
-    "edge": 8.1,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 8.1 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "under",
-    "edge": 0.2,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 0.2 (needs 5+)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "Southern Utah Thunderbirds",
-   "away": "Idaho State Bengals",
-   "home_school": "Southern Utah",
-   "away_school": "Idaho State",
-   "kickoff": "2026-12-04T01:30:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": -2.5,
-   "market_total": 151.5,
-   "ml_home": -148.0,
-   "ml_away": 124.0,
-   "enough_games": true,
-   "model_margin": 5.8,
-   "model_spread": -5.8,
-   "model_total": 159.1,
-   "home_win_prob": 0.686,
-   "drivers_spread": [
-    [
-     "Last season",
-     -1.9
-    ],
-    [
-     "Four factors",
-     -0.7
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     -0.3
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Efficiency (per 100 poss)",
-     4.0
-    ],
-    [
-     "Tempo",
-     3.8
-    ],
-    [
-     "Four factors",
-     -1.7
-    ],
-    [
-     "Last season",
-     0.6
-    ],
-    [
-     "Rest",
-     -0.1
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 112.0,
-    "r_adj_def": 107.8,
-    "r_tempo": 72.0,
-    "r_efg_o": 51.688,
-    "r_efg_d": 53.03,
-    "r_tov_o": 20.572,
-    "r_tov_d": 17.717,
-    "r_orb_o": 41.507,
-    "r_orb_d": 34.762,
-    "r_ftr_o": 31.002,
-    "r_ftr_d": 35.134,
-    "r_three_rate_o": 0.34,
-    "prior_net": -9.6,
-    "games_prior": 9.0
-   },
-   "home_rest": 8.3,
-   "away_stats": {
-    "r_adj_off": 116.1,
-    "r_adj_def": 111.8,
-    "r_tempo": 69.7,
-    "r_efg_o": 49.681,
-    "r_efg_d": 47.272,
-    "r_tov_o": 17.477,
-    "r_tov_d": 15.29,
-    "r_orb_o": 37.196,
-    "r_orb_d": 36.314,
-    "r_ftr_o": 46.509,
-    "r_ftr_d": 41.315,
-    "r_three_rate_o": 0.411,
-    "prior_net": -7.6,
-    "games_prior": 7.0
-   },
-   "away_rest": 5.2,
-   "spread_play": {
-    "side": "home",
-    "edge": 3.3,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 3.3 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "over",
-    "edge": 7.6,
-    "tier": "5-10",
-    "tier_pts": 1,
-    "official": false,
-    "why_not": "overs never official (backtest)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "Utah Tech Trailblazers",
-   "away": "Weber State Wildcats",
-   "home_school": "Utah Tech",
-   "away_school": "Weber State",
-   "kickoff": "2026-12-04T02:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": -6.5,
-   "market_total": 158.5,
-   "ml_home": -258.0,
-   "ml_away": 210.0,
-   "enough_games": true,
-   "model_margin": 7.8,
-   "model_spread": -7.8,
-   "model_total": 163.0,
-   "home_win_prob": 0.743,
+   "model_margin": -1.0,
+   "model_spread": 1.0,
+   "model_total": 138.3,
+   "home_win_prob": 0.468,
    "drivers_spread": [
     [
      "Last season",
      -1.0
     ],
     [
+     "Elo",
+     -0.5
+    ],
+    [
      "Efficiency (per 100 poss)",
+     -0.4
+    ],
+    [
+     "Four factors",
+     0.2
+    ]
+   ],
+   "drivers_total": [
+    [
+     "Efficiency (per 100 poss)",
+     -5.3
+    ],
+    [
+     "Tempo",
+     -1.4
+    ],
+    [
+     "Last season",
+     -0.6
+    ],
+    [
+     "Four factors",
+     -0.3
+    ]
+   ],
+   "home_stats": {
+    "r_adj_off": 93.8,
+    "r_adj_def": 96.7,
+    "r_tempo": 67.9,
+    "r_efg_o": 46.759,
+    "r_efg_d": 41.874,
+    "r_tov_o": 19.978,
+    "r_tov_d": 17.237,
+    "r_orb_o": 27.724,
+    "r_orb_d": 30.719,
+    "r_ftr_o": 27.651,
+    "r_ftr_d": 26.903,
+    "r_three_rate_o": 0.406,
+    "prior_net": -16.5,
+    "games_prior": 9.0
+   },
+   "home_rest": 2.9,
+   "away_stats": {
+    "r_adj_off": 108.3,
+    "r_adj_def": 101.6,
+    "r_tempo": 68.0,
+    "r_efg_o": 49.256,
+    "r_efg_d": 46.246,
+    "r_tov_o": 16.855,
+    "r_tov_d": 17.634,
+    "r_orb_o": 34.44,
+    "r_orb_d": 36.786,
+    "r_ftr_o": 29.902,
+    "r_ftr_d": 25.001,
+    "r_three_rate_o": 0.372,
+    "prior_net": -1.9,
+    "games_prior": 9.0
+   },
+   "away_rest": 3.0,
+   "spread_play": {
+    "side": "home",
+    "edge": 7.5,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 7.5 (needs 10+)",
+    "grade": "B",
+    "move": 0
+   },
+   "total_play": {
+    "side": "over",
+    "edge": 7.8,
+    "tier": "5-10",
+    "tier_pts": 1,
+    "official": false,
+    "why_not": "overs never official (backtest)",
+    "grade": "B",
+    "move": 0
+   }
+  },
+  {
+   "home": "Grambling St Tigers",
+   "away": "Tennessee St Tigers",
+   "home_school": "Grambling",
+   "away_school": "Tennessee State",
+   "kickoff": "2026-12-04T23:00:00Z",
+   "book": "draftkings",
+   "neutral": false,
+   "market_spread": 7.5,
+   "market_total": 153.5,
+   "ml_home": 240.0,
+   "ml_away": -298.0,
+   "enough_games": true,
+   "model_margin": -2.1,
+   "model_spread": 2.1,
+   "model_total": 159.5,
+   "home_win_prob": 0.43,
+   "drivers_spread": [
+    [
+     "Last season",
+     -1.2
+    ],
+    [
+     "Four factors",
+     -0.9
+    ],
+    [
+     "Efficiency (per 100 poss)",
+     -0.2
+    ],
+    [
+     "Tempo",
+     0.2
+    ],
+    [
+     "Rest",
      -0.2
     ]
    ],
    "drivers_total": [
     [
      "Tempo",
-     6.1
+     6.4
     ],
     [
      "Efficiency (per 100 poss)",
@@ -1679,360 +339,68 @@
     ],
     [
      "Last season",
-     1.2
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 113.5,
-    "r_adj_def": 103.7,
-    "r_tempo": 71.5,
-    "r_efg_o": 51.229,
-    "r_efg_d": 48.092,
-    "r_tov_o": 16.533,
-    "r_tov_d": 16.454,
-    "r_orb_o": 33.298,
-    "r_orb_d": 36.595,
-    "r_ftr_o": 24.579,
-    "r_ftr_d": 21.791,
-    "r_three_rate_o": 0.371,
-    "prior_net": -2.5,
-    "games_prior": 8.0
-   },
-   "home_rest": 5.1,
-   "away_stats": {
-    "r_adj_off": 104.3,
-    "r_adj_def": 118.4,
-    "r_tempo": 74.4,
-    "r_efg_o": 49.881,
-    "r_efg_d": 57.238,
-    "r_tov_o": 15.911,
-    "r_tov_d": 14.232,
-    "r_orb_o": 31.957,
-    "r_orb_d": 23.788,
-    "r_ftr_o": 24.327,
-    "r_ftr_d": 31.208,
-    "r_three_rate_o": 0.424,
-    "prior_net": -2.1,
-    "games_prior": 8.0
-   },
-   "away_rest": 5.2,
-   "spread_play": {
-    "side": "home",
-    "edge": 1.3,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 1.3 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "over",
-    "edge": 4.5,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 4.5 (needs 5+)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "Portland St Vikings",
-   "away": "Eastern Washington Eagles",
-   "home_school": "Portland State",
-   "away_school": "Eastern Washington",
-   "kickoff": "2026-12-04T03:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": -5.5,
-   "market_total": 154.5,
-   "ml_home": -218.0,
-   "ml_away": 180.0,
-   "enough_games": true,
-   "model_margin": 10.1,
-   "model_spread": -10.1,
-   "model_total": 157.8,
-   "home_win_prob": 0.8,
-   "drivers_spread": [
-    [
-     "Efficiency (per 100 poss)",
-     0.7
-    ],
-    [
-     "Tempo",
-     -0.1
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Tempo",
-     5.3
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     3.1
-    ],
-    [
-     "Four factors",
-     -2.2
-    ],
-    [
-     "Last season",
-     -0.7
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 118.8,
-    "r_adj_def": 102.4,
-    "r_tempo": 73.2,
-    "r_efg_o": 54.237,
-    "r_efg_d": 47.955,
-    "r_tov_o": 19.51,
-    "r_tov_d": 16.516,
-    "r_orb_o": 33.079,
-    "r_orb_d": 32.295,
-    "r_ftr_o": 41.315,
-    "r_ftr_d": 36.39,
-    "r_three_rate_o": 0.347,
-    "prior_net": 1.9,
-    "games_prior": 9.0
-   },
-   "home_rest": 5.1,
-   "away_stats": {
-    "r_adj_off": 97.8,
-    "r_adj_def": 111.1,
-    "r_tempo": 71.5,
-    "r_efg_o": 47.552,
-    "r_efg_d": 55.606,
-    "r_tov_o": 20.704,
-    "r_tov_d": 19.286,
-    "r_orb_o": 34.376,
-    "r_orb_d": 30.445,
-    "r_ftr_o": 28.408,
-    "r_ftr_d": 42.812,
-    "r_three_rate_o": 0.312,
-    "prior_net": -2.0,
-    "games_prior": 8.0
-   },
-   "away_rest": 4.3,
-   "spread_play": {
-    "side": "home",
-    "edge": 4.6,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 4.6 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "over",
-    "edge": 3.3,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 3.3 (needs 5+)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "Long Beach St 49ers",
-   "away": "Utah Valley Wolverines",
-   "home_school": "Long Beach State",
-   "away_school": "Utah Valley",
-   "kickoff": "2026-12-04T03:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": 6.5,
-   "market_total": 145.5,
-   "ml_home": 240.0,
-   "ml_away": -298.0,
-   "enough_games": true,
-   "model_margin": -1.9,
-   "model_spread": 1.9,
-   "model_total": 146.1,
-   "home_win_prob": 0.437,
-   "drivers_spread": [
-    [
-     "Last season",
-     -1.1
+     -0.8
     ],
     [
      "Four factors",
      -0.6
-    ]
-   ],
-   "drivers_total": [
-    [
-     "Four factors",
-     -2.1
     ],
     [
-     "Tempo",
-     -0.6
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     0.3
-    ]
-   ],
-   "home_stats": {
-    "r_adj_off": 107.1,
-    "r_adj_def": 121.5,
-    "r_tempo": 65.4,
-    "r_efg_o": 52.693,
-    "r_efg_d": 57.513,
-    "r_tov_o": 19.428,
-    "r_tov_d": 17.677,
-    "r_orb_o": 26.998,
-    "r_orb_d": 33.005,
-    "r_ftr_o": 40.731,
-    "r_ftr_d": 30.248,
-    "r_three_rate_o": 0.42,
-    "prior_net": -7.1,
-    "games_prior": 7.0
-   },
-   "home_rest": 8.4,
-   "away_stats": {
-    "r_adj_off": 108.0,
-    "r_adj_def": 107.8,
-    "r_tempo": 71.2,
-    "r_efg_o": 52.424,
-    "r_efg_d": 50.708,
-    "r_tov_o": 21.304,
-    "r_tov_d": 20.786,
-    "r_orb_o": 34.369,
-    "r_orb_d": 36.458,
-    "r_ftr_o": 49.126,
-    "r_ftr_d": 40.142,
-    "r_three_rate_o": 0.358,
-    "prior_net": 8.9,
-    "games_prior": 7.0
-   },
-   "away_rest": 5.2,
-   "spread_play": {
-    "side": "home",
-    "edge": 4.6,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 4.6 (needs 10+)",
-    "grade": "B",
-    "move": 0
-   },
-   "total_play": {
-    "side": "over",
-    "edge": 0.6,
-    "tier": null,
-    "tier_pts": 0,
-    "official": false,
-    "why_not": "edge 0.6 (needs 5+)",
-    "grade": "B",
-    "move": 0
-   }
-  },
-  {
-   "home": "UC Irvine Anteaters",
-   "away": "UC Riverside Highlanders",
-   "home_school": "UC Irvine",
-   "away_school": "UC Riverside",
-   "kickoff": "2026-12-04T03:00:00Z",
-   "book": "draftkings",
-   "neutral": false,
-   "market_spread": -9.5,
-   "market_total": 143.5,
-   "ml_home": -520.0,
-   "ml_away": 390.0,
-   "enough_games": true,
-   "model_margin": 8.9,
-   "model_spread": -8.9,
-   "model_total": 144.7,
-   "home_win_prob": 0.771,
-   "drivers_spread": [
-    [
-     "Four factors",
-     0.4
-    ],
-    [
-     "Last season",
-     0.4
-    ],
-    [
-     "Efficiency (per 100 poss)",
+     "Rest",
      -0.2
     ]
    ],
-   "drivers_total": [
-    [
-     "Last season",
-     -2.2
-    ],
-    [
-     "Tempo",
-     2.0
-    ],
-    [
-     "Efficiency (per 100 poss)",
-     -1.7
-    ],
-    [
-     "Four factors",
-     -1.1
-    ]
-   ],
    "home_stats": {
-    "r_adj_off": 108.8,
-    "r_adj_def": 95.8,
-    "r_tempo": 69.9,
-    "r_efg_o": 49.307,
-    "r_efg_d": 42.972,
-    "r_tov_o": 20.27,
-    "r_tov_d": 14.932,
-    "r_orb_o": 33.009,
-    "r_orb_d": 33.783,
-    "r_ftr_o": 41.218,
-    "r_ftr_d": 32.523,
-    "r_three_rate_o": 0.274,
-    "prior_net": 4.9,
-    "games_prior": 7.0
+    "r_adj_off": 107.7,
+    "r_adj_def": 102.6,
+    "r_tempo": 72.9,
+    "r_efg_o": 50.3,
+    "r_efg_d": 49.298,
+    "r_tov_o": 16.726,
+    "r_tov_d": 17.588,
+    "r_orb_o": 30.981,
+    "r_orb_d": 29.136,
+    "r_ftr_o": 35.911,
+    "r_ftr_d": 42.802,
+    "r_three_rate_o": 0.373,
+    "prior_net": -12.6,
+    "games_prior": 8.0
    },
-   "home_rest": 5.2,
+   "home_rest": 0.9,
    "away_stats": {
-    "r_adj_off": 104.7,
-    "r_adj_def": 89.4,
-    "r_tempo": 73.8,
-    "r_efg_o": 48.187,
-    "r_efg_d": 45.913,
-    "r_tov_o": 15.392,
-    "r_tov_d": 22.54,
-    "r_orb_o": 33.486,
-    "r_orb_d": 23.127,
-    "r_ftr_o": 30.328,
-    "r_ftr_d": 43.348,
-    "r_three_rate_o": 0.429,
-    "prior_net": -10.1,
-    "games_prior": 7.0
+    "r_adj_off": 112.0,
+    "r_adj_def": 98.6,
+    "r_tempo": 79.9,
+    "r_efg_o": 46.313,
+    "r_efg_d": 52.124,
+    "r_tov_o": 17.516,
+    "r_tov_d": 22.587,
+    "r_orb_o": 40.86,
+    "r_orb_d": 33.513,
+    "r_ftr_o": 35.555,
+    "r_ftr_d": 37.848,
+    "r_three_rate_o": 0.354,
+    "prior_net": -2.0,
+    "games_prior": 6.0
    },
-   "away_rest": 5.2,
+   "away_rest": 5.1,
    "spread_play": {
-    "side": "away",
-    "edge": 0.6,
+    "side": "home",
+    "edge": 5.4,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 0.6 (needs 10+)",
+    "why_not": "edge 5.4 (needs 10+)",
     "grade": "B",
     "move": 0
    },
    "total_play": {
     "side": "over",
-    "edge": 1.2,
-    "tier": null,
-    "tier_pts": 0,
+    "edge": 6.0,
+    "tier": "5-10",
+    "tier_pts": 1,
     "official": false,
-    "why_not": "edge 1.2 (needs 5+)",
+    "why_not": "overs never official (backtest)",
     "grade": "B",
     "move": 0
    }
@@ -2043,18 +411,22 @@
    "home_school": "Canisius",
    "away_school": "Rider",
    "kickoff": "2026-12-05T00:00:00Z",
-   "book": "betonlineag",
+   "book": "draftkings",
    "neutral": false,
-   "market_spread": -4.0,
-   "market_total": 140.0,
-   "ml_home": null,
-   "ml_away": null,
+   "market_spread": -3.5,
+   "market_total": 140.5,
+   "ml_home": -162.0,
+   "ml_away": 136.0,
    "enough_games": true,
-   "model_margin": 8.5,
-   "model_spread": -8.5,
+   "model_margin": 12.3,
+   "model_spread": -12.3,
    "model_total": 135.8,
-   "home_win_prob": 0.76,
+   "home_win_prob": 0.849,
    "drivers_spread": [
+    [
+     "Elo",
+     3.9
+    ],
     [
      "Four factors",
      -0.8
@@ -2122,21 +494,21 @@
    "away_rest": 4.0,
    "spread_play": {
     "side": "home",
-    "edge": 4.5,
+    "edge": 8.8,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 4.5 (needs 10+)",
+    "why_not": "edge 8.8 (needs 10+)",
     "grade": "B",
     "move": 0
    },
    "total_play": {
     "side": "under",
-    "edge": 4.2,
+    "edge": 4.7,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 4.2 (needs 5+)",
+    "why_not": "edge 4.7 (needs 5+)",
     "grade": "B",
     "move": 0
    }
@@ -2150,18 +522,22 @@
    "book": "draftkings",
    "neutral": false,
    "market_spread": -32.5,
-   "market_total": 141.5,
+   "market_total": 140.5,
    "ml_home": null,
    "ml_away": null,
    "enough_games": true,
-   "model_margin": 23.4,
-   "model_spread": -23.4,
+   "model_margin": 30.7,
+   "model_spread": -30.7,
    "model_total": 139.2,
-   "home_win_prob": 0.975,
+   "home_win_prob": 0.995,
    "drivers_spread": [
     [
+     "Elo",
+     7.3
+    ],
+    [
      "Last season",
-     4.5
+     2.9
     ],
     [
      "Four factors",
@@ -2230,21 +606,21 @@
    "away_rest": 2.0,
    "spread_play": {
     "side": "away",
-    "edge": 9.1,
+    "edge": 1.8,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 9.1 (needs 10+)",
+    "why_not": "edge 1.8 (needs 10+)",
     "grade": "B",
     "move": 0
    },
    "total_play": {
     "side": "under",
-    "edge": 2.3,
+    "edge": 1.3,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 2.3 (needs 5+)",
+    "why_not": "edge 1.3 (needs 5+)",
     "grade": "B",
     "move": 0
    }
@@ -2257,23 +633,27 @@
    "kickoff": "2026-12-05T00:00:00Z",
    "book": "draftkings",
    "neutral": false,
-   "market_spread": -8.5,
-   "market_total": 141.5,
-   "ml_home": -380.0,
-   "ml_away": 300.0,
+   "market_spread": -7.5,
+   "market_total": 143.5,
+   "ml_home": -360.0,
+   "ml_away": 285.0,
    "enough_games": true,
-   "model_margin": 9.9,
-   "model_spread": -9.9,
+   "model_margin": 14.2,
+   "model_spread": -14.2,
    "model_total": 142.6,
-   "home_win_prob": 0.796,
+   "home_win_prob": 0.882,
    "drivers_spread": [
     [
-     "Four factors",
-     -0.3
+     "Elo",
+     4.3
     ],
     [
      "Efficiency (per 100 poss)",
-     -0.2
+     -0.5
+    ],
+    [
+     "Four factors",
+     -0.3
     ],
     [
      "Last season",
@@ -2338,21 +718,233 @@
    "away_rest": 2.0,
    "spread_play": {
     "side": "home",
-    "edge": 1.4,
+    "edge": 6.7,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 1.4 (needs 10+)",
+    "why_not": "edge 6.7 (needs 10+)",
+    "grade": "B",
+    "move": 0
+   },
+   "total_play": {
+    "side": "under",
+    "edge": 0.9,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 0.9 (needs 5+)",
+    "grade": "B",
+    "move": 0
+   }
+  },
+  {
+   "home": "Fairleigh Dickinson Knights",
+   "away": "Lafayette Leopards",
+   "home_school": "Fairleigh Dickinson",
+   "away_school": "Lafayette",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "book": "draftkings",
+   "neutral": false,
+   "market_spread": 1.5,
+   "market_total": 138.5,
+   "ml_home": 102.0,
+   "ml_away": -122.0,
+   "enough_games": true,
+   "model_margin": 6.1,
+   "model_spread": -6.1,
+   "model_total": 143.5,
+   "home_win_prob": 0.696,
+   "drivers_spread": [
+    [
+     "Last season",
+     -2.4
+    ],
+    [
+     "Rest",
+     0.2
+    ],
+    [
+     "Efficiency (per 100 poss)",
+     -0.1
+    ]
+   ],
+   "drivers_total": [
+    [
+     "Efficiency (per 100 poss)",
+     -2.0
+    ],
+    [
+     "Tempo",
+     -1.6
+    ],
+    [
+     "Last season",
+     -1.2
+    ],
+    [
+     "Four factors",
+     0.3
+    ]
+   ],
+   "home_stats": {
+    "r_adj_off": 110.8,
+    "r_adj_def": 101.4,
+    "r_tempo": 67.0,
+    "r_efg_o": 54.194,
+    "r_efg_d": 46.405,
+    "r_tov_o": 16.979,
+    "r_tov_d": 17.016,
+    "r_orb_o": 23.888,
+    "r_orb_d": 27.754,
+    "r_ftr_o": 37.244,
+    "r_ftr_d": 29.943,
+    "r_three_rate_o": 0.424,
+    "prior_net": -17.9,
+    "games_prior": 9.0
+   },
+   "home_rest": 4.0,
+   "away_stats": {
+    "r_adj_off": 106.2,
+    "r_adj_def": 109.6,
+    "r_tempo": 68.4,
+    "r_efg_o": 52.568,
+    "r_efg_d": 50.553,
+    "r_tov_o": 18.322,
+    "r_tov_d": 19.91,
+    "r_orb_o": 33.168,
+    "r_orb_d": 28.047,
+    "r_ftr_o": 25.708,
+    "r_ftr_d": 34.904,
+    "r_three_rate_o": 0.479,
+    "prior_net": -15.8,
+    "games_prior": 9.0
+   },
+   "away_rest": 5.2,
+   "spread_play": {
+    "side": "home",
+    "edge": 7.6,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 7.6 (needs 10+)",
     "grade": "B",
     "move": 0
    },
    "total_play": {
     "side": "over",
-    "edge": 1.1,
+    "edge": 5.0,
+    "tier": "5-10",
+    "tier_pts": 1,
+    "official": false,
+    "why_not": "overs never official (backtest)",
+    "grade": "B",
+    "move": 0
+   }
+  },
+  {
+   "home": "High Point Panthers",
+   "away": "Wagner Seahawks",
+   "home_school": "High Point",
+   "away_school": "Wagner",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "book": "draftkings",
+   "neutral": false,
+   "market_spread": -27.5,
+   "market_total": 138.5,
+   "ml_home": -20000.0,
+   "ml_away": 3500.0,
+   "enough_games": true,
+   "model_margin": 21.4,
+   "model_spread": -21.4,
+   "model_total": 138.2,
+   "home_win_prob": 0.963,
+   "drivers_spread": [
+    [
+     "Elo",
+     3.7
+    ],
+    [
+     "Last season",
+     1.7
+    ],
+    [
+     "Efficiency (per 100 poss)",
+     -0.1
+    ],
+    [
+     "Tempo",
+     -0.1
+    ]
+   ],
+   "drivers_total": [
+    [
+     "Efficiency (per 100 poss)",
+     -4.2
+    ],
+    [
+     "Tempo",
+     -2.6
+    ],
+    [
+     "Four factors",
+     -1.8
+    ],
+    [
+     "Last season",
+     0.6
+    ]
+   ],
+   "home_stats": {
+    "r_adj_off": 115.7,
+    "r_adj_def": 95.9,
+    "r_tempo": 67.5,
+    "r_efg_o": 52.137,
+    "r_efg_d": 47.268,
+    "r_tov_o": 16.841,
+    "r_tov_d": 23.831,
+    "r_orb_o": 34.115,
+    "r_orb_d": 35.672,
+    "r_ftr_o": 42.628,
+    "r_ftr_d": 36.237,
+    "r_three_rate_o": 0.384,
+    "prior_net": 11.9,
+    "games_prior": 9.0
+   },
+   "home_rest": 2.0,
+   "away_stats": {
+    "r_adj_off": 102.2,
+    "r_adj_def": 101.8,
+    "r_tempo": 66.1,
+    "r_efg_o": 49.452,
+    "r_efg_d": 48.398,
+    "r_tov_o": 26.485,
+    "r_tov_d": 20.315,
+    "r_orb_o": 36.412,
+    "r_orb_d": 33.293,
+    "r_ftr_o": 19.219,
+    "r_ftr_d": 41.258,
+    "r_three_rate_o": 0.425,
+    "prior_net": -12.4,
+    "games_prior": 8.0
+   },
+   "away_rest": 3.0,
+   "spread_play": {
+    "side": "away",
+    "edge": 6.1,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 1.1 (needs 5+)",
+    "why_not": "edge 6.1 (needs 10+)",
+    "grade": "B",
+    "move": 0
+   },
+   "total_play": {
+    "side": "under",
+    "edge": 0.3,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 0.3 (needs 5+)",
     "grade": "B",
     "move": 0
    }
@@ -2365,10 +957,10 @@
    "kickoff": "2026-12-05T00:00:00Z",
    "book": "draftkings",
    "neutral": false,
-   "market_spread": -4.5,
-   "market_total": 160.5,
-   "ml_home": -230.0,
-   "ml_away": 190.0,
+   "market_spread": -5.5,
+   "market_total": 162.5,
+   "ml_home": -238.0,
+   "ml_away": 195.0,
    "enough_games": true,
    "model_margin": 7.5,
    "model_spread": -7.5,
@@ -2442,22 +1034,22 @@
    "away_rest": 4.0,
    "spread_play": {
     "side": "home",
-    "edge": 3.0,
+    "edge": 2.0,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 3.0 (needs 10+)",
+    "why_not": "edge 2.0 (needs 10+)",
     "grade": "B",
     "move": 0
    },
    "total_play": {
     "side": "over",
-    "edge": 10.6,
-    "tier": "10+",
-    "tier_pts": 2,
+    "edge": 8.6,
+    "tier": "5-10",
+    "tier_pts": 1,
     "official": false,
     "why_not": "overs never official (backtest)",
-    "grade": "A",
+    "grade": "B",
     "move": 0
    }
   },
@@ -2470,22 +1062,30 @@
    "book": "draftkings",
    "neutral": false,
    "market_spread": -3.5,
-   "market_total": 133.5,
+   "market_total": 132.5,
    "ml_home": -175.0,
    "ml_away": 145.0,
    "enough_games": true,
-   "model_margin": 1.2,
-   "model_spread": -1.2,
+   "model_margin": -0.9,
+   "model_spread": 0.9,
    "model_total": 130.7,
-   "home_win_prob": 0.539,
+   "home_win_prob": 0.47,
    "drivers_spread": [
+    [
+     "Elo",
+     -2.1
+    ],
     [
      "Four factors",
      -0.7
     ],
     [
      "Last season",
-     -0.6
+     -0.5
+    ],
+    [
+     "Efficiency (per 100 poss)",
+     -0.2
     ]
    ],
    "drivers_total": [
@@ -2542,21 +1142,21 @@
    "away_rest": 5.2,
    "spread_play": {
     "side": "away",
-    "edge": 2.3,
+    "edge": 4.4,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 2.3 (needs 10+)",
+    "why_not": "edge 4.4 (needs 10+)",
     "grade": "B",
     "move": 0
    },
    "total_play": {
     "side": "under",
-    "edge": 2.8,
+    "edge": 1.8,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 2.8 (needs 5+)",
+    "why_not": "edge 1.8 (needs 5+)",
     "grade": "B",
     "move": 0
    }
@@ -2569,19 +1169,23 @@
    "kickoff": "2026-12-05T00:00:00Z",
    "book": "draftkings",
    "neutral": false,
-   "market_spread": -10.5,
+   "market_spread": -8.5,
    "market_total": 146.5,
-   "ml_home": -520.0,
-   "ml_away": 390.0,
+   "ml_home": -380.0,
+   "ml_away": 300.0,
    "enough_games": true,
-   "model_margin": 6.3,
-   "model_spread": -6.3,
+   "model_margin": 15.8,
+   "model_spread": -15.8,
    "model_total": 154.6,
-   "home_win_prob": 0.7,
+   "home_win_prob": 0.907,
    "drivers_spread": [
     [
+     "Elo",
+     9.6
+    ],
+    [
      "Efficiency (per 100 poss)",
-     -0.9
+     -1.4
     ]
    ],
    "drivers_total": [
@@ -2633,12 +1237,12 @@
    },
    "away_rest": 7.1,
    "spread_play": {
-    "side": "away",
-    "edge": 4.2,
+    "side": "home",
+    "edge": 7.3,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 4.2 (needs 10+)",
+    "why_not": "edge 7.3 (needs 10+)",
     "grade": "B",
     "move": 0
    },
@@ -2666,18 +1270,26 @@
    "ml_home": -175.0,
    "ml_away": 145.0,
    "enough_games": true,
-   "model_margin": 1.1,
-   "model_spread": -1.1,
+   "model_margin": 0.8,
+   "model_spread": -0.8,
    "model_total": 139.8,
-   "home_win_prob": 0.537,
+   "home_win_prob": 0.527,
    "drivers_spread": [
     [
      "Efficiency (per 100 poss)",
-     -1.0
+     -0.9
     ],
     [
      "Four factors",
      -0.3
+    ],
+    [
+     "Elo",
+     -0.3
+    ],
+    [
+     "Last season",
+     0.3
     ]
    ],
    "drivers_total": [
@@ -2734,11 +1346,11 @@
    "away_rest": 5.2,
    "spread_play": {
     "side": "away",
-    "edge": 2.4,
+    "edge": 2.7,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 2.4 (needs 10+)",
+    "why_not": "edge 2.7 (needs 10+)",
     "grade": "B",
     "move": 0
    },
@@ -2763,21 +1375,25 @@
    "neutral": false,
    "market_spread": -4.5,
    "market_total": 150.5,
-   "ml_home": -175.0,
-   "ml_away": 145.0,
+   "ml_home": -192.0,
+   "ml_away": 160.0,
    "enough_games": true,
-   "model_margin": 3.1,
-   "model_spread": -3.1,
+   "model_margin": 2.1,
+   "model_spread": -2.1,
    "model_total": 147.6,
-   "home_win_prob": 0.602,
+   "home_win_prob": 0.57,
    "drivers_spread": [
     [
      "Tempo",
-     -2.0
+     -1.9
+    ],
+    [
+     "Elo",
+     -1.0
     ],
     [
      "Four factors",
-     -0.4
+     -0.5
     ],
     [
      "Efficiency (per 100 poss)",
@@ -2834,11 +1450,11 @@
    "away_rest": 5.3,
    "spread_play": {
     "side": "away",
-    "edge": 1.4,
+    "edge": 2.4,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 1.4 (needs 10+)",
+    "why_not": "edge 2.4 (needs 10+)",
     "grade": "B",
     "move": 0
    },
@@ -2861,10 +1477,10 @@
    "kickoff": "2026-12-05T01:00:00Z",
    "book": "draftkings",
    "neutral": false,
-   "market_spread": -10.5,
-   "market_total": 131.5,
-   "ml_home": -470.0,
-   "ml_away": 360.0,
+   "market_spread": -8.5,
+   "market_total": 130.5,
+   "ml_home": -425.0,
+   "ml_away": 330.0,
    "enough_games": true,
    "model_margin": 9.8,
    "model_spread": -9.8,
@@ -2937,22 +1553,22 @@
    },
    "away_rest": 3.0,
    "spread_play": {
-    "side": "away",
-    "edge": 0.7,
+    "side": "home",
+    "edge": 1.3,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 0.7 (needs 10+)",
+    "why_not": "edge 1.3 (needs 10+)",
     "grade": "B",
     "move": 0
    },
    "total_play": {
     "side": "over",
-    "edge": 1.7,
+    "edge": 2.7,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 1.7 (needs 5+)",
+    "why_not": "edge 2.7 (needs 5+)",
     "grade": "B",
     "move": 0
    }
@@ -3066,6 +1682,110 @@
    }
   },
   {
+   "home": "Norfolk St Spartans",
+   "away": "Florida A&M Rattlers",
+   "home_school": "Norfolk State",
+   "away_school": "Florida A&M",
+   "kickoff": "2026-12-05T01:30:00Z",
+   "book": "draftkings",
+   "neutral": false,
+   "market_spread": -6.5,
+   "market_total": 137.5,
+   "ml_home": -278.0,
+   "ml_away": 225.0,
+   "enough_games": true,
+   "model_margin": 7.6,
+   "model_spread": -7.6,
+   "model_total": 140.5,
+   "home_win_prob": 0.739,
+   "drivers_spread": [
+    [
+     "Four factors",
+     -0.3
+    ],
+    [
+     "Efficiency (per 100 poss)",
+     0.1
+    ],
+    [
+     "Rest",
+     0.1
+    ]
+   ],
+   "drivers_total": [
+    [
+     "Efficiency (per 100 poss)",
+     -2.9
+    ],
+    [
+     "Last season",
+     -2.1
+    ],
+    [
+     "Four factors",
+     -1.1
+    ],
+    [
+     "Tempo",
+     0.2
+    ]
+   ],
+   "home_stats": {
+    "r_adj_off": 93.3,
+    "r_adj_def": 117.0,
+    "r_tempo": 67.9,
+    "r_efg_o": 41.85,
+    "r_efg_d": 57.018,
+    "r_tov_o": 19.539,
+    "r_tov_d": 17.532,
+    "r_orb_o": 32.407,
+    "r_orb_d": 27.908,
+    "r_ftr_o": 35.961,
+    "r_ftr_d": 42.306,
+    "r_three_rate_o": 0.42,
+    "prior_net": -15.2,
+    "games_prior": 10.0
+   },
+   "home_rest": 2.9,
+   "away_stats": {
+    "r_adj_off": 83.8,
+    "r_adj_def": 122.5,
+    "r_tempo": 70.0,
+    "r_efg_o": 43.802,
+    "r_efg_d": 52.302,
+    "r_tov_o": 21.031,
+    "r_tov_d": 16.491,
+    "r_orb_o": 32.3,
+    "r_orb_d": 35.145,
+    "r_ftr_o": 35.834,
+    "r_ftr_d": 28.947,
+    "r_three_rate_o": 0.417,
+    "prior_net": -16.0,
+    "games_prior": 8.0
+   },
+   "away_rest": 4.1,
+   "spread_play": {
+    "side": "home",
+    "edge": 1.1,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 1.1 (needs 10+)",
+    "grade": "B",
+    "move": 0
+   },
+   "total_play": {
+    "side": "over",
+    "edge": 3.0,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 3.0 (needs 5+)",
+    "grade": "B",
+    "move": 0
+   }
+  },
+  {
    "home": "Loyola Marymount Lions",
    "away": "Hawai'i Rainbow Warriors",
    "home_school": "Loyola Marymount",
@@ -3073,14 +1793,14 @@
    "kickoff": "2026-12-05T03:00:00Z",
    "book": "draftkings",
    "neutral": false,
-   "market_spread": -5.5,
+   "market_spread": -4.5,
    "market_total": 145.5,
-   "ml_home": -218.0,
-   "ml_away": 180.0,
+   "ml_home": -175.0,
+   "ml_away": 145.0,
    "enough_games": true,
    "model_margin": 7.9,
    "model_spread": -7.9,
-   "model_total": 150.3,
+   "model_total": 150.5,
    "home_win_prob": 0.746,
    "drivers_spread": [
     [
@@ -3142,21 +1862,553 @@
    "away_rest": 3.0,
    "spread_play": {
     "side": "home",
-    "edge": 2.4,
+    "edge": 3.4,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 2.4 (needs 10+)",
+    "why_not": "edge 3.4 (needs 10+)",
     "grade": "B",
     "move": 0
    },
    "total_play": {
     "side": "over",
-    "edge": 4.8,
+    "edge": 5.0,
     "tier": null,
     "tier_pts": 0,
     "official": false,
-    "why_not": "edge 4.8 (needs 5+)",
+    "why_not": "edge 5.0 (needs 5+)",
+    "grade": "B",
+    "move": 0
+   }
+  },
+  {
+   "home": "St. John's Red Storm",
+   "away": "Arizona Wildcats",
+   "home_school": "St. John's",
+   "away_school": "Arizona",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "book": "draftkings",
+   "neutral": false,
+   "market_spread": -3.5,
+   "market_total": 166.5,
+   "ml_home": -175.0,
+   "ml_away": 145.0,
+   "enough_games": true,
+   "model_margin": 6.7,
+   "model_spread": -6.7,
+   "model_total": 159.5,
+   "home_win_prob": 0.711,
+   "drivers_spread": [
+    [
+     "Last season",
+     -1.6
+    ],
+    [
+     "Four factors",
+     0.9
+    ]
+   ],
+   "drivers_total": [
+    [
+     "Tempo",
+     5.6
+    ],
+    [
+     "Efficiency (per 100 poss)",
+     3.7
+    ],
+    [
+     "Four factors",
+     -1.1
+    ]
+   ],
+   "home_stats": {
+    "r_adj_off": 129.4,
+    "r_adj_def": 91.9,
+    "r_tempo": 73.3,
+    "r_efg_o": 57.829,
+    "r_efg_d": 49.48,
+    "r_tov_o": 15.719,
+    "r_tov_d": 23.577,
+    "r_orb_o": 31.662,
+    "r_orb_d": 33.473,
+    "r_ftr_o": 34.159,
+    "r_ftr_d": 25.665,
+    "r_three_rate_o": 0.393,
+    "prior_net": 27.7,
+    "games_prior": 9.0
+   },
+   "home_rest": 3.7,
+   "away_stats": {
+    "r_adj_off": 125.1,
+    "r_adj_def": 93.1,
+    "r_tempo": 72.3,
+    "r_efg_o": 59.994,
+    "r_efg_d": 45.691,
+    "r_tov_o": 16.178,
+    "r_tov_d": 16.328,
+    "r_orb_o": 23.531,
+    "r_orb_d": 36.081,
+    "r_ftr_o": 44.996,
+    "r_ftr_d": 26.376,
+    "r_three_rate_o": 0.365,
+    "prior_net": 37.9,
+    "games_prior": 9.0
+   },
+   "away_rest": 3.6,
+   "spread_play": {
+    "side": "home",
+    "edge": 3.2,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 3.2 (needs 10+)",
+    "grade": "B",
+    "move": 0
+   },
+   "total_play": {
+    "side": "under",
+    "edge": 7.0,
+    "tier": "5-10",
+    "tier_pts": 1,
+    "official": true,
+    "why_not": "",
+    "grade": "B",
+    "move": 0
+   }
+  },
+  {
+   "home": "Michigan Wolverines",
+   "away": "Louisville Cardinals",
+   "home_school": "Michigan",
+   "away_school": "Louisville",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "book": "draftkings",
+   "neutral": false,
+   "market_spread": 3.5,
+   "market_total": 164.5,
+   "ml_home": 170.0,
+   "ml_away": -205.0,
+   "enough_games": true,
+   "model_margin": 4.7,
+   "model_spread": -4.7,
+   "model_total": 161.7,
+   "home_win_prob": 0.653,
+   "drivers_spread": [
+    [
+     "Four factors",
+     0.4
+    ],
+    [
+     "Tempo",
+     -0.2
+    ],
+    [
+     "Last season",
+     0.2
+    ]
+   ],
+   "drivers_total": [
+    [
+     "Tempo",
+     4.6
+    ],
+    [
+     "Efficiency (per 100 poss)",
+     4.3
+    ],
+    [
+     "Four factors",
+     1.6
+    ],
+    [
+     "Last season",
+     1.1
+    ]
+   ],
+   "home_stats": {
+    "r_adj_off": 119.1,
+    "r_adj_def": 106.5,
+    "r_tempo": 73.0,
+    "r_efg_o": 54.061,
+    "r_efg_d": 49.545,
+    "r_tov_o": 18.889,
+    "r_tov_d": 16.2,
+    "r_orb_o": 35.965,
+    "r_orb_d": 34.428,
+    "r_ftr_o": 28.946,
+    "r_ftr_d": 30.597,
+    "r_three_rate_o": 0.498,
+    "prior_net": 41.9,
+    "games_prior": 9.0
+   },
+   "home_rest": 3.7,
+   "away_stats": {
+    "r_adj_off": 124.6,
+    "r_adj_def": 97.3,
+    "r_tempo": 69.6,
+    "r_efg_o": 54.736,
+    "r_efg_d": 48.709,
+    "r_tov_o": 16.286,
+    "r_tov_d": 15.02,
+    "r_orb_o": 33.52,
+    "r_orb_d": 31.53,
+    "r_ftr_o": 33.259,
+    "r_ftr_d": 33.763,
+    "r_three_rate_o": 0.448,
+    "prior_net": 27.4,
+    "games_prior": 9.0
+   },
+   "away_rest": 3.6,
+   "spread_play": {
+    "side": "home",
+    "edge": 8.2,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 8.2 (needs 10+)",
+    "grade": "B",
+    "move": 0
+   },
+   "total_play": {
+    "side": "under",
+    "edge": 2.8,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 2.8 (needs 5+)",
+    "grade": "B",
+    "move": 0
+   }
+  },
+  {
+   "home": "Creighton Bluejays",
+   "away": "Nebraska Cornhuskers",
+   "home_school": "Creighton",
+   "away_school": "Nebraska",
+   "kickoff": "2026-12-05T18:00:00Z",
+   "book": "draftkings",
+   "neutral": false,
+   "market_spread": 1.5,
+   "market_total": 156.5,
+   "ml_home": -108.0,
+   "ml_away": -112.0,
+   "enough_games": true,
+   "model_margin": 1.8,
+   "model_spread": -1.8,
+   "model_total": 157.8,
+   "home_win_prob": 0.559,
+   "drivers_spread": [
+    [
+     "Last season",
+     -1.3
+    ],
+    [
+     "Efficiency (per 100 poss)",
+     -0.3
+    ],
+    [
+     "Tempo",
+     -0.3
+    ],
+    [
+     "Four factors",
+     0.2
+    ]
+   ],
+   "drivers_total": [
+    [
+     "Efficiency (per 100 poss)",
+     4.0
+    ],
+    [
+     "Tempo",
+     1.8
+    ],
+    [
+     "Four factors",
+     0.9
+    ],
+    [
+     "Last season",
+     0.6
+    ],
+    [
+     "Rest",
+     0.4
+    ]
+   ],
+   "home_stats": {
+    "r_adj_off": 124.1,
+    "r_adj_def": 99.9,
+    "r_tempo": 72.3,
+    "r_efg_o": 52.879,
+    "r_efg_d": 53.988,
+    "r_tov_o": 14.549,
+    "r_tov_d": 21.695,
+    "r_orb_o": 31.384,
+    "r_orb_d": 30.191,
+    "r_ftr_o": 35.925,
+    "r_ftr_d": 33.528,
+    "r_three_rate_o": 0.424,
+    "prior_net": 11.2,
+    "games_prior": 9.0
+   },
+   "home_rest": 6.6,
+   "away_stats": {
+    "r_adj_off": 124.3,
+    "r_adj_def": 97.0,
+    "r_tempo": 68.8,
+    "r_efg_o": 58.849,
+    "r_efg_d": 48.089,
+    "r_tov_o": 15.098,
+    "r_tov_d": 19.192,
+    "r_orb_o": 27.68,
+    "r_orb_d": 34.357,
+    "r_ftr_o": 38.934,
+    "r_ftr_d": 23.229,
+    "r_three_rate_o": 0.472,
+    "prior_net": 28.1,
+    "games_prior": 8.0
+   },
+   "away_rest": 2.7,
+   "spread_play": {
+    "side": "home",
+    "edge": 3.3,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 3.3 (needs 10+)",
+    "grade": "B",
+    "move": 0
+   },
+   "total_play": {
+    "side": "over",
+    "edge": 1.3,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 1.3 (needs 5+)",
+    "grade": "B",
+    "move": 0
+   }
+  },
+  {
+   "home": "Iowa State Cyclones",
+   "away": "Purdue Boilermakers",
+   "home_school": "Iowa State",
+   "away_school": "Purdue",
+   "kickoff": "2026-12-06T01:00:00Z",
+   "book": "draftkings",
+   "neutral": false,
+   "market_spread": -6.5,
+   "market_total": 141.5,
+   "ml_home": -325.0,
+   "ml_away": 260.0,
+   "enough_games": true,
+   "model_margin": 7.4,
+   "model_spread": -7.4,
+   "model_total": 138.5,
+   "home_win_prob": 0.732,
+   "drivers_spread": [
+    [
+     "Tempo",
+     -1.5
+    ],
+    [
+     "Efficiency (per 100 poss)",
+     -0.3
+    ],
+    [
+     "Four factors",
+     -0.3
+    ],
+    [
+     "Last season",
+     -0.2
+    ]
+   ],
+   "drivers_total": [
+    [
+     "Efficiency (per 100 poss)",
+     -3.0
+    ],
+    [
+     "Tempo",
+     -2.6
+    ],
+    [
+     "Four factors",
+     -2.6
+    ],
+    [
+     "Last season",
+     -1.2
+    ]
+   ],
+   "home_stats": {
+    "r_adj_off": 112.8,
+    "r_adj_def": 89.0,
+    "r_tempo": 71.5,
+    "r_efg_o": 51.205,
+    "r_efg_d": 45.766,
+    "r_tov_o": 19.701,
+    "r_tov_d": 27.739,
+    "r_orb_o": 38.35,
+    "r_orb_d": 31.717,
+    "r_ftr_o": 36.095,
+    "r_ftr_d": 36.153,
+    "r_three_rate_o": 0.365,
+    "prior_net": 33.6,
+    "games_prior": 8.0
+   },
+   "home_rest": 4.0,
+   "away_stats": {
+    "r_adj_off": 120.0,
+    "r_adj_def": 98.7,
+    "r_tempo": 62.6,
+    "r_efg_o": 55.37,
+    "r_efg_d": 50.583,
+    "r_tov_o": 18.685,
+    "r_tov_d": 15.042,
+    "r_orb_o": 28.961,
+    "r_orb_d": 28.185,
+    "r_ftr_o": 24.416,
+    "r_ftr_d": 29.299,
+    "r_three_rate_o": 0.485,
+    "prior_net": 32.8,
+    "games_prior": 9.0
+   },
+   "away_rest": 4.0,
+   "spread_play": {
+    "side": "home",
+    "edge": 0.9,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 0.9 (needs 10+)",
+    "grade": "B",
+    "move": 0
+   },
+   "total_play": {
+    "side": "under",
+    "edge": 3.0,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 3.0 (needs 5+)",
+    "grade": "B",
+    "move": 0
+   }
+  },
+  {
+   "home": "UCLA Bruins",
+   "away": "Gonzaga Bulldogs",
+   "home_school": "UCLA",
+   "away_school": "Gonzaga",
+   "kickoff": "2026-12-06T04:30:00Z",
+   "book": "draftkings",
+   "neutral": false,
+   "market_spread": -1.5,
+   "market_total": 152.5,
+   "ml_home": -122.0,
+   "ml_away": 102.0,
+   "enough_games": true,
+   "model_margin": 5.9,
+   "model_spread": -5.9,
+   "model_total": 153.3,
+   "home_win_prob": 0.688,
+   "drivers_spread": [
+    [
+     "Last season",
+     -1.7
+    ],
+    [
+     "Four factors",
+     0.9
+    ],
+    [
+     "Efficiency (per 100 poss)",
+     -0.3
+    ],
+    [
+     "Rest",
+     0.1
+    ]
+   ],
+   "drivers_total": [
+    [
+     "Efficiency (per 100 poss)",
+     2.7
+    ],
+    [
+     "Four factors",
+     -2.6
+    ],
+    [
+     "Tempo",
+     2.0
+    ],
+    [
+     "Last season",
+     -0.6
+    ],
+    [
+     "Rest",
+     0.4
+    ]
+   ],
+   "home_stats": {
+    "r_adj_off": 129.1,
+    "r_adj_def": 96.3,
+    "r_tempo": 67.4,
+    "r_efg_o": 54.112,
+    "r_efg_d": 50.798,
+    "r_tov_o": 13.524,
+    "r_tov_d": 22.563,
+    "r_orb_o": 37.943,
+    "r_orb_d": 29.546,
+    "r_ftr_o": 36.311,
+    "r_ftr_d": 31.929,
+    "r_three_rate_o": 0.332,
+    "prior_net": 21.7,
+    "games_prior": 9.0
+   },
+   "home_rest": 4.1,
+   "away_stats": {
+    "r_adj_off": 125.2,
+    "r_adj_def": 90.8,
+    "r_tempo": 72.5,
+    "r_efg_o": 57.633,
+    "r_efg_d": 46.555,
+    "r_tov_o": 14.608,
+    "r_tov_d": 16.707,
+    "r_orb_o": 30.014,
+    "r_orb_d": 32.632,
+    "r_ftr_o": 35.964,
+    "r_ftr_d": 29.534,
+    "r_three_rate_o": 0.342,
+    "prior_net": 31.5,
+    "games_prior": 8.0
+   },
+   "away_rest": 3.1,
+   "spread_play": {
+    "side": "home",
+    "edge": 4.4,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 4.4 (needs 10+)",
+    "grade": "B",
+    "move": 0
+   },
+   "total_play": {
+    "side": "over",
+    "edge": 0.8,
+    "tier": null,
+    "tier_pts": 0,
+    "official": false,
+    "why_not": "edge 0.8 (needs 5+)",
     "grade": "B",
     "move": 0
    }
@@ -3166,73 +2418,139 @@
  "totals": [
   {
    "market": "total",
-   "home": "Le Moyne Dolphins",
-   "away": "Binghamton Bearcats",
-   "home_cbbd": "Le Moyne",
-   "away_cbbd": "Binghamton",
-   "kickoff": "2026-12-04T00:00:00Z",
+   "home": "St. John's Red Storm",
+   "away": "Arizona Wildcats",
+   "home_cbbd": "St. John's",
+   "away_cbbd": "Arizona",
+   "kickoff": "2026-12-05T17:00:00Z",
    "side": "under",
-   "line": 147.5,
-   "model": 139.3,
-   "edge": 8.2,
+   "line": 166.5,
+   "model": 159.5,
+   "edge": 7.0,
    "tier": "5-10",
    "tier_pts": 1,
    "official": true,
    "why_not": "",
    "grade": "B",
    "move": 0,
-   "new": false
+   "new": true
   }
  ],
  "props": [
   {
    "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
    "side": "under",
-   "line": 5.5,
-   "player": "Markus Burton",
-   "prop_market": "Assists",
-   "athleteId": 8157,
-   "model": 4.2,
-   "price": -165,
-   "edge": 33.5,
+   "line": 20.5,
+   "player": "Andrej Stojakovic",
+   "prop_market": "Points",
+   "athleteId": 7384,
+   "model": 17.7,
+   "price": -113,
+   "edge": 34.2,
    "tier": "30+",
    "tier_pts": 1,
    "official": true,
    "why_not": "",
-   "grade": "B",
+   "grade": "A",
    "cap": "",
-   "move": -1,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.831,
-   "minutes": 26.8,
-   "avg": 4.2,
-   "games": 9,
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Illinois",
+   "opponent": "UConn",
+   "hit_prob": 0.712,
+   "minutes": 27.5,
+   "avg": 23.2,
+   "games": 8,
    "book": "fanduel",
-   "new": false
+   "new": true
   },
   {
    "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
    "side": "under",
-   "line": 14.5,
-   "player": "Aiden Sherrell",
+   "line": 18.5,
+   "player": "Braylon Mullins",
    "prop_market": "Points",
-   "athleteId": 89,
-   "model": 12.1,
-   "price": -125,
-   "edge": 22.7,
+   "athleteId": 202778,
+   "model": 15.4,
+   "price": -120,
+   "edge": 34.0,
+   "tier": "30+",
+   "tier_pts": 1,
+   "official": true,
+   "why_not": "",
+   "grade": "A",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "UConn",
+   "opponent": "Illinois",
+   "hit_prob": 0.731,
+   "minutes": 27.4,
+   "avg": 17.5,
+   "games": 7,
+   "book": "fanduel",
+   "new": true
+  },
+  {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "line": 5.5,
+   "player": "Silas Demary Jr.",
+   "prop_market": "Assists",
+   "athleteId": 22,
+   "model": 5.1,
+   "price": 108,
+   "edge": 27.3,
+   "tier": "20-30",
+   "tier_pts": 1,
+   "official": true,
+   "why_not": "",
+   "grade": "A",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "UConn",
+   "opponent": "Illinois",
+   "hit_prob": 0.612,
+   "minutes": 30.7,
+   "avg": 5.5,
+   "games": 7,
+   "book": "fanduel",
+   "new": true
+  },
+  {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "line": 11.5,
+   "player": "Stefan Vaaks",
+   "prop_market": "Points",
+   "athleteId": 201556,
+   "model": 13.9,
+   "price": -120,
+   "edge": 25.2,
    "tier": "20-30",
    "tier_pts": 1,
    "official": true,
@@ -3240,31 +2558,64 @@
    "grade": "B",
    "cap": "",
    "move": 0,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.681,
-   "minutes": 28.1,
-   "avg": 12.5,
-   "games": 9,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Illinois",
+   "opponent": "UConn",
+   "hit_prob": 0.683,
+   "minutes": 23.3,
+   "avg": 16.7,
+   "games": 8,
    "book": "fanduel",
-   "new": false
+   "new": true
   },
   {
    "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
    "side": "over",
-   "line": 1.5,
-   "player": "Darren Harris",
-   "prop_market": "Threes",
-   "athleteId": 212,
-   "model": 2.1,
-   "price": -167,
+   "line": 9.5,
+   "player": "Ethan Brown",
+   "prop_market": "Points",
+   "athleteId": 224737,
+   "model": 11.8,
+   "price": -125,
+   "edge": 21.4,
+   "tier": "20-30",
+   "tier_pts": 1,
+   "official": true,
+   "why_not": "",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Illinois",
+   "opponent": "UConn",
+   "hit_prob": 0.674,
+   "minutes": 25.6,
+   "avg": 14.8,
+   "games": 8,
+   "book": "fanduel",
+   "new": true
+  },
+  {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "line": 4.5,
+   "player": "Stefan Vaaks",
+   "prop_market": "Rebounds",
+   "athleteId": 201556,
+   "model": 4.2,
+   "price": 110,
    "edge": 16.8,
    "tier": "10-20",
    "tier_pts": 0,
@@ -3273,131 +2624,97 @@
    "grade": "B",
    "cap": "",
    "move": 0,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.731,
-   "minutes": 27.7,
-   "avg": 2.0,
-   "games": 9,
-   "book": "betonlineag",
-   "new": false
-  },
-  {
-   "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
-   "side": "under",
-   "line": 8.5,
-   "player": "Aiden Sherrell",
-   "prop_market": "Rebounds",
-   "athleteId": 89,
-   "model": 7.4,
-   "price": -155,
-   "edge": 13.2,
-   "tier": "10-20",
-   "tier_pts": 0,
-   "official": true,
-   "why_not": "",
-   "grade": "B",
-   "cap": "",
-   "move": 0,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.688,
-   "minutes": 28.1,
-   "avg": 7.4,
-   "games": 9,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Illinois",
+   "opponent": "UConn",
+   "hit_prob": 0.556,
+   "minutes": 23.3,
+   "avg": 5.2,
+   "games": 8,
    "book": "fanduel",
-   "new": false
+   "new": true
   },
   {
    "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
-   "side": "under",
-   "line": 1.5,
-   "player": "Markus Burton",
-   "prop_market": "Threes",
-   "athleteId": 8157,
-   "model": 1.0,
-   "price": -172,
-   "edge": 11.8,
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "line": 9.5,
+   "player": "Tomislav Ivisic",
+   "prop_market": "Points",
+   "athleteId": 5640,
+   "model": 10.3,
+   "price": 102,
+   "edge": 13.1,
    "tier": "10-20",
    "tier_pts": 0,
    "official": true,
    "why_not": "",
-   "grade": "B",
+   "grade": "C",
    "cap": "",
    "move": 0,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.707,
-   "minutes": 26.8,
-   "avg": 1.4,
-   "games": 9,
-   "book": "betonlineag",
-   "new": false
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Illinois",
+   "opponent": "UConn",
+   "hit_prob": 0.56,
+   "minutes": 21.2,
+   "avg": 11.4,
+   "games": 8,
+   "book": "fanduel",
+   "new": true
   },
   {
    "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
    "side": "under",
-   "line": 13.5,
-   "player": "Aiden Sherrell",
+   "line": 10.5,
+   "player": "Solo Ball",
    "prop_market": "Points",
-   "athleteId": 89,
-   "model": 12.1,
-   "price": -120,
-   "edge": 11.4,
-   "tier": "10-20",
-   "tier_pts": 0,
-   "official": true,
-   "why_not": "",
-   "grade": "B",
+   "athleteId": 7794,
+   "model": 6.7,
+   "price": -114,
+   "edge": 45.5,
+   "tier": "30+",
+   "tier_pts": 1,
+   "official": false,
+   "why_not": "edge 40%+ (usually a data problem)",
+   "grade": "A",
    "cap": "",
-   "move": 1,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.608,
-   "minutes": 28.1,
-   "avg": 12.5,
-   "games": 9,
-   "book": "betonlineag",
-   "new": false
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "UConn",
+   "opponent": "Illinois",
+   "hit_prob": 0.775,
+   "minutes": 17.3,
+   "avg": 7.5,
+   "games": 2,
+   "book": "fanduel"
   },
   {
    "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
    "side": "under",
-   "line": 12.5,
-   "player": "Darren Harris",
+   "line": 14.5,
+   "player": "Silas Demary Jr.",
    "prop_market": "Points",
-   "athleteId": 212,
-   "model": 11.3,
-   "price": -130,
-   "edge": 4.6,
+   "athleteId": 22,
+   "model": 13.7,
+   "price": -110,
+   "edge": 7.8,
    "tier": null,
    "tier_pts": 0,
    "official": false,
@@ -3405,314 +2722,280 @@
    "grade": "B",
    "cap": "",
    "move": 0,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.591,
-   "minutes": 27.7,
-   "avg": 11.9,
-   "games": 9,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "UConn",
+   "opponent": "Illinois",
+   "hit_prob": 0.565,
+   "minutes": 30.7,
+   "avg": 15.2,
+   "games": 7,
    "book": "fanduel"
   },
   {
    "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
    "side": "under",
-   "line": 7.5,
-   "player": "Aiden Sherrell",
+   "line": 17.5,
+   "player": "Quentin Coleman",
+   "prop_market": "Points",
+   "athleteId": 224738,
+   "model": 16.4,
+   "price": -128,
+   "edge": 5.0,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Illinois",
+   "opponent": "UConn",
+   "hit_prob": 0.59,
+   "minutes": 26.8,
+   "avg": 21.1,
+   "games": 7,
+   "book": "fanduel"
+  },
+  {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "line": 5.5,
+   "player": "Colben Landrew",
    "prop_market": "Rebounds",
-   "athleteId": 89,
-   "model": 7.4,
-   "price": 100,
+   "athleteId": 227611,
+   "model": 5.6,
+   "price": 116,
+   "edge": 2.8,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "UConn",
+   "opponent": "Illinois",
+   "hit_prob": 0.476,
+   "minutes": 28.9,
+   "avg": 6.8,
+   "games": 7,
+   "book": "fanduel"
+  },
+  {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "line": 4.5,
+   "player": "Tomislav Ivisic",
+   "prop_market": "Rebounds",
+   "athleteId": 5640,
+   "model": 4.7,
+   "price": 118,
+   "edge": 0.9,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Illinois",
+   "opponent": "UConn",
+   "hit_prob": 0.463,
+   "minutes": 21.2,
+   "avg": 4.5,
+   "games": 8,
+   "book": "fanduel"
+  },
+  {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "line": 5.5,
+   "player": "Quentin Coleman",
+   "prop_market": "Rebounds",
+   "athleteId": 224738,
+   "model": 5.8,
+   "price": -106,
+   "edge": 8.1,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Illinois",
+   "opponent": "UConn",
+   "hit_prob": 0.556,
+   "minutes": 26.8,
+   "avg": 6.5,
+   "games": 7,
+   "book": "fanduel"
+  },
+  {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "line": 4.5,
+   "player": "Ethan Brown",
+   "prop_market": "Rebounds",
+   "athleteId": 224737,
+   "model": 5.1,
+   "price": -136,
+   "edge": 5.7,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Illinois",
+   "opponent": "UConn",
+   "hit_prob": 0.609,
+   "minutes": 25.6,
+   "avg": 5.6,
+   "games": 8,
+   "book": "fanduel"
+  },
+  {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "line": 5.5,
+   "player": "Andrej Stojakovic",
+   "prop_market": "Rebounds",
+   "athleteId": 7384,
+   "model": 5.2,
+   "price": 128,
    "edge": 3.8,
    "tier": null,
    "tier_pts": 0,
    "official": false,
    "why_not": "edge too small",
-   "grade": "B",
-   "cap": "",
-   "move": 1,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.519,
-   "minutes": 28.1,
-   "avg": 7.4,
-   "games": 9,
-   "book": "betonlineag",
-   "new": false
-  },
-  {
-   "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
-   "side": "under",
-   "line": 14.5,
-   "player": "Markus Burton",
-   "prop_market": "Points",
-   "athleteId": 8157,
-   "model": 14.0,
-   "price": -110,
-   "edge": 3.6,
-   "tier": null,
-   "tier_pts": 0,
-   "official": false,
-   "why_not": "edge too small",
-   "grade": "B",
+   "grade": "C",
    "cap": "",
    "move": 0,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.543,
-   "minutes": 26.8,
-   "avg": 13.6,
-   "games": 9,
-   "book": "betonlineag"
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Illinois",
+   "opponent": "UConn",
+   "hit_prob": 0.455,
+   "minutes": 27.5,
+   "avg": 5.5,
+   "games": 8,
+   "book": "fanduel"
   },
   {
    "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
-   "side": "under",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
    "line": 3.5,
-   "player": "Darren Harris",
+   "player": "Silas Demary Jr.",
    "prop_market": "Rebounds",
-   "athleteId": 212,
-   "model": 3.0,
-   "price": -137,
-   "edge": 2.1,
-   "tier": null,
-   "tier_pts": 0,
-   "official": false,
-   "why_not": "edge too small",
-   "grade": "B",
-   "cap": "",
-   "move": 0,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.59,
-   "minutes": 27.7,
-   "avg": 3.1,
-   "games": 9,
-   "book": "betonlineag"
-  },
-  {
-   "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
-   "side": "over",
-   "line": 13.5,
-   "player": "Markus Burton",
-   "prop_market": "Points",
-   "athleteId": 8157,
-   "model": 14.0,
+   "athleteId": 22,
+   "model": 3.7,
    "price": -114,
-   "edge": 0.7,
+   "edge": 1.4,
    "tier": null,
    "tier_pts": 0,
    "official": false,
    "why_not": "edge too small",
-   "grade": "B",
+   "grade": "C",
    "cap": "",
    "move": 0,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.536,
-   "minutes": 26.8,
-   "avg": 13.6,
-   "games": 9,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "UConn",
+   "opponent": "Illinois",
+   "hit_prob": 0.54,
+   "minutes": 30.7,
+   "avg": 3.5,
+   "games": 7,
    "book": "fanduel"
   },
   {
    "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "kickoff": "2026-12-05T00:00:00Z",
    "side": "over",
-   "line": 1.5,
-   "player": "Aiden Sherrell",
-   "prop_market": "Threes",
-   "athleteId": 89,
-   "model": 1.2,
-   "price": 152,
-   "edge": -1.3,
-   "tier": null,
-   "tier_pts": 0,
-   "official": false,
-   "why_not": "edge too small",
-   "grade": "B",
-   "cap": "",
-   "move": 1,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.392,
-   "minutes": 28.1,
-   "avg": 1.3,
-   "games": 9,
-   "book": "betonlineag",
-   "new": false
-  },
-  {
-   "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
-   "side": "over",
-   "line": 2.5,
-   "player": "Markus Burton",
-   "prop_market": "Rebounds",
-   "athleteId": 8157,
-   "model": 2.4,
-   "price": 103,
-   "edge": -1.6,
-   "tier": null,
-   "tier_pts": 0,
-   "official": false,
-   "why_not": "edge too small",
-   "grade": "B",
-   "cap": "",
-   "move": 0,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.485,
-   "minutes": 26.8,
-   "avg": 2.0,
-   "games": 9,
-   "book": "betonlineag"
-  },
-  {
-   "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
-   "side": "under",
-   "line": 11.5,
-   "player": "Bryce Lindsay",
+   "line": 10.5,
+   "player": "Colben Landrew",
    "prop_market": "Points",
-   "athleteId": 2570,
-   "model": 11.7,
-   "price": -104,
-   "edge": -4.6,
+   "athleteId": 227611,
+   "model": 10.7,
+   "price": -118,
+   "edge": -4.4,
    "tier": null,
    "tier_pts": 0,
    "official": false,
    "why_not": "edge too small",
-   "grade": "B",
+   "grade": "C",
    "cap": "",
    "move": 0,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.486,
-   "minutes": 25.1,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "UConn",
+   "opponent": "Illinois",
+   "hit_prob": 0.517,
+   "minutes": 28.9,
    "avg": 11.9,
-   "games": 9,
+   "games": 7,
    "book": "fanduel"
-  },
-  {
-   "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
-   "side": "over",
-   "line": 1.5,
-   "player": "Darren Harris",
-   "prop_market": "Assists",
-   "athleteId": 212,
-   "model": 1.5,
-   "price": -109,
-   "edge": -5.2,
-   "tier": null,
-   "tier_pts": 0,
-   "official": false,
-   "why_not": "edge too small",
-   "grade": "B",
-   "cap": "",
-   "move": 0,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.494,
-   "minutes": 27.7,
-   "avg": 1.6,
-   "games": 9,
-   "book": "betonlineag"
-  },
-  {
-   "market": "prop",
-   "home": "Indiana Hoosiers",
-   "away": "Western Illinois Leathernecks",
-   "home_cbbd": "Indiana",
-   "away_cbbd": "Western Illinois",
-   "kickoff": "2026-12-03T23:00:00Z",
-   "side": "over",
-   "line": 1.5,
-   "player": "Aiden Sherrell",
-   "prop_market": "Assists",
-   "athleteId": 89,
-   "model": 1.2,
-   "price": 136,
-   "edge": -5.6,
-   "tier": null,
-   "tier_pts": 0,
-   "official": false,
-   "why_not": "edge too small",
-   "grade": "B",
-   "cap": "",
-   "move": 0,
-   "matchup": "average D",
-   "mu_pts": 0,
-   "team": "Indiana",
-   "opponent": "Western Illinois",
-   "hit_prob": 0.4,
-   "minutes": 28.1,
-   "avg": 1.0,
-   "games": 9,
-   "book": "betonlineag"
   }
  ],
  "record": {
   "all": {
-   "w": 478,
-   "l": 333,
+   "w": 482,
+   "l": 334,
    "p": 0,
-   "units": 80.91,
-   "roi": 10.0
+   "units": 82.6,
+   "roi": 10.1
   },
   "markets": {
    "spread": {
@@ -3749,11 +3032,11 @@
    },
    "total": {
     "all": {
-     "w": 38,
+     "w": 39,
      "l": 28,
      "p": 0,
-     "units": 6.55,
-     "roi": 9.9
+     "units": 7.45,
+     "roi": 11.1
     },
     "grades": {
      "A": {
@@ -3764,11 +3047,11 @@
       "roi": 43.2
      },
      "B": {
-      "w": 35,
+      "w": 36,
       "l": 27,
       "p": 0,
-      "units": 4.82,
-      "roi": 7.8
+      "units": 5.73,
+      "roi": 9.1
      },
      "C": {
       "w": 0,
@@ -3781,11 +3064,11 @@
    },
    "prop": {
     "all": {
-     "w": 429,
-     "l": 296,
+     "w": 432,
+     "l": 297,
      "p": 0,
-     "units": 73.36,
-     "roi": 10.1
+     "units": 74.15,
+     "roi": 10.2
     },
     "grades": {
      "A": {
@@ -3796,10 +3079,10 @@
       "roi": 19.3
      },
      "B": {
-      "w": 297,
-      "l": 186,
+      "w": 300,
+      "l": 187,
       "p": 0,
-      "units": 65.45,
+      "units": 66.24,
       "roi": 13.6
      },
      "C": {
@@ -3814,6 +3097,81 @@
   },
   "since": "2026-11-19T20:00:38.074002+00:00",
   "history": [
+   {
+    "market": "total",
+    "home": "Le Moyne Dolphins",
+    "away": "Binghamton Bearcats",
+    "kickoff": "2026-12-04T00:00:00Z",
+    "side": "under",
+    "player": null,
+    "prop_market": null,
+    "final_line": 147.5,
+    "final_grade": "B",
+    "result": "W",
+    "units": 0.9091,
+    "final_score": "60-59",
+    "actual": null
+   },
+   {
+    "market": "prop",
+    "home": "Indiana Hoosiers",
+    "away": "Western Illinois Leathernecks",
+    "kickoff": "2026-12-03T23:00:00Z",
+    "side": "under",
+    "player": "Markus Burton",
+    "prop_market": "Assists",
+    "final_line": 5.5,
+    "final_grade": "B",
+    "result": "W",
+    "units": 0.6061,
+    "final_score": "57-88",
+    "actual": 2.0
+   },
+   {
+    "market": "prop",
+    "home": "Indiana Hoosiers",
+    "away": "Western Illinois Leathernecks",
+    "kickoff": "2026-12-03T23:00:00Z",
+    "side": "under",
+    "player": "Aiden Sherrell",
+    "prop_market": "Points",
+    "final_line": 13.5,
+    "final_grade": "B",
+    "result": "L",
+    "units": -1.0,
+    "final_score": "57-88",
+    "actual": 15.0
+   },
+   {
+    "market": "prop",
+    "home": "Indiana Hoosiers",
+    "away": "Western Illinois Leathernecks",
+    "kickoff": "2026-12-03T23:00:00Z",
+    "side": "under",
+    "player": "Markus Burton",
+    "prop_market": "Threes",
+    "final_line": 1.5,
+    "final_grade": "B",
+    "result": "W",
+    "units": 0.5814,
+    "final_score": "57-88",
+    "actual": 1.0
+   },
+   {
+    "market": "prop",
+    "home": "Indiana Hoosiers",
+    "away": "Western Illinois Leathernecks",
+    "kickoff": "2026-12-03T23:00:00Z",
+    "side": "over",
+    "player": "Darren Harris",
+    "prop_market": "Threes",
+    "final_line": 1.5,
+    "final_grade": "B",
+    "result": "W",
+    "units": 0.5988,
+    "final_score": "57-88",
+    "actual": 2.0
+   },
    {
     "market": "spread",
     "home": "USC Trojans",
@@ -19223,35 +18581,35 @@
   }
  },
  "prop_lab": {
-  "generated_at": "2026-12-03T21:37:26.559290+00:00",
-  "rows": 3024,
-  "props_seen": 2077,
+  "generated_at": "2026-12-04T11:06:06.331760+00:00",
+  "rows": 3041,
+  "props_seen": 2094,
   "at_tip": {
    "all": {
-    "n": 2044,
-    "w": 1147,
-    "l": 897,
+    "n": 2057,
+    "w": 1153,
+    "l": 904,
     "hit": 0.561,
-    "units": 82.9,
-    "roi": 4.1
+    "units": 79.9,
+    "roi": 3.9
    },
    "official": {
-    "n": 775,
-    "w": 455,
-    "l": 320,
+    "n": 780,
+    "w": 458,
+    "l": 322,
     "hit": 0.587,
-    "units": 70.9,
+    "units": 70.6,
     "roi": 9.1
    },
    "by_edge": [
     {
      "label": "0-5%",
-     "n": 352,
-     "w": 187,
-     "l": 165,
-     "hit": 0.531,
-     "units": -13.2,
-     "roi": -3.7
+     "n": 356,
+     "w": 190,
+     "l": 166,
+     "hit": 0.534,
+     "units": -11.9,
+     "roi": -3.3
     },
     {
      "label": "5-10%",
@@ -19264,30 +18622,30 @@
     },
     {
      "label": "10-20%",
-     "n": 422,
-     "w": 243,
-     "l": 179,
+     "n": 425,
+     "w": 245,
+     "l": 180,
      "hit": 0.576,
-     "units": 27.4,
+     "units": 27.6,
      "roi": 6.5
     },
     {
      "label": "20-30%",
-     "n": 249,
+     "n": 250,
      "w": 142,
-     "l": 107,
-     "hit": 0.57,
-     "units": 15.1,
-     "roi": 6.1
+     "l": 108,
+     "hit": 0.568,
+     "units": 14.1,
+     "roi": 5.6
     },
     {
      "label": "30-40%",
-     "n": 126,
-     "w": 83,
+     "n": 127,
+     "w": 84,
      "l": 43,
-     "hit": 0.659,
-     "units": 31.6,
-     "roi": 25.1
+     "hit": 0.661,
+     "units": 32.2,
+     "roi": 25.4
     },
     {
      "label": "40%+",
@@ -19301,54 +18659,54 @@
    ],
    "by_side": {
     "over": {
-     "n": 922,
-     "w": 477,
-     "l": 445,
-     "hit": 0.517,
-     "units": -7.9,
-     "roi": -0.9
+     "n": 928,
+     "w": 479,
+     "l": 449,
+     "hit": 0.516,
+     "units": -10.5,
+     "roi": -1.1
     },
     "under": {
-     "n": 1122,
-     "w": 670,
-     "l": 452,
+     "n": 1129,
+     "w": 674,
+     "l": 455,
      "hit": 0.597,
-     "units": 90.8,
-     "roi": 8.1
+     "units": 90.5,
+     "roi": 8.0
     }
    },
    "by_stat": {
     "Assists": {
-     "n": 445,
-     "w": 240,
-     "l": 205,
-     "hit": 0.539,
-     "units": -0.1,
-     "roi": -0.0
+     "n": 448,
+     "w": 242,
+     "l": 206,
+     "hit": 0.54,
+     "units": 0.4,
+     "roi": 0.1
     },
     "Points": {
-     "n": 639,
-     "w": 363,
-     "l": 276,
-     "hit": 0.568,
-     "units": 37.0,
-     "roi": 5.8
+     "n": 643,
+     "w": 364,
+     "l": 279,
+     "hit": 0.566,
+     "units": 34.6,
+     "roi": 5.4
     },
     "Rebounds": {
-     "n": 554,
-     "w": 319,
-     "l": 235,
-     "hit": 0.576,
-     "units": 42.6,
-     "roi": 7.7
+     "n": 557,
+     "w": 320,
+     "l": 237,
+     "hit": 0.575,
+     "units": 41.3,
+     "roi": 7.4
     },
     "Threes": {
-     "n": 406,
-     "w": 225,
-     "l": 181,
-     "hit": 0.554,
-     "units": 3.4,
-     "roi": 0.8
+     "n": 409,
+     "w": 227,
+     "l": 182,
+     "hit": 0.555,
+     "units": 3.6,
+     "roi": 0.9
     }
    },
    "by_grade": {
@@ -19361,12 +18719,12 @@
      "roi": 12.0
     },
     "B": {
-     "n": 515,
-     "w": 318,
-     "l": 197,
+     "n": 520,
+     "w": 321,
+     "l": 199,
      "hit": 0.617,
-     "units": 73.2,
-     "roi": 14.2
+     "units": 73.0,
+     "roi": 14.0
     },
     "C": {
      "n": 142,
@@ -19380,57 +18738,57 @@
   },
   "first_seen": {
    "all": {
-    "n": 2044,
-    "w": 1146,
-    "l": 898,
+    "n": 2057,
+    "w": 1153,
+    "l": 904,
     "hit": 0.561,
-    "units": 84.1,
+    "units": 84.0,
     "roi": 4.1
    },
    "official": {
-    "n": 774,
-    "w": 449,
-    "l": 325,
-    "hit": 0.58,
-    "units": 59.6,
-    "roi": 7.7
+    "n": 778,
+    "w": 452,
+    "l": 326,
+    "hit": 0.581,
+    "units": 60.8,
+    "roi": 7.8
    },
    "by_edge": [
     {
      "label": "0-5%",
-     "n": 345,
-     "w": 187,
-     "l": 158,
-     "hit": 0.542,
-     "units": -6.2,
-     "roi": -1.8
+     "n": 348,
+     "w": 189,
+     "l": 159,
+     "hit": 0.543,
+     "units": -5.1,
+     "roi": -1.5
     },
     {
      "label": "5-10%",
-     "n": 316,
+     "n": 317,
      "w": 192,
-     "l": 124,
-     "hit": 0.608,
-     "units": 46.6,
-     "roi": 14.7
+     "l": 125,
+     "hit": 0.606,
+     "units": 45.6,
+     "roi": 14.4
     },
     {
      "label": "10-20%",
-     "n": 410,
-     "w": 232,
-     "l": 178,
-     "hit": 0.566,
-     "units": 18.6,
-     "roi": 4.5
+     "n": 413,
+     "w": 234,
+     "l": 179,
+     "hit": 0.567,
+     "units": 19.1,
+     "roi": 4.6
     },
     {
      "label": "20-30%",
-     "n": 255,
-     "w": 148,
+     "n": 256,
+     "w": 149,
      "l": 107,
-     "hit": 0.58,
-     "units": 19.2,
-     "roi": 7.5
+     "hit": 0.582,
+     "units": 19.9,
+     "roi": 7.8
     },
     {
      "label": "30-40%",
@@ -19453,53 +18811,53 @@
    ],
    "by_side": {
     "over": {
-     "n": 908,
-     "w": 468,
-     "l": 440,
+     "n": 915,
+     "w": 471,
+     "l": 444,
      "hit": 0.515,
-     "units": -7.4,
-     "roi": -0.8
+     "units": -8.7,
+     "roi": -0.9
     },
     "under": {
-     "n": 1136,
-     "w": 678,
-     "l": 458,
+     "n": 1142,
+     "w": 682,
+     "l": 460,
      "hit": 0.597,
-     "units": 91.6,
+     "units": 92.6,
      "roi": 8.1
     }
    },
    "by_stat": {
     "Assists": {
-     "n": 445,
-     "w": 240,
-     "l": 205,
-     "hit": 0.539,
-     "units": 2.2,
-     "roi": 0.5
+     "n": 448,
+     "w": 242,
+     "l": 206,
+     "hit": 0.54,
+     "units": 3.3,
+     "roi": 0.7
     },
     "Points": {
-     "n": 639,
-     "w": 363,
-     "l": 276,
-     "hit": 0.568,
-     "units": 36.9,
-     "roi": 5.8
+     "n": 643,
+     "w": 364,
+     "l": 279,
+     "hit": 0.566,
+     "units": 34.7,
+     "roi": 5.4
     },
     "Rebounds": {
-     "n": 554,
-     "w": 317,
-     "l": 237,
-     "hit": 0.572,
-     "units": 39.9,
-     "roi": 7.2
+     "n": 557,
+     "w": 319,
+     "l": 238,
+     "hit": 0.573,
+     "units": 40.6,
+     "roi": 7.3
     },
     "Threes": {
-     "n": 406,
-     "w": 226,
-     "l": 180,
+     "n": 409,
+     "w": 228,
+     "l": 181,
      "hit": 0.557,
-     "units": 5.2,
+     "units": 5.4,
      "roi": 1.3
     }
    },
@@ -19513,12 +18871,12 @@
      "roi": 7.4
     },
     "B": {
-     "n": 515,
-     "w": 317,
-     "l": 198,
-     "hit": 0.616,
-     "units": 71.0,
-     "roi": 13.8
+     "n": 519,
+     "w": 320,
+     "l": 199,
+     "hit": 0.617,
+     "units": 72.3,
+     "roi": 13.9
     },
     "C": {
      "n": 133,
@@ -19530,7 +18888,7 @@
     }
    }
   },
-  "graded": 2044
+  "graded": 2057
  },
  "diagnostics": {
   "margin": {

@@ -33144,7 +33144,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "B",
+   "final_line": 147.5,
+   "final_score": "60-59"
   },
   "prop|Indiana Hoosiers|Western Illinois Leathernecks|2026-12-03T23:00:00Z|under|Markus Burton|Assists": {
    "market": "prop",
@@ -33189,7 +33194,13 @@
      1,
      -165
     ]
-   ]
+   ],
+   "actual": 2.0,
+   "result": "W",
+   "units": 0.6061,
+   "final_grade": "B",
+   "final_line": 5.5,
+   "final_score": "57-88"
   },
   "prop|Indiana Hoosiers|Western Illinois Leathernecks|2026-12-03T23:00:00Z|under|Aiden Sherrell|Points": {
    "market": "prop",
@@ -33261,7 +33272,13 @@
      1,
      -120
     ]
-   ]
+   ],
+   "actual": 15.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 13.5,
+   "final_score": "57-88"
   },
   "prop|Indiana Hoosiers|Western Illinois Leathernecks|2026-12-03T23:00:00Z|under|Aiden Sherrell|Rebounds": {
    "market": "prop",
@@ -33324,7 +33341,8 @@
      0,
      100
     ]
-   ]
+   ],
+   "dropped": true
   },
   "prop|Indiana Hoosiers|Western Illinois Leathernecks|2026-12-03T23:00:00Z|under|Markus Burton|Threes": {
    "market": "prop",
@@ -33369,7 +33387,13 @@
      1,
      -172
     ]
-   ]
+   ],
+   "actual": 1.0,
+   "result": "W",
+   "units": 0.5814,
+   "final_grade": "B",
+   "final_line": 1.5,
+   "final_score": "57-88"
   },
   "prop|Indiana Hoosiers|Western Illinois Leathernecks|2026-12-03T23:00:00Z|over|Darren Harris|Threes": {
    "market": "prop",
@@ -33414,7 +33438,13 @@
      1,
      -167
     ]
-   ]
+   ],
+   "actual": 2.0,
+   "result": "W",
+   "units": 0.5988,
+   "final_grade": "B",
+   "final_line": 1.5,
+   "final_score": "57-88"
   },
   "prop|Indiana Hoosiers|Western Illinois Leathernecks|2026-12-03T23:00:00Z|over|Aiden Sherrell|Threes": {
    "market": "prop",
@@ -33459,8 +33489,225 @@
      0,
      152
     ]
+   ],
+   "dropped": true
+  },
+  "total|St. John's Red Storm|Arizona Wildcats|2026-12-05T17:00:00Z|under": {
+   "market": "total",
+   "home": "St. John's Red Storm",
+   "away": "Arizona Wildcats",
+   "kickoff": "2026-12-05T17:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "St. John's",
+   "away_cbbd": "Arizona",
+   "first": {
+    "at": "2026-12-04T11:05:03.152152+00:00",
+    "line": 166.5
+   },
+   "h": [
+    [
+     "2026-12-04T11:05:03.152152+00:00",
+     166.5,
+     159.5,
+     7.0,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "prop|Illinois Fighting Illini|UConn Huskies|2026-12-05T00:00:00Z|under|Silas Demary Jr.|Assists": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "player": "Silas Demary Jr.",
+   "prop_market": "Assists",
+   "athleteId": 22,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-04T11:05:03.152152+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-04T11:05:03.152152+00:00",
+     5.5,
+     5.1,
+     27.3,
+     "A",
+     1,
+     108
+    ]
+   ]
+  },
+  "prop|Illinois Fighting Illini|UConn Huskies|2026-12-05T00:00:00Z|over|Ethan Brown|Points": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "player": "Ethan Brown",
+   "prop_market": "Points",
+   "athleteId": 224737,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-04T11:05:03.152152+00:00",
+    "line": 9.5
+   },
+   "h": [
+    [
+     "2026-12-04T11:05:03.152152+00:00",
+     9.5,
+     11.8,
+     21.4,
+     "B",
+     1,
+     -125
+    ]
+   ]
+  },
+  "prop|Illinois Fighting Illini|UConn Huskies|2026-12-05T00:00:00Z|under|Braylon Mullins|Points": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "player": "Braylon Mullins",
+   "prop_market": "Points",
+   "athleteId": 202778,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-04T11:05:03.152152+00:00",
+    "line": 18.5
+   },
+   "h": [
+    [
+     "2026-12-04T11:05:03.152152+00:00",
+     18.5,
+     15.4,
+     34.0,
+     "A",
+     1,
+     -120
+    ]
+   ]
+  },
+  "prop|Illinois Fighting Illini|UConn Huskies|2026-12-05T00:00:00Z|over|Tomislav Ivisic|Points": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "player": "Tomislav Ivisic",
+   "prop_market": "Points",
+   "athleteId": 5640,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-04T11:05:03.152152+00:00",
+    "line": 9.5
+   },
+   "h": [
+    [
+     "2026-12-04T11:05:03.152152+00:00",
+     9.5,
+     10.3,
+     13.1,
+     "C",
+     1,
+     102
+    ]
+   ]
+  },
+  "prop|Illinois Fighting Illini|UConn Huskies|2026-12-05T00:00:00Z|under|Andrej Stojakovic|Points": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "player": "Andrej Stojakovic",
+   "prop_market": "Points",
+   "athleteId": 7384,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-04T11:05:03.152152+00:00",
+    "line": 20.5
+   },
+   "h": [
+    [
+     "2026-12-04T11:05:03.152152+00:00",
+     20.5,
+     17.7,
+     34.2,
+     "A",
+     1,
+     -113
+    ]
+   ]
+  },
+  "prop|Illinois Fighting Illini|UConn Huskies|2026-12-05T00:00:00Z|over|Stefan Vaaks|Points": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "over",
+   "player": "Stefan Vaaks",
+   "prop_market": "Points",
+   "athleteId": 201556,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-04T11:05:03.152152+00:00",
+    "line": 11.5
+   },
+   "h": [
+    [
+     "2026-12-04T11:05:03.152152+00:00",
+     11.5,
+     13.9,
+     25.2,
+     "B",
+     1,
+     -120
+    ]
+   ]
+  },
+  "prop|Illinois Fighting Illini|UConn Huskies|2026-12-05T00:00:00Z|under|Stefan Vaaks|Rebounds": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "side": "under",
+   "player": "Stefan Vaaks",
+   "prop_market": "Rebounds",
+   "athleteId": 201556,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-04T11:05:03.152152+00:00",
+    "line": 4.5
+   },
+   "h": [
+    [
+     "2026-12-04T11:05:03.152152+00:00",
+     4.5,
+     4.2,
+     16.8,
+     "B",
+     1,
+     110
+    ]
    ]
   }
  },
- "updated": "2026-12-03T21:35:26.538947+00:00"
+ "updated": "2026-12-04T11:05:03.152152+00:00"
 }
