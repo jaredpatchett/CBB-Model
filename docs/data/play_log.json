@@ -34034,7 +34034,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "A",
+   "final_line": 9.5,
+   "final_score": "74-68"
   },
   "prop|Duke Blue Devils|Harvard Crimson|2026-12-05T00:00:00Z|under|Cayden Boozer|Assists": {
    "market": "prop",
@@ -36220,7 +36225,13 @@
      1,
      -200
     ]
-   ]
+   ],
+   "actual": 2.0,
+   "result": "W",
+   "units": 0.5,
+   "final_grade": "C",
+   "final_line": 1.5,
+   "final_score": "43-69"
   },
   "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|under|Antione West Jr|Assists": {
    "market": "prop",
@@ -36265,7 +36276,13 @@
      1,
      104.0
     ]
-   ]
+   ],
+   "actual": 2.0,
+   "result": "W",
+   "units": 1.04,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "43-69"
   },
   "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|over|C.J. Cox|Assists": {
    "market": "prop",
@@ -36310,7 +36327,13 @@
      1,
      103
     ]
-   ]
+   ],
+   "actual": 1.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "C",
+   "final_line": 1.5,
+   "final_score": "43-69"
   },
   "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|under|Tre Singleton|Points": {
    "market": "prop",
@@ -36364,7 +36387,13 @@
      1,
      -115.0
     ]
-   ]
+   ],
+   "actual": 15.0,
+   "result": "W",
+   "units": 0.8696,
+   "final_grade": "B",
+   "final_line": 16.5,
+   "final_score": "43-69"
   },
   "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|under|Antione West Jr|Points": {
    "market": "prop",
@@ -36418,7 +36447,13 @@
      1,
      -111.0
     ]
-   ]
+   ],
+   "actual": 2.0,
+   "result": "W",
+   "units": 0.9009,
+   "final_grade": "B",
+   "final_line": 15.5,
+   "final_score": "43-69"
   },
   "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|under|Daniel Jacobsen|Points": {
    "market": "prop",
@@ -36527,7 +36562,13 @@
      1,
      -123.0
     ]
-   ]
+   ],
+   "actual": 7.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 6.5,
+   "final_score": "43-69"
   },
   "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|under|Ryan Prather Jr.|Threes": {
    "market": "prop",
@@ -36572,7 +36613,13 @@
      1,
      -130.0
     ]
-   ]
+   ],
+   "actual": 0.0,
+   "result": "W",
+   "units": 0.7692,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "43-69"
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|under|Davis Fogle|Assists": {
    "market": "prop",
@@ -36635,7 +36682,13 @@
      1,
      -170.0
     ]
-   ]
+   ],
+   "actual": 2.0,
+   "result": "W",
+   "units": 0.5882,
+   "final_grade": "B",
+   "final_line": 4.5,
+   "final_score": "81-89"
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Eric Dailey Jr.|Assists": {
    "market": "prop",
@@ -36689,7 +36742,13 @@
      1,
      -122
     ]
-   ]
+   ],
+   "actual": 6.0,
+   "result": "W",
+   "units": 0.8197,
+   "final_grade": "C",
+   "final_line": 1.5,
+   "final_score": "81-89"
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Jaylen Petty|Assists": {
    "market": "prop",
@@ -36743,7 +36802,8 @@
      0,
      121
     ]
-   ]
+   ],
+   "dropped": true
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|under|Xaivian Lee|Assists": {
    "market": "prop",
@@ -36797,7 +36857,13 @@
      1,
      -157.0
     ]
-   ]
+   ],
+   "actual": 8.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 5.5,
+   "final_score": "81-89"
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|under|Davis Fogle|Points": {
    "market": "prop",
@@ -36860,7 +36926,8 @@
      0,
      -110.0
     ]
-   ]
+   ],
+   "dropped": true
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|under|Trent Perry|Points": {
    "market": "prop",
@@ -36914,7 +36981,13 @@
      1,
      -132.0
     ]
-   ]
+   ],
+   "actual": 22.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 14.5,
+   "final_score": "81-89"
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|under|Braden Huff|Rebounds": {
    "market": "prop",
@@ -36977,7 +37050,13 @@
      1,
      -160.0
     ]
-   ]
+   ],
+   "actual": 7.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 6.5,
+   "final_score": "81-89"
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Jaylen Petty|Rebounds": {
    "market": "prop",
@@ -37031,7 +37110,13 @@
      1,
      -145
     ]
-   ]
+   ],
+   "actual": 2.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "C",
+   "final_line": 3.5,
+   "final_score": "81-89"
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Trent Perry|Rebounds": {
    "market": "prop",
@@ -37085,7 +37170,8 @@
      0,
      -129
     ]
-   ]
+   ],
+   "dropped": true
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Eric Dailey Jr.|Threes": {
    "market": "prop",
@@ -37139,7 +37225,13 @@
      1,
      -130
     ]
-   ]
+   ],
+   "actual": 0.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "C",
+   "final_line": 0.5,
+   "final_score": "81-89"
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Jaylen Petty|Threes": {
    "market": "prop",
@@ -37184,7 +37276,8 @@
      0,
      164
     ]
-   ]
+   ],
+   "dropped": true
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Xavier Booker|Threes": {
    "market": "prop",
@@ -37238,7 +37331,13 @@
      1,
      -145
     ]
-   ]
+   ],
+   "actual": 4.0,
+   "result": "W",
+   "units": 0.6897,
+   "final_grade": "C",
+   "final_line": 0.5,
+   "final_score": "81-89"
   },
   "total|Colgate Raiders|Cornell Big Red|2026-12-05T19:00:00Z|under": {
    "market": "total",
@@ -38294,7 +38393,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "B",
+   "final_line": 159.5,
+   "final_score": "56-72"
   },
   "total|Clemson Tigers|Le Moyne Dolphins|2026-12-06T18:00:00Z|under": {
    "market": "total",
@@ -38330,7 +38434,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "B",
+   "final_line": 146.5,
+   "final_score": "40-64"
   },
   "spread|Massachusetts Minutemen|Wake Forest Demon Deacons|2026-12-06T18:00:00Z|home": {
    "market": "spread",
@@ -38366,7 +38475,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 11.5,
+   "final_score": "88-59"
   },
   "total|Quinnipiac Bobcats|Siena Saints|2026-12-06T19:00:00Z|under": {
    "market": "total",
@@ -38402,7 +38516,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 162.5,
+   "final_score": "99-78"
   },
   "total|North Carolina Tar Heels|Butler Bulldogs|2026-12-06T20:00:00Z|under": {
    "market": "total",
@@ -38438,7 +38557,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 156.5,
+   "final_score": "80-84"
   },
   "total|Georgia Tech Yellow Jackets|Murray St Racers|2026-12-06T21:00:00Z|under": {
    "market": "total",
@@ -38771,7 +38895,13 @@
      1,
      -143.0
     ]
-   ]
+   ],
+   "actual": 2.0,
+   "result": "W",
+   "units": 0.6993,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "74-68"
   },
   "prop|Saint Joseph's Hawks|Villanova Wildcats|2026-12-06T00:30:00Z|under|Tyler Perkins|Assists": {
    "market": "prop",
@@ -38798,7 +38928,13 @@
      1,
      -118.0
     ]
-   ]
+   ],
+   "actual": 4.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "74-68"
   },
   "prop|Saint Joseph's Hawks|Villanova Wildcats|2026-12-06T00:30:00Z|under|Luigi Suigo|Points": {
    "market": "prop",
@@ -38825,7 +38961,13 @@
      1,
      -114.0
     ]
-   ]
+   ],
+   "actual": 8.0,
+   "result": "W",
+   "units": 0.8772,
+   "final_grade": "A",
+   "final_line": 16.5,
+   "final_score": "74-68"
   },
   "prop|Saint Joseph's Hawks|Villanova Wildcats|2026-12-06T00:30:00Z|under|Tyler Perkins|Threes": {
    "market": "prop",
@@ -38852,7 +38994,13 @@
      1,
      -149.0
     ]
-   ]
+   ],
+   "actual": 4.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "74-68"
   },
   "prop|Saint Joseph's Hawks|Villanova Wildcats|2026-12-06T00:30:00Z|under|Devin Royal|Rebounds": {
    "market": "prop",
@@ -38879,7 +39027,13 @@
      1,
      -169.0
     ]
-   ]
+   ],
+   "actual": 8.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 7.5,
+   "final_score": "74-68"
   },
   "prop|Cincinnati Bearcats|Xavier Musketeers|2026-12-06T01:00:00Z|under|Tyler Tejada|Points": {
    "market": "prop",
@@ -38952,7 +39106,13 @@
      1,
      -104.0
     ]
-   ]
+   ],
+   "actual": 16.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 11.5,
+   "final_score": "81-95"
   },
   "prop|Cincinnati Bearcats|Xavier Musketeers|2026-12-06T01:00:00Z|under|Tyler Tejada|Rebounds": {
    "market": "prop",
@@ -38979,7 +39139,13 @@
      1,
      -165.0
     ]
-   ]
+   ],
+   "actual": 6.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 5.5,
+   "final_score": "81-95"
   },
   "prop|Cincinnati Bearcats|Xavier Musketeers|2026-12-06T01:00:00Z|over|Tru Washington|Assists": {
    "market": "prop",
@@ -39006,7 +39172,13 @@
      1,
      114
     ]
-   ]
+   ],
+   "actual": 2.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "C",
+   "final_line": 2.5,
+   "final_score": "81-95"
   },
   "prop|Cincinnati Bearcats|Xavier Musketeers|2026-12-06T01:00:00Z|over|Jovan Milicevic|Threes": {
    "market": "prop",
@@ -39033,7 +39205,13 @@
      1,
      -102
     ]
-   ]
+   ],
+   "actual": 4.0,
+   "result": "W",
+   "units": 0.9804,
+   "final_grade": "C",
+   "final_line": 1.5,
+   "final_score": "81-95"
   },
   "prop|Cincinnati Bearcats|Xavier Musketeers|2026-12-06T01:00:00Z|over|Myles Colvin|Points": {
    "market": "prop",
@@ -39060,7 +39238,13 @@
      1,
      -120
     ]
-   ]
+   ],
+   "actual": 0.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 6.5,
+   "final_score": "81-95"
   },
   "prop|Cincinnati Bearcats|Xavier Musketeers|2026-12-06T01:00:00Z|under|Elijah Perryman|Points": {
    "market": "prop",
@@ -39087,7 +39271,13 @@
      1,
      -103.0
     ]
-   ]
+   ],
+   "actual": 5.0,
+   "result": "W",
+   "units": 0.9709,
+   "final_grade": "B",
+   "final_line": 7.5,
+   "final_score": "81-95"
   },
   "prop|Cincinnati Bearcats|Xavier Musketeers|2026-12-06T01:00:00Z|over|Riley Allenspach|Threes": {
    "market": "prop",
@@ -39114,7 +39304,13 @@
      1,
      186
     ]
-   ]
+   ],
+   "actual": 1.0,
+   "result": "W",
+   "units": 1.86,
+   "final_grade": "B",
+   "final_line": 0.5,
+   "final_score": "81-95"
   },
   "prop|Iowa State Cyclones|Purdue Boilermakers|2026-12-06T01:00:00Z|under|Tamin Lipsey|Points": {
    "market": "prop",
@@ -39141,7 +39337,13 @@
      1,
      100.0
     ]
-   ]
+   ],
+   "actual": 7.0,
+   "result": "W",
+   "units": 1.0,
+   "final_grade": "B",
+   "final_line": 8.5,
+   "final_score": "43-69"
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Davis Fogle|Rebounds": {
    "market": "prop",
@@ -39195,7 +39397,8 @@
      0,
      112
     ]
-   ]
+   ],
+   "dropped": true
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|under|Davis Fogle|Threes": {
    "market": "prop",
@@ -39231,7 +39434,13 @@
      1,
      104.0
     ]
-   ]
+   ],
+   "actual": 1.0,
+   "result": "W",
+   "units": 1.04,
+   "final_grade": "B",
+   "final_line": 1.5,
+   "final_score": "81-89"
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|under|Xaivian Lee|Threes": {
    "market": "prop",
@@ -39267,7 +39476,13 @@
      1,
      -143.0
     ]
-   ]
+   ],
+   "actual": 3.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 1.5,
+   "final_score": "81-89"
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Nikola Kusturica|Assists": {
    "market": "prop",
@@ -39303,7 +39518,13 @@
      1,
      100
     ]
-   ]
+   ],
+   "actual": 3.0,
+   "result": "W",
+   "units": 1.0,
+   "final_grade": "C",
+   "final_line": 2.5,
+   "final_score": "81-89"
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|over|Trent Perry|Assists": {
    "market": "prop",
@@ -39339,7 +39560,13 @@
      1,
      -154
     ]
-   ]
+   ],
+   "actual": 6.0,
+   "result": "W",
+   "units": 0.6494,
+   "final_grade": "B",
+   "final_line": 3.5,
+   "final_score": "81-89"
   },
   "prop|UCLA Bruins|Gonzaga Bulldogs|2026-12-06T04:30:00Z|under|Braden Huff|Points": {
    "market": "prop",
@@ -39384,8 +39611,392 @@
      1,
      -112.0
     ]
+   ],
+   "actual": 13.0,
+   "result": "W",
+   "units": 0.8929,
+   "final_grade": "A",
+   "final_line": 16.5,
+   "final_score": "81-89"
+  },
+  "prop|Tennessee Volunteers|NC State Wolfpack|2026-12-07T00:00:00Z|under|Terrence Hill Jr.|Points": {
+   "market": "prop",
+   "home": "Tennessee Volunteers",
+   "away": "NC State Wolfpack",
+   "kickoff": "2026-12-07T00:00:00Z",
+   "side": "under",
+   "player": "Terrence Hill Jr.",
+   "prop_market": "Points",
+   "athleteId": 3488,
+   "home_cbbd": "Tennessee",
+   "away_cbbd": "NC State",
+   "first": {
+    "at": "2026-12-06T22:50:28.905149+00:00",
+    "line": 15.5
+   },
+   "h": [
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     15.5,
+     13.1,
+     33.9,
+     "A",
+     1,
+     -104.0
+    ],
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     14.5,
+     13.1,
+     21.8,
+     "A",
+     1,
+     100.0
+    ]
+   ]
+  },
+  "prop|Tennessee Volunteers|NC State Wolfpack|2026-12-07T00:00:00Z|under|DeWayne Brown II|Rebounds": {
+   "market": "prop",
+   "home": "Tennessee Volunteers",
+   "away": "NC State Wolfpack",
+   "kickoff": "2026-12-07T00:00:00Z",
+   "side": "under",
+   "player": "DeWayne Brown II",
+   "prop_market": "Rebounds",
+   "athleteId": 202447,
+   "home_cbbd": "Tennessee",
+   "away_cbbd": "NC State",
+   "first": {
+    "at": "2026-12-06T22:50:28.905149+00:00",
+    "line": 9.5
+   },
+   "h": [
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     9.5,
+     9.0,
+     19.2,
+     "B",
+     1,
+     105.0
+    ],
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     10.5,
+     9.0,
+     38.7,
+     "A",
+     1,
+     -115.0
+    ]
+   ]
+  },
+  "prop|Tennessee Volunteers|NC State Wolfpack|2026-12-07T00:00:00Z|over|Paul McNeil Jr.|Assists": {
+   "market": "prop",
+   "home": "Tennessee Volunteers",
+   "away": "NC State Wolfpack",
+   "kickoff": "2026-12-07T00:00:00Z",
+   "side": "over",
+   "player": "Paul McNeil Jr.",
+   "prop_market": "Assists",
+   "athleteId": 2862,
+   "home_cbbd": "Tennessee",
+   "away_cbbd": "NC State",
+   "first": {
+    "at": "2026-12-06T22:50:28.905149+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     1.5,
+     2.0,
+     11.6,
+     "C",
+     1,
+     -132
+    ]
+   ]
+  },
+  "prop|Tennessee Volunteers|NC State Wolfpack|2026-12-07T00:00:00Z|under|Paul McNeil Jr.|Threes": {
+   "market": "prop",
+   "home": "Tennessee Volunteers",
+   "away": "NC State Wolfpack",
+   "kickoff": "2026-12-07T00:00:00Z",
+   "side": "under",
+   "player": "Paul McNeil Jr.",
+   "prop_market": "Threes",
+   "athleteId": 2862,
+   "home_cbbd": "Tennessee",
+   "away_cbbd": "NC State",
+   "first": {
+    "at": "2026-12-06T22:50:28.905149+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     3.5,
+     2.9,
+     38.0,
+     "A",
+     1,
+     -109.0
+    ]
+   ]
+  },
+  "prop|California Golden Bears|Vanderbilt Commodores|2026-12-07T01:00:00Z|under|Chandler Bing|Points": {
+   "market": "prop",
+   "home": "California Golden Bears",
+   "away": "Vanderbilt Commodores",
+   "kickoff": "2026-12-07T01:00:00Z",
+   "side": "under",
+   "player": "Chandler Bing",
+   "prop_market": "Points",
+   "athleteId": 203124,
+   "home_cbbd": "California",
+   "away_cbbd": "Vanderbilt",
+   "first": {
+    "at": "2026-12-06T22:50:28.905149+00:00",
+    "line": 11.5
+   },
+   "h": [
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     11.5,
+     9.8,
+     16.3,
+     "B",
+     1,
+     -120.0
+    ]
+   ]
+  },
+  "prop|California Golden Bears|Vanderbilt Commodores|2026-12-07T01:00:00Z|under|Tyler Tanner|Points": {
+   "market": "prop",
+   "home": "California Golden Bears",
+   "away": "Vanderbilt Commodores",
+   "kickoff": "2026-12-07T01:00:00Z",
+   "side": "under",
+   "player": "Tyler Tanner",
+   "prop_market": "Points",
+   "athleteId": 4562,
+   "home_cbbd": "California",
+   "away_cbbd": "Vanderbilt",
+   "first": {
+    "at": "2026-12-06T22:50:28.905149+00:00",
+    "line": 19.5
+   },
+   "h": [
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     19.5,
+     15.5,
+     39.5,
+     "A",
+     1,
+     -130.0
+    ],
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     18.5,
+     15.5,
+     33.2,
+     "A",
+     1,
+     -120.0
+    ]
+   ]
+  },
+  "prop|California Golden Bears|Vanderbilt Commodores|2026-12-07T01:00:00Z|under|Michael Cooper|Points": {
+   "market": "prop",
+   "home": "California Golden Bears",
+   "away": "Vanderbilt Commodores",
+   "kickoff": "2026-12-07T01:00:00Z",
+   "side": "under",
+   "player": "Michael Cooper",
+   "prop_market": "Points",
+   "athleteId": 203485,
+   "home_cbbd": "California",
+   "away_cbbd": "Vanderbilt",
+   "first": {
+    "at": "2026-12-06T22:50:28.905149+00:00",
+    "line": 17.5
+   },
+   "h": [
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     17.5,
+     15.8,
+     21.6,
+     "A",
+     1,
+     -108.0
+    ]
+   ]
+  },
+  "prop|California Golden Bears|Vanderbilt Commodores|2026-12-07T01:00:00Z|over|Jordan Ross|Assists": {
+   "market": "prop",
+   "home": "California Golden Bears",
+   "away": "Vanderbilt Commodores",
+   "kickoff": "2026-12-07T01:00:00Z",
+   "side": "over",
+   "player": "Jordan Ross",
+   "prop_market": "Assists",
+   "athleteId": 6889,
+   "home_cbbd": "California",
+   "away_cbbd": "Vanderbilt",
+   "first": {
+    "at": "2026-12-06T22:50:28.905149+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     3.5,
+     3.9,
+     28.5,
+     "B",
+     1,
+     111
+    ]
+   ]
+  },
+  "prop|California Golden Bears|Vanderbilt Commodores|2026-12-07T01:00:00Z|under|Sebastian Williams-Adams|Rebounds": {
+   "market": "prop",
+   "home": "California Golden Bears",
+   "away": "Vanderbilt Commodores",
+   "kickoff": "2026-12-07T01:00:00Z",
+   "side": "under",
+   "player": "Sebastian Williams-Adams",
+   "prop_market": "Rebounds",
+   "athleteId": 198110,
+   "home_cbbd": "California",
+   "away_cbbd": "Vanderbilt",
+   "first": {
+    "at": "2026-12-06T22:50:28.905149+00:00",
+    "line": 4.5
+   },
+   "h": [
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     4.5,
+     3.5,
+     30.3,
+     "A",
+     1,
+     -104.0
+    ]
+   ]
+  },
+  "prop|California Golden Bears|Vanderbilt Commodores|2026-12-07T01:00:00Z|under|Jake Wilkins|Threes": {
+   "market": "prop",
+   "home": "California Golden Bears",
+   "away": "Vanderbilt Commodores",
+   "kickoff": "2026-12-07T01:00:00Z",
+   "side": "under",
+   "player": "Jake Wilkins",
+   "prop_market": "Threes",
+   "athleteId": 199387,
+   "home_cbbd": "California",
+   "away_cbbd": "Vanderbilt",
+   "first": {
+    "at": "2026-12-06T22:50:28.905149+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     1.5,
+     0.8,
+     20.3,
+     "B",
+     1,
+     -167.0
+    ]
+   ]
+  },
+  "prop|California Golden Bears|Vanderbilt Commodores|2026-12-07T01:00:00Z|under|Tyler Tanner|Assists": {
+   "market": "prop",
+   "home": "California Golden Bears",
+   "away": "Vanderbilt Commodores",
+   "kickoff": "2026-12-07T01:00:00Z",
+   "side": "under",
+   "player": "Tyler Tanner",
+   "prop_market": "Assists",
+   "athleteId": 4562,
+   "home_cbbd": "California",
+   "away_cbbd": "Vanderbilt",
+   "first": {
+    "at": "2026-12-06T22:50:28.905149+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     3.5,
+     3.2,
+     26.5,
+     "A",
+     1,
+     115.0
+    ]
+   ]
+  },
+  "prop|California Golden Bears|Vanderbilt Commodores|2026-12-07T01:00:00Z|over|Jake Wilkins|Points": {
+   "market": "prop",
+   "home": "California Golden Bears",
+   "away": "Vanderbilt Commodores",
+   "kickoff": "2026-12-07T01:00:00Z",
+   "side": "over",
+   "player": "Jake Wilkins",
+   "prop_market": "Points",
+   "athleteId": 199387,
+   "home_cbbd": "California",
+   "away_cbbd": "Vanderbilt",
+   "first": {
+    "at": "2026-12-06T22:50:28.905149+00:00",
+    "line": 9.5
+   },
+   "h": [
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     9.5,
+     11.0,
+     12.6,
+     "C",
+     1,
+     -120
+    ]
+   ]
+  },
+  "prop|California Golden Bears|Vanderbilt Commodores|2026-12-07T01:00:00Z|under|Berke Buyuktuncel|Rebounds": {
+   "market": "prop",
+   "home": "California Golden Bears",
+   "away": "Vanderbilt Commodores",
+   "kickoff": "2026-12-07T01:00:00Z",
+   "side": "under",
+   "player": "Berke Buyuktuncel",
+   "prop_market": "Rebounds",
+   "athleteId": 5576,
+   "home_cbbd": "California",
+   "away_cbbd": "Vanderbilt",
+   "first": {
+    "at": "2026-12-06T22:50:28.905149+00:00",
+    "line": 6.5
+   },
+   "h": [
+    [
+     "2026-12-06T22:50:28.905149+00:00",
+     6.5,
+     5.7,
+     20.6,
+     "A",
+     1,
+     -110.0
+    ]
    ]
   }
  },
- "updated": "2026-12-06T02:41:24.971486+00:00"
+ "updated": "2026-12-06T22:50:28.905149+00:00"
 }
