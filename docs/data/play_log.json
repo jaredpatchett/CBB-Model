@@ -38598,7 +38598,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "B",
+   "final_line": 167.5,
+   "final_score": "88-77"
   },
   "spread|Missouri Tigers|Kansas Jayhawks|2026-12-06T22:00:00Z|home": {
    "market": "spread",
@@ -38634,7 +38639,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 6.5,
+   "final_score": "97-64"
   },
   "total|Missouri Tigers|Kansas Jayhawks|2026-12-06T22:00:00Z|under": {
    "market": "total",
@@ -38670,7 +38680,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 153.5,
+   "final_score": "97-64"
   },
   "prop|Utah State Aggies|Montana Grizzlies|2026-12-05T23:30:00Z|over|Mason Falslev|Assists": {
    "market": "prop",
@@ -39653,7 +39668,13 @@
      1,
      100.0
     ]
-   ]
+   ],
+   "actual": 17.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 14.5,
+   "final_score": "79-78"
   },
   "prop|Tennessee Volunteers|NC State Wolfpack|2026-12-07T00:00:00Z|under|DeWayne Brown II|Rebounds": {
    "market": "prop",
@@ -39689,7 +39710,13 @@
      1,
      -115.0
     ]
-   ]
+   ],
+   "actual": 14.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 10.5,
+   "final_score": "79-78"
   },
   "prop|Tennessee Volunteers|NC State Wolfpack|2026-12-07T00:00:00Z|over|Paul McNeil Jr.|Assists": {
    "market": "prop",
@@ -39716,7 +39743,13 @@
      1,
      -132
     ]
-   ]
+   ],
+   "actual": 3.0,
+   "result": "W",
+   "units": 0.7576,
+   "final_grade": "C",
+   "final_line": 1.5,
+   "final_score": "79-78"
   },
   "prop|Tennessee Volunteers|NC State Wolfpack|2026-12-07T00:00:00Z|under|Paul McNeil Jr.|Threes": {
    "market": "prop",
@@ -39743,7 +39776,13 @@
      1,
      -109.0
     ]
-   ]
+   ],
+   "actual": 5.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 3.5,
+   "final_score": "79-78"
   },
   "prop|California Golden Bears|Vanderbilt Commodores|2026-12-07T01:00:00Z|under|Chandler Bing|Points": {
    "market": "prop",
@@ -39998,5 +40037,5 @@
    ]
   }
  },
- "updated": "2026-12-06T22:50:28.905149+00:00"
+ "updated": "2026-12-07T02:57:19.890001+00:00"
 }
