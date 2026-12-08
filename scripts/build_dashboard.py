@@ -74,6 +74,20 @@ td{padding:10px 12px;border-bottom:1px solid var(--rule);font-size:13px}tr.click
 .dots{display:flex;gap:3px}.dot{font-size:9px;font-weight:800;width:22px;height:18px;display:inline-flex;align-items:center;justify-content:center;border-radius:4px}.dot.u{background:rgba(57,240,122,.2);color:var(--neon)}.dot.d{background:rgba(255,90,90,.2);color:var(--red)}
 .panel{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:16px 18px;margin-bottom:14px}.panel h3{margin:0 0 4px;font-family:var(--display);font-style:italic;font-weight:900;font-size:20px;text-transform:uppercase}.pn{font-size:11.5px;color:var(--muted);margin-bottom:10px}
 .mnav{display:none}
+.shell{display:block}.side{display:none}
+@media(min-width:1100px){.shell{display:grid;grid-template-columns:220px 1fr}.side{display:block;position:sticky;top:64px;height:calc(100vh - 64px);overflow:auto;border-right:1px solid var(--rule);padding:14px 10px;background:var(--panel2)}
+ .top .nav{display:none}.side-g{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted2);font-weight:800;margin:14px 10px 6px}
+ .side button{display:flex;gap:10px;align-items:center;width:100%;background:none;border:0;color:var(--muted);font-weight:700;font-size:13px;padding:9px 10px;border-radius:9px;cursor:pointer;text-align:left}
+ .side button:hover{background:var(--chip);color:var(--text)}.side button.on{background:rgba(57,240,122,.1);color:var(--neon)}.side svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+ .side-rec{margin:18px 8px 0;padding:12px;border:1px solid var(--rule);border-radius:12px;background:var(--panel)}.side-rec .spark{width:100%;height:28px;margin-top:6px}.wrap{max-width:1500px}}
+.spark{display:block;width:100%;height:30px;margin-top:8px}.kpi.kneon{border-color:rgba(57,240,122,.45)}
+.bcrow{display:grid;grid-template-columns:62px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid var(--rule);border-left:3px solid var(--rule2)}
+.bcrow.is-bet{border-left-color:var(--neon)}.bcrow.is-small{border-left-color:var(--amber)}.bcrow.is-pass{border-left-color:var(--red);opacity:.8}.bcrow.is-degen{border-left-color:var(--purple)}
+.bc-main{cursor:pointer;min-width:0}.bc-why{margin-top:4px}.bc-act{font-size:11.5px;font-weight:700;margin-top:3px;color:var(--dim)}.bc-act.is-add{color:var(--neon)}.bc-act.is-remove{color:var(--red)}
+.bc-v{display:flex;flex-direction:column;gap:6px;align-items:flex-end}.vpill{font-size:11px;font-weight:900;letter-spacing:.08em;border-radius:7px;padding:4px 9px;border:1px solid}
+.v-bet{color:#06120A;background:var(--neon);border-color:var(--neon)}.v-small{color:var(--amber);border-color:rgba(255,176,32,.6)}.v-pass{color:var(--red);border-color:rgba(255,90,90,.6)}.v-degen{color:var(--purple);border-color:rgba(196,140,255,.6)}
+.trk.bc-add{background:rgba(57,240,122,.15)}.egrid td{padding:8px 9px}.egrid td:first-child{min-width:190px}.ovc{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}.grid2.eb{grid-template-columns:1.35fr 1fr}
+@media(max-width:900px){.ovc{grid-template-columns:1fr}.grid2.eb{grid-template-columns:1fr}}
 .rk{font-size:10.5px;font-weight:800;color:var(--muted)}.rk.rk-top,.rk2.rk-top{color:var(--neon)}.rk.rk-bot,.rk2.rk-bot{color:var(--red)}.rk.rk-hot{color:var(--neon)}.rk.rk-cold{color:var(--red)}
 .rk2{font-size:10px;color:var(--muted2);font-weight:700}th.sortable{cursor:pointer;white-space:nowrap}th.sortable.on{color:var(--neon)}tr.sel td{background:#111915}td.tdet{background:var(--panel2);padding:12px}
 .rtab td{padding:7px 8px}.mwrap{display:grid;grid-template-columns:250px 1fr;gap:14px;align-items:start}.mlist{background:var(--panel);border:1px solid var(--rule);border-radius:14px;max-height:80vh;overflow:auto;position:sticky;top:76px}
@@ -122,14 +136,14 @@ input.f{background:var(--chip);border:1px solid var(--rule2);color:var(--text);b
 .foot{max-width:1100px;margin:24px auto 90px;padding:0 16px;font-size:11px;color:var(--muted,#8a94a6);text-align:center;line-height:1.5}
 </style></head><body>
 <div class="top"><div class="brand"><i></i>CBB <b>EDGE</b></div><div class="nav" id="nav"></div><div class="asof" id="asof"></div></div>
-<div class="wrap" id="app"></div><div class="foot">For entertainment and information only. Not betting advice. Past results don&rsquo;t guarantee future results. 21+. Gambling problem? Call 1-800-GAMBLER.</div><div class="mnav" id="mnav"></div>
+<div class="shell"><aside class="side" id="side"></aside><div class="wrap" id="app"></div></div><div class="foot">For entertainment and information only. Not betting advice. Past results don&rsquo;t guarantee future results. 21+. Gambling problem? Call 1-800-GAMBLER.</div><div class="mnav" id="mnav"></div>
 <script>
 window.MODEL_DATA = __DATA__;
 (function(){
-var D = window.MODEL_DATA, S = {page:'edge', open:null, totShow:'all', propShow:'official', propMk:'ALL', hist:'all', perfMk:'spread', tv:'model', tm:'all', tg:'all', ts:'all', td:'all', tq:'', tn:150, tpre:false, unit:100};
+var D = window.MODEL_DATA, S = {page:'overview', open:null, totShow:'all', propShow:'official', propMk:'ALL', hist:'all', perfMk:'spread', tv:'model', tm:'all', tg:'all', ts:'all', td:'all', tq:'', tn:150, tpre:false, unit:100};
 try { var su = parseFloat(localStorage.getItem('cbb_unit')); if (su > 0) S.unit = su; } catch(e) {}
 try { var sp = localStorage.getItem('cbb_page'); if (sp) S.page = sp; } catch(e) {}
-var PAGES = [['edge','Edge Board'],['matchups','Matchups'],['props','Player Props'],['totals','Totals'],['ratings','Power Ratings'],['dvp','D vs Position'],['tracker','Tracker'],['perf','Model Performance']];
+var PAGES = [['overview','Overview'],['edge','Edge Board'],['matchups','Matchups'],['props','Player Props'],['totals','Totals'],['ratings','Power Ratings'],['dvp','D vs Position'],['tracker','Tracker'],['perf','Model Performance']];
 var GM = {A:['&#128293;','Bet it'],B:['&#127922;','Degen play, not a bet'],C:['&#128683;','Don&rsquo;t play']};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function sg(x,d){if(x==null||isNaN(x))return '&ndash;';return (x>0?'+':'')+Number(x).toFixed(d==null?1:d);}
@@ -208,24 +222,14 @@ function kpis(){var R=D.record||{},M=R.markets||{};var a=0;['spread','total','pr
   '<div class="kpi"><div class="l">Games on the slate</div><div class="v">'+D.games.length+'</div><div class="s">'+D.games.filter(function(g){return g.enough_games;}).length+' with enough data</div></div>'+
   '<div class="kpi"><div class="l">Official record</div><div class="v">'+rec(all)+'</div><div class="s">'+(all.w+all.l?sg(all.units)+'u &middot; '+sg(all.roi)+'%':'tracking starts with the first graded play')+'</div></div>'+
   '<div class="kpi"><div class="l">Model accuracy</div><div class="v">'+(((D.lab||{}).accuracy||{}).margin_mae||'&ndash;')+'</div><div class="s">avg miss on the margin (market '+(((D.lab||{}).accuracy||{}).market_spread_mae||'&ndash;')+')</div></div></div>';}
-function pageEdge(){
-  var games=D.games.map(function(g,i){var sp=g.spread_play,tp=g.total_play,key='g'+i,open=S.open===key;
-    return '<tr class="click" onclick="window.__open(&quot;'+key+'&quot;)"><td><b>'+esc(short(g.away))+'</b> at <b>'+esc(short(g.home))+'</b><div class="note">'+kick(g.kickoff)+(g.neutral?' &middot; neutral':'')+'</div></td>'+
-      '<td class="num">'+(g.market_spread==null?'&ndash;':sg(g.market_spread))+'</td><td class="num">'+(g.model_spread==null?'&ndash;':sg(g.model_spread))+'</td>'+
-      '<td class="num hide-m">'+(g.market_total==null?'&ndash;':g.market_total)+'</td><td class="num hide-m">'+(g.model_total==null?'&ndash;':g.model_total)+'</td>'+
-      '<td>'+(sp&&sp.official?badge(sp.grade):'')+' '+(tp&&tp.official?'<span class="tag">'+(tp.side==='under'?'U':'O')+' '+tp.grade+'</span>':'')+'</td></tr>'+
-      (open?'<tr><td colspan="6" style="padding:0">'+breakdown(g)+'</td></tr>':'');}).join('');
-  return kpis()+'<div class="grid2"><div><div class="sh"><h2>Bet Card</h2><span class="sub">spreads &amp; totals &middot; tap for the breakdown</span></div>'+
-    card('spreads','SPREADS','sp',D.spreads,'No official spreads right now.')+'<div style="height:12px"></div>'+card('totals','TOTALS','tot',D.totals,'No official totals right now.')+
-    '<div class="pn" style="margin-top:10px">Moneylines are shown in the breakdown but never official (backtest: -6.1%, and the model&rsquo;s win% runs about 10 points high).</div></div>'+
-    '<div><div class="sh"><h2>Slate</h2><span class="sub">every game &middot; tap to open</span></div><div class="card"><table><tr><th>Game</th><th class="num">Mkt</th><th class="num">Model</th><th class="num hide-m">Total</th><th class="num hide-m">Model</th><th>Plays</th></tr>'+games+'</table></div></div></div>';}
+/*__LINES_JS__*/
 function edgeKey(block,side){var b=(((D.lab||{})[block]||{}).vs_open||{});if(side)b=b[side]||{};var T=(b.tiers||[]).filter(function(t){return t.n;});if(!T.length)return '<div class="pn">Run the backtest (Actions &rarr; Backtest lab) to fill this in.</div>';
   var mx=Math.max.apply(null,T.map(function(t){return Math.abs(t.roi);}).concat([1]));
   return T.map(function(t){var top=t.every&&t.roi>=10&&Object.keys(t.seasons).length>=3;return '<div class="keyrow'+(top?' top':'')+'"><span>'+(top?'&#127942; ':'')+esc(t.label)+'</span><span class="kbar"><i style="width:'+(Math.max(0,t.roi)/mx*100).toFixed(0)+'%"></i></span><b class="'+(t.roi>=0?'pos':'neg')+'" style="text-align:right">'+sg(t.roi)+'%</b><span class="note">'+t.w+'-'+t.l+'</span><span class="dots">'+Object.keys(t.seasons).sort().map(function(y){var v=t.seasons[y];return '<i class="dot '+(v>=0?'u':'d')+'" title="'+y+': '+sg(v)+'%">'+String(y).slice(2)+'</i>';}).join('')+'</span></div>';}).join('');}
 function pageTotals(){var arr=S.totShow==='a'?D.totals.filter(function(p){return p.grade==='A';}):D.totals;
   return '<div class="sh"><h2>Game Totals</h2><span class="sub">official overs &amp; unders</span></div>'+
   '<div class="tabs"><button class="tab'+(S.totShow==='a'?' on':'')+'" onclick="window.__set(&quot;totShow&quot;,&quot;a&quot;)">&#128293; A plays</button><button class="tab'+(S.totShow!=='a'?' on':'')+'" onclick="window.__set(&quot;totShow&quot;,&quot;all&quot;)">All official</button></div>'+
-  card('totals','TOTALS','tot',arr,'No official totals right now.')+
+  betCard('totals','TOTALS','tot',arr,'No official totals right now.')+
   '<div class="panel" style="margin-top:14px"><h3>Edge key &middot; unders</h3><div class="pn">How each edge size did in the backtest vs opening totals, by season.</div>'+edgeKey('total','under')+'</div>'+
   '<div class="panel"><h3>Edge key &middot; overs</h3>'+edgeKey('total','over')+'</div>';}
 /*__PROPS_JS__*/
@@ -343,7 +347,7 @@ function pagePerf(){var R=D.record||{},M=(R.markets||{})[S.perfMk]||{},G=M.grade
   return '<div class="sh"><h2>Model Performance</h2><span class="sub">official plays, graded automatically</span></div>'+
   '<div class="tabs">'+[['spread','Spreads'],['total','Totals'],['prop','Props']].map(function(m){return '<button class="tab'+(mk===m[0]?' on':'')+'" onclick="window.__set(&quot;perfMk&quot;,&quot;'+m[0]+'&quot;)">'+m[1]+'</button>';}).join('')+'</div>'+
   '<div class="panel"><h3>Record by grade</h3><div class="pn">'+(R.since?'Tracked since '+new Date(R.since).toLocaleDateString()+'. ':'')+'Graded at the last line before tip, 1 unit a play.</div><table><tr><th>Grade</th><th class="num">Record</th><th class="num">Units</th><th class="num">ROI</th><th class="num hide-m">Hit</th></tr>'+['A','B','C'].map(grow).join('')+'</table></div>'+
-  pageAs()+
+  pageAs()+clvPanel()+
   '<div class="panel"><h3>History</h3><div class="tabs">'+['all','A','B','C'].map(function(g){return '<button class="tab'+(S.hist===g?' on':'')+'" onclick="window.__set(&quot;hist&quot;,&quot;'+g+'&quot;)">'+(g==='all'?'All':GM[g][0]+' '+g)+'</button>';}).join('')+'</div>'+
   (hist.length?'<table>'+hist.map(function(h){return '<tr><td><b class="'+(h.result==='W'?'pos':h.result==='L'?'neg':'')+'">'+h.result+'</b></td><td>'+badge(h.final_grade)+' '+esc(h.market==='prop'?h.player+' '+(h.side==='over'?'O':'U')+h.final_line+' '+(h.prop_market||'').toLowerCase():h.market==='total'?(h.side==='under'?'U ':'O ')+h.final_line:short(h.side==='home'?h.home:h.away)+' '+(function(){var l=h.side==='home'?h.final_line:-h.final_line;return (l>0?'+':'')+l;})())+'</td><td class="note hide-m">'+esc(short(h.away))+' at '+esc(short(h.home))+'</td><td class="num">'+(h.actual!=null?h.actual:h.final_score||'')+'</td></tr>';}).join('')+'</table>':'<div class="pn">No graded plays yet.</div>')+'</div>'+
   (mk!=='prop'?'<div class="panel"><h3>Edge key &middot; '+(mk==='spread'?'spreads':'totals')+'</h3><div class="pn">Backtest vs opening lines, each season predicted by a model trained only on earlier seasons. &#127942; = up every season.</div>'+edgeKey(mk)+'</div>':'')+
@@ -367,9 +371,14 @@ function render(){
   document.getElementById('nav').innerHTML=PAGES.map(function(p){return '<button class="'+(S.page===p[0]?'on':'')+'" onclick="window.__go(&quot;'+p[0]+'&quot;)">'+p[1]+'</button>';}).join('');
   document.getElementById('mnav').innerHTML=PAGES.map(function(p){return '<button class="'+(S.page===p[0]?'on':'')+'" onclick="window.__go(&quot;'+p[0]+'&quot;)">'+p[1].replace('Model ','').replace('Player ','')+'</button>';}).join('');
   document.getElementById('asof').textContent='Updated '+kick(D.meta.generated_at);
+  var GROUPS=[['Trading',['overview','edge','matchups','props','totals']],['Research',['ratings','dvp']],['Results',['tracker','perf']]],PN={};PAGES.forEach(function(p){PN[p[0]]=p[1];});
+  var ICO={overview:'M3 3h8v10H3zM13 3h8v6h-8zM13 11h8v10h-8zM3 15h8v6H3z',edge:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',matchups:'M3 4h7v16H3zM14 4h7v16h-7z',props:'M4 15l5-5 4 4 7-7M14 7h6v6',
+    totals:'M12 4v16M5 9l7-5 7 5M5 15l7 5 7-5',ratings:'M4 20V10M10 20V4M16 20v-7M22 20H2',dvp:'M12 3l8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7z',tracker:'M3 3h18v18H3zM8 12l3 3 5-6',perf:'M3 3v18h18M7 15l4-4 3 3 6-7'};
+  var sideRec=(function(){var all=gradedOfficial(),o=summ(all.map(function(r){return {res:r.r,u:r.u};}));return o.n?'<div class="side-rec"><div class="pd-l">Official record</div><b>'+recTxt(o)+'</b> <span class="'+(o.u>=0?'pos':'neg')+'">'+sg(o.u,1)+'u</span>'+spark(cumUnits(all),170,28)+'</div>':'';})();
+  document.getElementById('side').innerHTML=GROUPS.map(function(g){return '<div class="side-g">'+g[0]+'</div>'+g[1].filter(function(id){return PN[id];}).map(function(id){return '<button class="'+(S.page===id?'on':'')+'" onclick="window.__go(&quot;'+id+'&quot;)"><svg viewBox="0 0 24 24"><path d="'+ICO[id]+'"/></svg>'+PN[id]+'</button>';}).join('');}).join('')+sideRec;
   var banner=D.meta.demo?'<div class="demo">&#9888; DEMO DATA: every number on this page is made up to preview the layout. Real numbers appear after the first run with API keys. Official rules are provisional until the backtest sets them.</div>':
     '<div class="demo" style="border-color:rgba(94,200,255,.4);color:var(--blue);background:rgba(94,200,255,.08)">Rules (from the backtest): unders 10+ and spreads 10+ = &#128293; A, unders 5-10 = &#127922; B. The edge is vs opening lines, so bet early.</div>';
-  var body={edge:pageEdge,matchups:pageMatchups,totals:pageTotals,props:pageProps,ratings:pageRatings,dvp:pageDvp,tracker:pageTracker,perf:pagePerf}[S.page]||pageEdge;
+  var body={overview:pageOverview,edge:pageEdge,matchups:pageMatchups,totals:pageTotals,props:pageProps,ratings:pageRatings,dvp:pageDvp,tracker:pageTracker,perf:pagePerf}[S.page]||pageEdge;
   document.getElementById('app').innerHTML=banner+body();}
 render();
 })();
@@ -388,6 +397,7 @@ def main():
     js_dir = os.path.join(os.path.dirname(__file__), "dashboard_js")
     tpl = TEMPLATE.replace("/*__PROPS_JS__*/", open(os.path.join(js_dir, "props.js")).read())
     tpl = tpl.replace("/*__RESEARCH_JS__*/", open(os.path.join(js_dir, "research.js")).read())
+    tpl = tpl.replace("/*__LINES_JS__*/", open(os.path.join(js_dir, "lines.js")).read())
     html = tpl.replace("__DATA__", json.dumps(data, default=str).replace("</", "<\\/"))
     with open("docs/dashboard.html", "w") as f:
         f.write(html)
