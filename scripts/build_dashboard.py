@@ -81,6 +81,8 @@ td{padding:10px 12px;border-bottom:1px solid var(--rule);font-size:13px}tr.click
 @media(max-width:900px){.irow{grid-template-columns:1fr auto}.irow>div:last-child{grid-column:1/-1}.tbtn{padding-left:14px}}
 .tlogo{display:inline-block;object-fit:contain;vertical-align:middle;flex:0 0 auto;border-radius:4px}.tlogo.tb{display:inline-flex;align-items:center;justify-content:center;font-weight:900;letter-spacing:-.02em;border-radius:50%;font-family:var(--body)}
 .tcell{display:inline-flex;align-items:center;gap:7px}.mlogos{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.oochips{display:flex;flex-wrap:wrap;gap:6px}.oochip{background:var(--chip);border:1px solid var(--rule2);color:var(--text);border-radius:9px;padding:6px 10px;cursor:pointer;font-size:12px;text-align:left}
+.oochip.off{background:rgba(255,90,90,.12);border-color:rgba(255,90,90,.6)}.ootag{font-size:9.5px;font-weight:900;color:var(--red);letter-spacing:.08em}table.oo td{white-space:nowrap}
 .shell{display:block}.side{display:none}
 @media(min-width:1100px){.shell{display:grid;grid-template-columns:220px 1fr}.side{display:block;position:sticky;top:64px;height:calc(100vh - 64px);overflow:auto;border-right:1px solid var(--rule);padding:14px 10px;background:var(--panel2)}
  .top .nav{display:none}.side-g{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted2);font-weight:800;margin:14px 10px 6px}
@@ -150,7 +152,7 @@ window.MODEL_DATA = __DATA__;
 var D = window.MODEL_DATA, S = {page:'overview', open:null, totShow:'all', propShow:'official', propMk:'ALL', hist:'all', perfMk:'spread', tv:'model', tm:'all', tg:'all', ts:'all', td:'all', tq:'', tn:150, tpre:false, unit:100};
 try { var su = parseFloat(localStorage.getItem('cbb_unit')); if (su > 0) S.unit = su; } catch(e) {}
 try { var sp = localStorage.getItem('cbb_page'); if (sp) S.page = sp; } catch(e) {}
-var PAGES = [['overview','Overview'],['edge','Edge Board'],['matchups','Matchups'],['props','Player Props'],['totals','Totals'],['ratings','Power Ratings'],['dvp','D vs Position'],['injuries','Injury Report'],['tracker','Tracker'],['perf','Model Performance']];
+var PAGES = [['overview','Overview'],['edge','Edge Board'],['matchups','Matchups'],['props','Player Props'],['totals','Totals'],['ratings','Power Ratings'],['dvp','D vs Position'],['injuries','Injury Report'],['onoff','On / Off'],['tracker','Tracker'],['perf','Model Performance']];
 var GM = {A:['&#128293;','Bet it'],B:['&#127922;','Degen play, not a bet'],C:['&#128683;','Don&rsquo;t play']};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function sg(x,d){if(x==null||isNaN(x))return '&ndash;';return (x>0?'+':'')+Number(x).toFixed(d==null?1:d);}
@@ -234,6 +236,7 @@ function edgeKey(block,side){var b=(((D.lab||{})[block]||{}).vs_open||{});if(sid
   var mx=Math.max.apply(null,T.map(function(t){return Math.abs(t.roi);}).concat([1]));
   return T.map(function(t){var top=t.every&&t.roi>=10&&Object.keys(t.seasons).length>=3;return '<div class="keyrow'+(top?' top':'')+'"><span>'+(top?'&#127942; ':'')+esc(t.label)+'</span><span class="kbar"><i style="width:'+(Math.max(0,t.roi)/mx*100).toFixed(0)+'%"></i></span><b class="'+(t.roi>=0?'pos':'neg')+'" style="text-align:right">'+sg(t.roi)+'%</b><span class="note">'+t.w+'-'+t.l+'</span><span class="dots">'+Object.keys(t.seasons).sort().map(function(y){var v=t.seasons[y];return '<i class="dot '+(v>=0?'u':'d')+'" title="'+y+': '+sg(v)+'%">'+String(y).slice(2)+'</i>';}).join('')+'</span></div>';}).join('');}
 /*__PHASE4_JS__*/
+/*__ONOFF_JS__*/
 /*__PROPS_JS__*/
 /*__RESEARCH_JS__*/
 // ---- Tracker (12/2026, Rod: "a tracker of all the spreads, totals, and player props like the CFB model").
@@ -376,14 +379,14 @@ function render(){
   document.getElementById('nav').innerHTML=PAGES.map(function(p){return '<button class="'+(S.page===p[0]?'on':'')+'" onclick="window.__go(&quot;'+p[0]+'&quot;)">'+p[1]+'</button>';}).join('');
   document.getElementById('mnav').innerHTML=PAGES.map(function(p){return '<button class="'+(S.page===p[0]?'on':'')+'" onclick="window.__go(&quot;'+p[0]+'&quot;)">'+p[1].replace('Model ','').replace('Player ','')+'</button>';}).join('');
   document.getElementById('asof').textContent='Updated '+kick(D.meta.generated_at);
-  var GROUPS=[['Trading',['overview','edge','matchups','props','totals']],['Research',['ratings','dvp','injuries']],['Results',['tracker','perf']]],PN={};PAGES.forEach(function(p){PN[p[0]]=p[1];});
+  var GROUPS=[['Trading',['overview','edge','matchups','props','totals']],['Research',['ratings','dvp','injuries','onoff']],['Results',['tracker','perf']]],PN={};PAGES.forEach(function(p){PN[p[0]]=p[1];});
   var ICO={overview:'M3 3h8v10H3zM13 3h8v6h-8zM13 11h8v10h-8zM3 15h8v6H3z',edge:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',matchups:'M3 4h7v16H3zM14 4h7v16h-7z',props:'M4 15l5-5 4 4 7-7M14 7h6v6',
-    totals:'M12 4v16M5 9l7-5 7 5M5 15l7 5 7-5',ratings:'M4 20V10M10 20V4M16 20v-7M22 20H2',dvp:'M12 3l8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7z',injuries:'M3 3h18v18H3zM12 8v8M8 12h8',tracker:'M3 3h18v18H3zM8 12l3 3 5-6',perf:'M3 3v18h18M7 15l4-4 3 3 6-7'};
+    totals:'M12 4v16M5 9l7-5 7 5M5 15l7 5 7-5',ratings:'M4 20V10M10 20V4M16 20v-7M22 20H2',dvp:'M12 3l8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7z',injuries:'M3 3h18v18H3zM12 8v8M8 12h8',onoff:'M7 7h10a5 5 0 010 10H7A5 5 0 017 7zM7 10a2 2 0 100 4 2 2 0 000-4',tracker:'M3 3h18v18H3zM8 12l3 3 5-6',perf:'M3 3v18h18M7 15l4-4 3 3 6-7'};
   var sideRec=(function(){var all=gradedOfficial(),o=summ(all.map(function(r){return {res:r.r,u:r.u};}));return o.n?'<div class="side-rec"><div class="pd-l">Official record</div><b>'+recTxt(o)+'</b> <span class="'+(o.u>=0?'pos':'neg')+'">'+sg(o.u,1)+'u</span>'+spark(cumUnits(all),170,28)+'</div>':'';})();
   document.getElementById('side').innerHTML=GROUPS.map(function(g){return '<div class="side-g">'+g[0]+'</div>'+g[1].filter(function(id){return PN[id];}).map(function(id){return '<button class="'+(S.page===id?'on':'')+'" onclick="window.__go(&quot;'+id+'&quot;)"><svg viewBox="0 0 24 24"><path d="'+ICO[id]+'"/></svg>'+PN[id]+'</button>';}).join('');}).join('')+sideRec;
   var banner=D.meta.demo?'<div class="demo">&#9888; DEMO DATA: every number on this page is made up to preview the layout. Real numbers appear after the first run with API keys. Official rules are provisional until the backtest sets them.</div>':
     '<div class="demo" style="border-color:rgba(94,200,255,.4);color:var(--blue);background:rgba(94,200,255,.08)">Rules (from the backtest): unders 10+ and spreads 10+ = &#128293; A, unders 5-10 = &#127922; B. The edge is vs opening lines, so bet early.</div>';
-  var body={overview:pageOverview,edge:pageEdge,matchups:pageMatchups,totals:pageTotals,props:pageProps,ratings:pageRatings,dvp:pageDvp,injuries:pageInjuries,tracker:pageTracker,perf:pagePerf}[S.page]||pageEdge;
+  var body={overview:pageOverview,edge:pageEdge,matchups:pageMatchups,totals:pageTotals,props:pageProps,ratings:pageRatings,dvp:pageDvp,injuries:pageInjuries,onoff:pageOnOff,tracker:pageTracker,perf:pagePerf}[S.page]||pageEdge;
   document.getElementById('app').innerHTML=banner+body();}
 render();
 })();
@@ -406,6 +409,7 @@ def main():
     tpl = tpl.replace("/*__RESEARCH_JS__*/", open(os.path.join(js_dir, "research.js")).read())
     tpl = tpl.replace("/*__LINES_JS__*/", open(os.path.join(js_dir, "lines.js")).read())
     tpl = tpl.replace("/*__PHASE4_JS__*/", open(os.path.join(js_dir, "phase4.js")).read())
+    tpl = tpl.replace("/*__ONOFF_JS__*/", open(os.path.join(js_dir, "onoff.js")).read())
     html = tpl.replace("__DATA__", json.dumps(data, default=str).replace("</", "<\\/"))
     with open("docs/dashboard.html", "w") as f:
         f.write(html)

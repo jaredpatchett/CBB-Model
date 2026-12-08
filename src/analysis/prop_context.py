@@ -184,3 +184,47 @@ def _i(x):
         return None if x is None or pd.isna(x) else int(round(float(x)))
     except (TypeError, ValueError):
         return None
+
+
+def team_boxes(players_cur: pd.DataFrame, games_cur: pd.DataFrame, teams: set, game_teams: pd.DataFrame = None) -> dict:
+    """On/Off tool (12/2026, Rod: "how certain players perform and their minutes with a certain player
+    injured"). For each team in `teams` (today's slate): every game this season and every player's line in
+    it, compact, so the page can split any teammate's numbers by whether a chosen player played.
+    {team: {"g": [[gameId, date, opp, H/A/N, pts, opp_pts, poss]], "p": {aid: [name, pos]},
+            "s": [[game_index, aid, min, pts, reb, ast, 3pm, starter]]}}
+    A player 'missed' a game when the team played and he has no line (or 0 minutes)."""
+    if players_cur is None or players_cur.empty or games_cur is None or games_cur.empty or not teams:
+        return {}
+    d = _clean(players_cur)
+    d = d[d["team"].isin(teams)]
+    g = games_cur.copy()
+    g["hp"] = pd.to_numeric(g["homePoints"], errors="coerce")
+    g["ap"] = pd.to_numeric(g["awayPoints"], errors="coerce")
+    g = g[(g["hp"].fillna(0) + g["ap"].fillna(0)) > 0]
+    poss = {}
+    if game_teams is not None and len(game_teams) and "teamStats.possessions" in game_teams:
+        for _, r in game_teams.iterrows():
+            poss[(r["gameId"], r["team"])] = _r(r.get("teamStats.possessions"))
+    out = {}
+    for t in teams:
+        tg = g[(g["homeTeam"] == t) | (g["awayTeam"] == t)].sort_values("startDate")
+        if tg.empty:
+            continue
+        games, idx = [], {}
+        for _, r in tg.iterrows():
+            home = r["homeTeam"] == t
+            idx[r["id"]] = len(games)
+            games.append([int(r["id"]), str(r["startDate"])[:10], r["awayTeam"] if home else r["homeTeam"],
+                          "N" if bool(r.get("neutralSite")) else ("H" if home else "A"),
+                          int(r["hp"] if home else r["ap"]), int(r["ap"] if home else r["hp"]), poss.get((r["id"], t))])
+        pt = d[(d["team"] == t) & d["gameId"].isin(idx)]
+        pt = pt[pt["minutes"].fillna(0) > 0]
+        players = {}
+        rows = []
+        for _, r in pt.iterrows():
+            aid = str(int(r["athleteId"]))
+            players.setdefault(aid, [r.get("name"), r.get("pos")])
+            rows.append([idx[r["gameId"]], aid, _r(r["minutes"]), _i(r["points"]), _i(r["rebounds"]), _i(r["assists"]),
+                         _i(r["threes"]), 1 if bool(r.get("starter")) else 0])
+        out[t] = {"g": games, "p": players, "s": rows}
+    return out
