@@ -317,7 +317,7 @@ function trModel(){
       var edge=r.m==='prop'?sg(r.ed)+'% edge':(r.ed!=null?r.ed+' pt edge':'');
       var btn=r.st==='pending'?(mine[r.id]?'<span class="trk in">&#10003; TRK</span>':'<button class="trk" onclick="window.__trkRow(&quot;'+esc(r.id).replace(/'/g,'&#39;')+'&quot;)">+TRK</button>'):'';
       return '<div class="trow '+(r.g||'')+(r.st==='dropped'?' off':'')+'"><div>'+badge(r.g)+'</div>'+
-        '<div><div class="tplay">'+MKP[r.m]+' '+(r.m==='spread'?logo(r.side==='home'?r.home:r.away,18):'<span class="tcell">'+logo(r.away,16)+logo(r.home,16)+'</span>')+esc(trLabel(r))+(r.pr&&r.m==='prop'?' <span class="note">('+(r.pr>0?'+':'')+r.pr+')</span>':'')+gch+(r.pre?' <span class="tag">pre-launch</span>':'')+'</div>'+
+        '<div><div class="tplay">'+MKP[r.m]+' '+(r.m==='spread'?logo(r.side==='home'?r.home:r.away,18):'<span class="tcell">'+logo(r.away,16)+logo(r.home,16)+'</span>')+esc(trLabel(r))+(r.pr&&r.m==='prop'?' <span class="note">('+(r.pr>0?'+':'')+r.pr+')</span>':'')+gch+(r.pre?' <span class="tag">pre-launch</span>':'')+(r.rg?' <span class="tag" title="'+esc(r.rg)+'">regraded</span>':'')+'</div>'+
         '<div class="note">'+esc(short(r.away))+' at '+esc(short(r.home))+' &middot; '+new Date(r.ko).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})+' &middot; '+moved+(r.md!=null?'model '+(r.m==='spread'?trLine(r,Math.round(r.md*10)/10):r.md)+' &middot; ':'')+edge+'</div></div>'+
         '<div class="tres">'+resPill(r.r,r.st)+'<div class="note">'+detail+'</div></div>'+
         '<div class="num tu">'+(r.r&&r.r!=='V'&&r.u!=null?'<span class="'+(r.u>=0?'pos':'neg')+'">'+sg(r.u,2)+'</span>':'')+btn+'</div></div>';}).join('');}).join('');

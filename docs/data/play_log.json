@@ -16746,9 +16746,10 @@
    "actual": 4.0,
    "result": "W",
    "units": 1.08,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 11.5,
-   "final_score": "60-54"
+   "final_score": "60-54",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Marquette Golden Eagles|Virginia Cavaliers|2026-11-25T17:00:00Z|under|Sam Lewis|Points": {
    "market": "prop",
@@ -16779,9 +16780,10 @@
    "actual": 10.0,
    "result": "W",
    "units": 0.8772,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 16.5,
-   "final_score": "60-54"
+   "final_score": "60-54",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Davidson Wildcats|Tulane Green Wave|2026-11-25T18:30:00Z|over|Sam Brown|Assists": {
    "market": "prop",
@@ -17307,9 +17309,10 @@
    "actual": 12.0,
    "result": "W",
    "units": 0.6711,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 17.5,
-   "final_score": "73-84"
+   "final_score": "73-84",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Arizona Wildcats|Ole Miss Rebels|2026-11-25T19:30:00Z|under|Ivan Kharchenkov|Points": {
    "market": "prop",
@@ -17340,9 +17343,10 @@
    "actual": 15.0,
    "result": "W",
    "units": 1.04,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 19.5,
-   "final_score": "73-84"
+   "final_score": "73-84",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Arizona Wildcats|Ole Miss Rebels|2026-11-25T19:30:00Z|under|Adam Clark|Points": {
    "market": "prop",
@@ -18132,9 +18136,10 @@
    "actual": 14.0,
    "result": "W",
    "units": 0.8,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 16.5,
-   "final_score": "83-70"
+   "final_score": "83-70",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Penn State Nittany Lions|Memphis Tigers|2026-11-25T22:00:00Z|under|Roko Prkacin|Points": {
    "market": "prop",
@@ -18165,9 +18170,10 @@
    "actual": 10.0,
    "result": "W",
    "units": 1.0,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 14.5,
-   "final_score": "83-70"
+   "final_score": "83-70",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Providence Friars|BYU Cougars|2026-11-25T22:30:00Z|under|Collin Chandler|Assists": {
    "market": "prop",
@@ -18264,9 +18270,10 @@
    "actual": 22.0,
    "result": "L",
    "units": -1.0,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 10.5,
-   "final_score": "85-82"
+   "final_score": "85-82",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Providence Friars|BYU Cougars|2026-11-25T22:30:00Z|under|Arrinten Page|Points": {
    "market": "prop",
@@ -18297,9 +18304,10 @@
    "actual": 20.0,
    "result": "L",
    "units": -1.0,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 12.5,
-   "final_score": "85-82"
+   "final_score": "85-82",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Providence Friars|BYU Cougars|2026-11-25T22:30:00Z|under|Malik Mack|Points": {
    "market": "prop",
@@ -18363,9 +18371,10 @@
    "actual": 9.0,
    "result": "W",
    "units": 0.6711,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 14.5,
-   "final_score": "85-82"
+   "final_score": "85-82",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Providence Friars|BYU Cougars|2026-11-25T22:30:00Z|under|Tyler Betsey|Rebounds": {
    "market": "prop",
@@ -18957,9 +18966,10 @@
    "actual": 19.0,
    "result": "W",
    "units": 0.9174,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 19.5,
-   "final_score": "93-59"
+   "final_score": "93-59",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|SMU Mustangs|Utah State Aggies|2026-11-26T00:30:00Z|over|Will Hornseth|Points": {
    "market": "prop",
@@ -19188,9 +19198,10 @@
    "actual": 13.0,
    "result": "W",
    "units": 0.8,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 16.5,
-   "final_score": "78-71"
+   "final_score": "78-71",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Mississippi St Bulldogs|Wake Forest Demon Deacons|2026-11-26T02:15:00Z|under|Josh Hubbard|Points": {
    "market": "prop",
@@ -19485,9 +19496,10 @@
    "actual": 31.0,
    "result": "L",
    "units": -1.0,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 14.5,
-   "final_score": "78-80"
+   "final_score": "78-80",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|VCU Rams|Washington Huskies|2026-11-26T03:00:00Z|under|Lazar Djokovic|Rebounds": {
    "market": "prop",
@@ -20283,9 +20295,10 @@
    "actual": 12.0,
    "result": "L",
    "units": -1.0,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 11.5,
-   "final_score": "71-75"
+   "final_score": "71-75",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|San Diego St Aztecs|Maryland Terrapins|2026-11-26T18:00:00Z|under|Latrell Davis|Points": {
    "market": "prop",
@@ -20325,9 +20338,10 @@
    "actual": 16.0,
    "result": "W",
    "units": 0.9615,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 19.5,
-   "final_score": "71-75"
+   "final_score": "71-75",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|San Diego St Aztecs|Maryland Terrapins|2026-11-26T18:00:00Z|under|Tomislav Buljan|Rebounds": {
    "market": "prop",
@@ -20614,9 +20628,10 @@
    "actual": 11.0,
    "result": "L",
    "units": -1.0,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 9.5,
-   "final_score": "75-64"
+   "final_score": "75-64",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Iowa State Cyclones|Tennessee Volunteers|2026-11-26T20:30:00Z|under|Juke Harris|Points": {
    "market": "prop",
@@ -20656,9 +20671,10 @@
    "actual": 5.0,
    "result": "W",
    "units": 0.9259,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 11.5,
-   "final_score": "75-64"
+   "final_score": "75-64",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Iowa State Cyclones|Tennessee Volunteers|2026-11-26T20:30:00Z|under|DeWayne Brown II|Rebounds": {
    "market": "prop",
@@ -20950,9 +20966,10 @@
    "actual": 10.0,
    "result": "W",
    "units": 0.7299,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 14.5,
-   "final_score": "85-70"
+   "final_score": "85-70",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|UCLA Bruins|Saint Mary's Gaels|2026-11-26T22:00:00Z|under|Mantas Juzenas|Points": {
    "market": "prop",
@@ -21286,9 +21303,10 @@
    "actual": 20.0,
    "result": "L",
    "units": -1.0,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 19.5,
-   "final_score": "87-95"
+   "final_score": "87-95",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Creighton Bluejays|TCU Horned Frogs|2026-11-26T23:00:00Z|under|Wes Enis|Threes": {
    "market": "prop",
@@ -21636,9 +21654,10 @@
    "actual": 9.0,
    "result": "W",
    "units": 1.03,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 11.5,
-   "final_score": "66-64"
+   "final_score": "66-64",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Stanford Cardinal|Saint Louis Billikens|2026-11-26T05:00:43Z|over|Nick Townsend|Points": {
    "market": "prop",
@@ -21933,9 +21952,10 @@
    "actual": 16.0,
    "result": "W",
    "units": 0.8772,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 17.5,
-   "final_score": "97-70"
+   "final_score": "97-70",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Michigan Wolverines|Miami Hurricanes|2026-11-26T20:30:00Z|under|Shelton Henderson|Points": {
    "market": "prop",
@@ -22862,9 +22882,10 @@
    "actual": 12.0,
    "result": "W",
    "units": 0.8929,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 17.5,
-   "final_score": "91-104"
+   "final_score": "91-104",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Alabama Crimson Tide|Kansas St Wildcats|2026-11-27T02:00:00Z|under|Brandon Rechsteiner|Points": {
    "market": "prop",
@@ -22895,9 +22916,10 @@
    "actual": 27.0,
    "result": "L",
    "units": -1.0,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 17.5,
-   "final_score": "91-104"
+   "final_score": "91-104",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Alabama Crimson Tide|Kansas St Wildcats|2026-11-27T02:00:00Z|under|Aden Holloway|Points": {
    "market": "prop",
@@ -22928,9 +22950,10 @@
    "actual": 10.0,
    "result": "W",
    "units": 0.7692,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 17.5,
-   "final_score": "91-104"
+   "final_score": "91-104",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Alabama Crimson Tide|Kansas St Wildcats|2026-11-27T02:00:00Z|under|Brock Vice|Points": {
    "market": "prop",
@@ -22994,9 +23017,10 @@
    "actual": 9.0,
    "result": "W",
    "units": 0.813,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 9.5,
-   "final_score": "91-104"
+   "final_score": "91-104",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Alabama Crimson Tide|Kansas St Wildcats|2026-11-27T02:00:00Z|under|Brock Vice|Rebounds": {
    "market": "prop",
@@ -23633,9 +23657,10 @@
    "actual": 4.0,
    "result": "W",
    "units": 0.8696,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 17.5,
-   "final_score": "64-72"
+   "final_score": "64-72",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Gonzaga Bulldogs|Baylor Bears|2026-11-27T04:30:00Z|under|Braden Huff|Rebounds": {
    "market": "prop",
@@ -23801,9 +23826,10 @@
    "actual": 8.0,
    "result": "W",
    "units": 0.8475,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 13.5,
-   "final_score": "64-72"
+   "final_score": "64-72",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Gonzaga Bulldogs|Baylor Bears|2026-11-27T04:30:00Z|over|Dylan Mingo|Rebounds": {
    "market": "prop",
@@ -25047,9 +25073,10 @@
    "actual": 15.0,
    "result": "W",
    "units": 1.0,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 19.5,
-   "final_score": "72-59"
+   "final_score": "72-59",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|North Carolina Tar Heels|West Virginia Mountaineers|2026-11-28T00:00:00Z|under|Terrence Brown|Points": {
    "market": "prop",
@@ -25080,9 +25107,10 @@
    "actual": 6.0,
    "result": "W",
    "units": 0.9009,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 19.5,
-   "final_score": "72-59"
+   "final_score": "72-59",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|North Carolina Tar Heels|West Virginia Mountaineers|2026-11-28T00:00:00Z|under|Finley Bizjack|Points": {
    "market": "prop",
@@ -26323,9 +26351,10 @@
    "actual": 13.0,
    "result": "W",
    "units": 0.9615,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 17.5,
-   "final_score": "87-81"
+   "final_score": "87-81",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Alabama Crimson Tide|Miami Hurricanes|2026-11-28T01:30:00Z|under|Aden Holloway|Threes": {
    "market": "prop",
@@ -26488,9 +26517,10 @@
    "actual": 8.0,
    "result": "W",
    "units": 0.813,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 16.5,
-   "final_score": "73-71"
+   "final_score": "73-71",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Kentucky Wildcats|Wichita St Shockers|2026-11-28T02:00:00Z|under|Milan Momcilovic|Rebounds": {
    "market": "prop",
@@ -26827,9 +26857,10 @@
    "actual": 12.0,
    "result": "W",
    "units": 0.9434,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 16.5,
-   "final_score": "97-89"
+   "final_score": "97-89",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Gonzaga Bulldogs|Creighton Bluejays|2026-11-28T04:00:00Z|under|BJ Davis|Points": {
    "market": "prop",
@@ -26984,9 +27015,10 @@
    "actual": 4.0,
    "result": "W",
    "units": 0.9009,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 15.5,
-   "final_score": "97-89"
+   "final_score": "97-89",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Gonzaga Bulldogs|Creighton Bluejays|2026-11-28T04:00:00Z|under|Braden Huff|Rebounds": {
    "market": "prop",
@@ -27548,9 +27580,10 @@
    "actual": 14.0,
    "result": "W",
    "units": 0.7812,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 16.5,
-   "final_score": "75-78"
+   "final_score": "75-78",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Texas Tech Red Raiders|San Diego St Aztecs|2026-11-28T04:30:00Z|under|Latrell Davis|Points": {
    "market": "prop",
@@ -27590,9 +27623,10 @@
    "actual": 4.0,
    "result": "W",
    "units": 0.8621,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 17.5,
-   "final_score": "75-78"
+   "final_score": "75-78",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Texas Tech Red Raiders|San Diego St Aztecs|2026-11-28T04:30:00Z|over|Chance Gladden|Points": {
    "market": "prop",
@@ -29753,9 +29787,10 @@
    "actual": 18.0,
    "result": "L",
    "units": -1.0,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 17.5,
-   "final_score": "77-64"
+   "final_score": "77-64",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Louisville Cardinals|Texas Longhorns|2026-12-02T02:00:00Z|under|Matas Vokietaitis|Rebounds": {
    "market": "prop",
@@ -29879,9 +29914,10 @@
    "actual": 11.0,
    "result": "W",
    "units": 0.7812,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 15.5,
-   "final_score": "74-63"
+   "final_score": "74-63",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Florida Gators|Duke Blue Devils|2026-12-02T02:30:00Z|over|Rueben Chinyelu|Points": {
    "market": "prop",
@@ -30122,9 +30158,10 @@
    "actual": 17.0,
    "result": "W",
    "units": 0.8197,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 18.5,
-   "final_score": "83-82"
+   "final_score": "83-82",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|North Carolina Tar Heels|Arkansas Razorbacks|2026-12-02T00:30:00Z|under|Jordan Smith Jr.|Points": {
    "market": "prop",
@@ -30155,9 +30192,10 @@
    "actual": 16.0,
    "result": "L",
    "units": -1.0,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 15.5,
-   "final_score": "83-82"
+   "final_score": "83-82",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|North Carolina Tar Heels|Arkansas Razorbacks|2026-12-02T00:30:00Z|under|Billy Richmond III|Points": {
    "market": "prop",
@@ -30749,9 +30787,10 @@
    "actual": 10.0,
    "result": "W",
    "units": 0.8772,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 10.5,
-   "final_score": "67-81"
+   "final_score": "67-81",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Michigan St Spartans|Minnesota Golden Gophers|2026-12-02T23:30:00Z|under|Jasiah Jervis|Points": {
    "market": "prop",
@@ -31700,9 +31739,10 @@
    "actual": 35.0,
    "result": "L",
    "units": -1.0,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 17.5,
-   "final_score": "85-75"
+   "final_score": "85-75",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Nebraska Cornhuskers|Ohio State Buckeyes|2026-12-03T01:30:00Z|under|Cale Jacobsen|Points": {
    "market": "prop",
@@ -31766,9 +31806,10 @@
    "actual": 19.0,
    "result": "W",
    "units": 0.9434,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 19.5,
-   "final_score": "85-75"
+   "final_score": "85-75",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Nebraska Cornhuskers|Ohio State Buckeyes|2026-12-03T01:30:00Z|under|John Mobley Jr.|Threes": {
    "market": "prop",
@@ -32226,9 +32267,10 @@
    "actual": 3.0,
    "result": "W",
    "units": 0.8696,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 15.5,
-   "final_score": "68-101"
+   "final_score": "68-101",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Miami Hurricanes|Alabama Crimson Tide|2026-12-03T02:15:00Z|under|Malik Reneau|Points": {
    "market": "prop",
@@ -32259,9 +32301,10 @@
    "actual": 13.0,
    "result": "W",
    "units": 0.8264,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 13.5,
-   "final_score": "68-101"
+   "final_score": "68-101",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Miami Hurricanes|Alabama Crimson Tide|2026-12-03T02:15:00Z|over|Acaden Lewis|Rebounds": {
    "market": "prop",
@@ -32655,9 +32698,10 @@
    "actual": 17.0,
    "result": "W",
    "units": 0.8264,
-   "final_grade": "B",
+   "final_grade": "A",
    "final_line": 21.5,
-   "final_score": "72-75"
+   "final_score": "72-75",
+   "regraded": "12/8: regraded B->A (Points cap 11/25-12/2 removed)"
   },
   "prop|Texas A&M Aggies|Stanford Cardinal|2026-12-03T02:15:00Z|under|Jalen Shelley|Rebounds": {
    "market": "prop",

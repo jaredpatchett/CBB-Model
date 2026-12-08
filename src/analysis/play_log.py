@@ -227,7 +227,7 @@ def tracker(log, provisional=None):
                 "md": f[2], "ed": f[3], "pr": f[6] if len(f) > 6 else None,
                 "r": r, "u": p.get("units"), "sc": p.get("final_score"), "act": p.get("actual"),
                 "st": st, "pre": pre, "at": (p.get("first") or {}).get("at"),
-                "mu": p.get("mu"), "fav": p.get("fav"), "wp": p.get("wp"),
+                "mu": p.get("mu"), "fav": p.get("fav"), "wp": p.get("wp"), "rg": p.get("regraded"),
             })
     rows.sort(key=lambda x: (x["ko"], x["at"] or ""), reverse=True)
     return rows
