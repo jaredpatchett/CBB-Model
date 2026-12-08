@@ -239,7 +239,9 @@ def main():
     props_out, archive_rows = [], []
     props = read_csv_safe(f"{config.DATA_CURRENT_DIR}/props.csv")
     # 12/2026: defense vs position (what each D gives up to guards/forwards/centers) and each player's position
-    dvp = prop_context.dvp(pl_cur)
+    _teams_df = read_csv_safe(f"{config.DATA_RAW_DIR}/teams_{cur}.csv")
+    d1_set = set(_teams_df.loc[_teams_df["conference"].notna(), "school"]) if len(_teams_df) and "conference" in _teams_df else None
+    dvp = prop_context.dvp(pl_cur, d1=d1_set)
     pos_of = {}
     if len(pl_cur) and "position" in pl_cur:
         _pp = pl_cur.sort_values("startDate").dropna(subset=["athleteId"])
@@ -355,6 +357,20 @@ def main():
     tp = f"{config.DATA_RAW_DIR}/teams_{cur}.csv"
     teams_df = read_csv_safe(tp)
     tteams = team_context.team_table(states, games_cur, teams_df, pl_cur)
+    # logos (Rod 12/8): ESPN's team list, matched by 'School Mascot' like the odds feed; never fatal
+    if tteams and not config.DEMO:
+        try:
+            got = team_context.espn_logos(match)
+            for sch, v in got.items():
+                e = tteams["T"].get(sch)
+                if e:
+                    e["logo"] = e.get("logo") or v.get("logo")
+                    e["color"] = e.get("color") or v.get("color")
+                    e["color2"] = e.get("color2") or v.get("color2")
+                    e["abbr"] = e.get("abbr") or v.get("abbr")
+            print(f"logos: {sum(1 for e in tteams['T'].values() if e.get('logo'))} of {len(tteams['T'])} teams")
+        except Exception as e:
+            print(f"logos: skipped ({e})")
     order = {"A": 0, "B": 1, "C": 2}
     official = [p for p in plays if p["official"]]
     out = {"meta": {"generated_at": now_iso, "season": cur, "demo": config.DEMO, "rules": R, "unmatched": unmatched,

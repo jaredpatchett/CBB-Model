@@ -96,7 +96,7 @@ def player_logs(players_two: pd.DataFrame, season: int, athlete_ids, opponents=N
     return out
 
 
-def dvp(players_cur: pd.DataFrame, min_games: int = 3) -> dict:
+def dvp(players_cur: pd.DataFrame, min_games: int = 3, d1: set = None) -> dict:
     """{team: {pos: {stat: [allowed_per_game, rank, vs_avg_pct, vs_usual_pct], 'n': games}}, '_avg': {...}, '_teams': n}
     rank 1 = gives up the MOST of that stat to that position (good for overs, bad for unders).
     vs_avg: allowed vs the league average for that position (+12 = 12% more).
@@ -105,6 +105,8 @@ def dvp(players_cur: pd.DataFrame, min_games: int = 3) -> dict:
         return {}
     d = _clean(players_cur)
     d = d[d["pos"].notna() & (d["minutes"].fillna(0) > 0)]
+    if d1 and len(d1) > 200:          # D1 vs D1 games only, so ranks and averages are D1 numbers
+        d = d[d["team"].isin(d1) & d["opponent"].isin(d1)]
     if d.empty:
         return {}
     # one row per (game, offense team, position): what that position group produced

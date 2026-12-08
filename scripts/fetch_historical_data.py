@@ -45,7 +45,9 @@ def cached(season):
 def save_teams(season):
     """Conference and colors for the Power Ratings / Matchups pages (12/2026). One call; never fatal."""
     try:
-        cbbd.get_teams(season).to_csv(f"{config.DATA_RAW_DIR}/teams_{season}.csv", index=False)
+        t = cbbd.get_teams(season)
+        t.to_csv(f"{config.DATA_RAW_DIR}/teams_{season}.csv", index=False)
+        print(f"  teams: {len(t)} rows, columns: {', '.join(map(str, t.columns[:25]))}")
     except Exception as e:
         print(f"  teams: skipped ({e})")
 
