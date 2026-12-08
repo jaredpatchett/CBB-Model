@@ -11,6 +11,17 @@ function rkTxt(rk){return rk?'<span class="rk '+rkCls(rk)+'">#'+rk+'</span>':'';
 function recTxt2(t){return t&&t.rec?t.rec[0]+'-'+t.rec[1]:'';}
 function noVig(mlh,mla){var f=function(p){p=Number(p);return p<0?-p/(-p+100):100/(p+100);};if(mlh==null||mla==null)return null;var a=f(mlh),b=f(mla);return a/(a+b);}
 function own(n){n=String(n||'');return esc(n)+(/s$/i.test(n)?'&rsquo;':'&rsquo;s');}
+
+// ---- Team logos (12/2026, Rod: "team logos would be nice"). Same source as the CFB dashboard (ESPN-hosted images
+// linked from the stats feed's team list). A team with no logo, or one that fails to load, gets a badge in its
+// colors with its initials instead, and isn't asked for again this visit.
+var LOGO_BAD={};
+function initials(n){var w=String(n||'').replace(/[^A-Za-z ]/g,' ').split(/\s+/).filter(Boolean);return (w.length>1?w[0][0]+w[1][0]:String(n||'?').slice(0,3)).toUpperCase();}
+function tbadge(n,sz,e){var c=(e&&e.color)?'#'+String(e.color).replace('#',''):'#26332C',c2=(e&&e.color2)?'#'+String(e.color2).replace('#',''):'#F1F5F2';
+  return '<span class="tlogo tb" style="width:'+sz+'px;height:'+sz+'px;font-size:'+Math.round(sz*0.38)+'px;background:'+esc(c)+';color:'+esc(c2)+'">'+esc((e&&e.abbr)||initials(n)).slice(0,4)+'</span>';}
+window.__logoErr=function(img){var k=img.getAttribute('data-k');LOGO_BAD[k]=1;var sp=document.createElement('span');sp.innerHTML=tbadge(k,+img.getAttribute('width'),tOf(k)||TT[k]);img.replaceWith(sp.firstChild);};
+function logo(n,sz){sz=sz||20;var e=tOf(n)||TT[n];var k=e?tName(n):n;if(!e||!e.logo||LOGO_BAD[k])return tbadge(k,sz,e);
+  return '<img class="tlogo" src="'+esc(e.logo)+'" width="'+sz+'" height="'+sz+'" loading="lazy" alt="" data-k="'+esc(k)+'" onerror="window.__logoErr(this)">';}
 function mkey(g){return g.home+'|'+g.away+'|'+g.kickoff;}
 // ---------------------------------------------------------------- Power Ratings
 window.__rq=function(v){S.rq=v;render();var e=document.getElementById('rq');if(e){e.focus();try{e.setSelectionRange(v.length,v.length);}catch(x){}}};
@@ -25,7 +36,7 @@ function pageRatings(){if(!NT)return '<div class="sh"><h2>Power Ratings</h2></di
   var cols=[['net','Net'],['r_adj_off','Off'],['r_adj_def','Def'],['r_tempo','Tempo'],['r_efg_o','eFG%'],['r_efg_d','eFG% D'],['r_tov_o','TO%'],['r_tov_d','TO% forced'],['r_orb_o','OReb%'],['r_orb_d','OReb% D'],['r_ftr_o','FT rate'],['r_ftr_d','FT rate D'],['r_three_pct_o','3P%'],['r_three_pct_d','3P% D'],['prior_net','Last yr']];
   var th=function(k,l,cls){return '<th class="'+(cls||'num')+' sortable'+(sk===k?' on':'')+'" onclick="window.__rsort(&quot;'+k+'&quot;)">'+l+(sk===k?(S.rrev?' &uarr;':' &darr;'):'')+'</th>';};
   var body=rows.slice(0,S.rall?400:100).map(function(t){var e=TT[t],open=S.ropen===t,g=today[t];
-    return '<tr class="click'+(open?' sel':'')+'" onclick="window.__set(&quot;ropen&quot;,'+(open?'null':'&quot;'+esc(t)+'&quot;')+')"><td class="num">'+((e.rk||{}).net||'')+'</td><td><b>'+esc(t)+'</b>'+(g?' <span class="tag new" title="Plays today">TODAY</span>':'')+'<div class="note">'+esc(e.conf||'')+'</div></td><td class="num">'+recTxt2(e)+'</td>'+
+    return '<tr class="click'+(open?' sel':'')+'" onclick="window.__set(&quot;ropen&quot;,'+(open?'null':'&quot;'+esc(t)+'&quot;')+')"><td class="num">'+((e.rk||{}).net||'')+'</td><td><span class="tcell">'+logo(t,24)+'<span><b>'+esc(t)+'</b>'+(g?' <span class="tag new" title="Plays today">TODAY</span>':'')+'<div class="note">'+esc(e.conf||'')+'</div></span></span></td><td class="num">'+recTxt2(e)+'</td>'+
       '<td class="num hide-m">'+(e.l5m!=null?'<span class="'+(e.l5m>=0?'pos':'neg')+'">'+e.l5[0]+'-'+e.l5[1]+' '+sg(e.l5m,1)+'</span>':'&ndash;')+'</td>'+
       cols.map(function(c,i){var v=(e.s||{})[c[0]],rk=(e.rk||{})[c[0]];return '<td class="num'+(i>3?' hide-m':'')+'">'+fmtS(c[0],v)+'<div class="rk2 '+rkCls(rk)+'">'+(rk?'#'+rk:'')+'</div></td>';}).join('')+'</tr>'+
       (open?'<tr><td colspan="'+(cols.length+4)+'" class="tdet">'+teamCard(t)+'</td></tr>':'');}).join('');
@@ -86,16 +97,16 @@ function pageMatchups(){var G=(D.games||[]).slice().sort(function(a,b){return a.
   var k=mkey(sel),H=tOf(sel.home)||{},A=tOf(sel.away)||{},h=short(sel.home),a=short(sel.away);
   var props=(D.props||[]).filter(function(p){return gkey(p)===k&&p.official;}).sort(function(x,y){return ({A:0,B:1,C:2}[x.grade]-{A:0,B:1,C:2}[y.grade])||(y.edge-x.edge);});
   var list='<div class="mlist">'+G.map(function(g){var on=mkey(g)===k,sp=g.spread_play&&g.spread_play.official,tp=g.total_play&&g.total_play.official;
-    return '<div class="mli'+(on?' on':'')+'" onclick="window.__mg(&quot;'+esc(mkey(g))+'&quot;)"><div><b>'+esc(short(g.away))+'</b> <span class="note">'+rkTxt(((tOf(g.away)||{}).rk||{}).net)+'</span></div><div><b>'+esc(short(g.home))+'</b> <span class="note">'+rkTxt(((tOf(g.home)||{}).rk||{}).net)+'</span></div>'+
+    return '<div class="mli'+(on?' on':'')+'" onclick="window.__mg(&quot;'+esc(mkey(g))+'&quot;)"><div class="tcell">'+logo(g.away,18)+'<b>'+esc(short(g.away))+'</b> <span class="note">'+rkTxt(((tOf(g.away)||{}).rk||{}).net)+'</span></div><div class="tcell">'+logo(g.home,18)+'<b>'+esc(short(g.home))+'</b> <span class="note">'+rkTxt(((tOf(g.home)||{}).rk||{}).net)+'</span></div>'+
       '<div class="note">'+kick(g.kickoff)+(g.market_spread!=null?' &middot; '+(g.market_spread>0?'+':'')+g.market_spread:'')+(sp?' '+badge(g.spread_play.grade):'')+(tp?' <span class="pill tot">TOT</span>':'')+'</div></div>';}).join('')+'</div>';
-  var head='<div class="mhead"><div><div class="play">'+esc(a)+' '+(sel.neutral?'vs':'at')+' '+esc(h)+'</div><div class="note">'+kick(sel.kickoff)+(sel.neutral?' &middot; neutral site':'')+' &middot; '+esc(a)+' '+recTxt2(A)+(A.conf?' ('+esc(A.conf)+')':'')+' &middot; '+esc(h)+' '+recTxt2(H)+(H.conf?' ('+esc(H.conf)+')':'')+
+  var head='<div class="mhead"><div><div class="play mlogos">'+logo(sel.away,40)+esc(a)+' <span class="note">'+(sel.neutral?'vs':'at')+'</span> '+logo(sel.home,40)+esc(h)+'</div><div class="note">'+kick(sel.kickoff)+(sel.neutral?' &middot; neutral site':'')+' &middot; '+esc(a)+' '+recTxt2(A)+(A.conf?' ('+esc(A.conf)+')':'')+' &middot; '+esc(h)+' '+recTxt2(H)+(H.conf?' ('+esc(H.conf)+')':'')+
     ' &middot; spread '+(sel.market_spread==null?'&ndash;':esc(h)+' '+(sel.market_spread>0?'+':'')+sel.market_spread)+' &middot; total '+(sel.market_total==null?'&ndash;':sel.market_total)+'</div></div></div>';
   var prH=props.length?'<table class="mini">'+props.map(function(p){return '<tr><td>'+badge(p.grade)+' '+esc(p.player)+' <span class="note">'+esc(short(p.team))+'</span></td><td><span class="'+(p.side==='over'?'over':'under')+'">'+(p.side==='over'?'O':'U')+' '+p.line+'</span> '+esc(p.prop_market.toLowerCase())+'</td><td class="num">'+amer(p.price)+'</td><td class="num pos">'+sg(p.edge,1)+'%</td><td>'+muChip(p)+'</td></tr>';}).join('')+'</table>':'<div class="note">No official props in this game.</div>';
   var body='<div class="panel"><h3>Model&rsquo;s play</h3>'+playVerdict(sel)+projector(sel)+'</div>'+
     '<div class="panel"><h3>Game breakdown</h3>'+breakdownText(sel,H,A)+'</div>'+
     '<div class="panel"><h3>Team matchup</h3>'+(NT?catTable(sel,H,A):'<div class="note">Team ranks show after the next model run.</div>')+'</div>'+
     '<div class="pd-two"><div class="panel">'+drivers(sel.drivers_spread,'What moves the spread (toward '+esc(h)+' = +)')+'</div><div class="panel">'+drivers(sel.drivers_total,'What moves the total (+ = more points)')+'</div></div>'+
-    '<div class="pd-two"><div class="panel"><h3>'+esc(a)+'</h3><h4>Main players</h4>'+leadTable(A.lead)+'<h4 style="margin-top:8px">Last games</h4>'+lastTable(A)+'</div><div class="panel"><h3>'+esc(h)+'</h3><h4>Main players</h4>'+leadTable(H.lead)+'<h4 style="margin-top:8px">Last games</h4>'+lastTable(H)+'</div></div>'+
+    '<div class="pd-two"><div class="panel"><h3 class="tcell">'+logo(sel.away,28)+esc(a)+'</h3><h4>Main players</h4>'+leadTable(A.lead)+'<h4 style="margin-top:8px">Last games</h4>'+lastTable(A)+'</div><div class="panel"><h3 class="tcell">'+logo(sel.home,28)+esc(h)+'</h3><h4>Main players</h4>'+leadTable(H.lead)+'<h4 style="margin-top:8px">Last games</h4>'+lastTable(H)+'</div></div>'+
     '<div class="pd-two"><div class="panel"><h3>'+esc(a)+' injuries</h3>'+injList(sel.inj_away)+'</div><div class="panel"><h3>'+esc(h)+' injuries</h3>'+injList(sel.inj_home)+'</div></div>'+
     '<div class="panel"><h3>Props in this game</h3>'+prH+'<button class="tab sm" style="margin-top:8px" onclick="window.__mgProps(&quot;'+esc(k)+'&quot;)">Every prop in this game &rarr;</button></div>';
   return '<div class="sh"><h2>Matchups</h2><span class="sub">every game on the slate &middot; tap one</span></div><div class="mwrap">'+list+'<div class="mbody">'+head+body+'</div></div>';}
@@ -116,14 +127,14 @@ function pageDvp(){var DV=D.dvp||{},pos=S.dpos||'G',st=S.dstat||'points',n=(DV._
       '<button class="tab" onclick="window.__set(&quot;drev&quot;,'+(!S.drev)+')">'+(S.drev?'Fewest allowed first':'Most allowed first')+'</button>'+
       '<input class="f" id="dq" placeholder="Search team" value="'+esc(S.dq||'')+'" oninput="window.__dq(this.value)"></div>'+
       '<div class="card tscroll"><table><tr><th class="num">Rank</th><th>Defense</th><th class="num">'+stn[st]+' allowed / game</th><th class="num">vs D1 avg</th><th class="num">vs usual</th><th class="num">Games</th></tr>'+
-      rows.slice(0,S.dall?400:120).map(function(r){var v=r.v;return '<tr><td class="num"><span class="rk '+(v[1]<=n*0.25?'rk-hot':v[1]>n*0.75?'rk-cold':'')+'">#'+v[1]+'</span></td><td><b>'+esc(r.t)+'</b>'+(tonight[r.t]?' <span class="tag new">TONIGHT</span>':'')+'</td><td class="num">'+f1(v[0])+'</td><td class="num '+(v[2]>0?'over':'under')+'">'+sg(v[2],0)+'%</td><td class="num '+(v[3]>0?'over':'under')+'">'+sg(v[3],0)+'%</td><td class="num">'+r.n+'</td></tr>';}).join('')+'</table>'+
+      rows.slice(0,S.dall?400:120).map(function(r){var v=r.v;return '<tr><td class="num"><span class="rk '+(v[1]<=n*0.25?'rk-hot':v[1]>n*0.75?'rk-cold':'')+'">#'+v[1]+'</span></td><td><span class="tcell">'+logo(r.t,20)+'<b>'+esc(r.t)+'</b>'+(tonight[r.t]?' <span class="tag new">TONIGHT</span>':'')+'</span></td><td class="num">'+f1(v[0])+'</td><td class="num '+(v[2]>0?'over':'under')+'">'+sg(v[2],0)+'%</td><td class="num '+(v[3]>0?'over':'under')+'">'+sg(v[3],0)+'%</td><td class="num">'+r.n+'</td></tr>';}).join('')+'</table>'+
       (rows.length>120&&!S.dall?'<div style="padding:12px;text-align:center"><button class="tab" onclick="window.__set(&quot;dall&quot;,true)">Show all '+rows.length+'</button></div>':'')+'</div>'+
       '<div class="pn" style="margin-top:8px">D1 average for '+({G:'guards',F:'forwards',C:'centers'})[pos]+': '+f1(avgv)+' a game. &ldquo;vs usual&rdquo; = against what those same offenses get in their other games, the fairer read early in the season. Green rank = gives up a lot (good for overs), red = stingy (good for unders). Positions are CBBD&rsquo;s G/F/C listings.</div>';}
   // tonight: every prop lined up against the opponent's numbers for that player's position
   var grp={},order=[];propGroups().forEach(function(p){var k=gkey(p);if(!grp[k]){grp[k]=[];order.push(k);}grp[k].push(p);});
   order.sort(function(a,b){return grp[a][0].kickoff<grp[b][0].kickoff?-1:1;});
   var body=order.map(function(k){var L=grp[k],g0=L[0];var byP={};L.forEach(function(p){(byP[p.player]=byP[p.player]||[]).push(p);});
-    return '<div class="grp"><b style="color:var(--text)">'+esc(short(g0.away))+' at '+esc(short(g0.home))+'</b><span>'+kick(g0.kickoff)+'</span></div>'+Object.keys(byP).map(function(pn){var P=byP[pn],p0=P[0];
+    return '<div class="grp">'+logo(g0.away,18)+'<b style="color:var(--text)">'+esc(short(g0.away))+' at '+esc(short(g0.home))+'</b>'+logo(g0.home,18)+'<span>'+kick(g0.kickoff)+'</span></div>'+Object.keys(byP).map(function(pn){var P=byP[pn],p0=P[0];
       return '<div class="dvrow"><div><b>'+esc(pn)+'</b> <span class="note">'+esc(short(p0.team))+(p0.pos?' &middot; '+({G:'G',F:'F',C:'C'})[p0.pos]:'')+' vs '+esc(short(p0.opponent))+'</span></div><div class="dvchips">'+
         P.sort(function(a,b){return ['Points','Rebounds','Assists','Threes'].indexOf(a.prop_market)-['Points','Rebounds','Assists','Threes'].indexOf(b.prop_market);}).map(function(p){var d=dvpOf(p);
           return '<div class="dvc '+(p.official?p.grade:'')+'"><div class="note">'+p.prop_market+'</div><div><b class="'+(p.side==='over'?'over':'under')+'">'+(p.side==='over'?'O':'U')+' '+p.line+'</b> <span class="note">proj '+f1(p.model)+'</span></div>'+
