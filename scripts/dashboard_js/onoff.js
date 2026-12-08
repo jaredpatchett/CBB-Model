@@ -26,6 +26,7 @@ function defaultOff(team){var b=BX[team];if(!b)return [];return teamInj(team).fi
 function pageOnOff(){var teams=Object.keys(BX);
   var head='<div class="sh"><h2>On / Off</h2><span class="sub">how a team and every teammate change when a player sits &middot; this season&rsquo;s box scores</span></div>';
   if(!teams.length)return head+'<div class="empty">Shows after the next model run (box scores for every team on the slate).</div>';
+  head+=todaysImpact();
   var injTeams=teams.filter(function(t){return defaultOff(t).length;});
   teams.sort(function(a,b){return (injTeams.indexOf(b)>=0)-(injTeams.indexOf(a)>=0)||(a<b?-1:1);});
   var team=S.ooteam&&BX[S.ooteam]?S.ooteam:(injTeams[0]||teams[0]);var b=BX[team];
@@ -35,8 +36,14 @@ function pageOnOff(){var teams=Object.keys(BX);
   var gp={};b.s.forEach(function(r){gp[r[1]]=(gp[r[1]]||0)+1;});
   var roster=Object.keys(b.p).sort(function(x,y){return (tot[y]||0)-(tot[x]||0);});
   var inj={};teamInj(team).forEach(function(i){var a=boxAid(team,i.player);if(a)inj[a]=i;});
-  var sel='<div class="trk-tools"><span class="tcell">'+logo(team,28)+'</span><select class="f" onchange="window.__ooTeam(this.value)">'+teams.map(function(t){return '<option value="'+esc(t)+'"'+(t===team?' selected':'')+'>'+esc(t)+(injTeams.indexOf(t)>=0?' (injuries)':'')+'</option>';}).join('')+'</select>'+
-    '<span class="note">'+b.g.length+' games this season</span></div>';
+  var G=(D.games||[]).slice().sort(function(x,y){return x.kickoff<y.kickoff?-1:1;}),seenT={};
+  var opt=function(t){seenT[t]=1;var ni=defaultOff(t).length;return '<option value="'+esc(t)+'"'+(t===team?' selected':'')+'>'+esc(t)+(ni?' &middot; '+ni+' on injury report':'')+'</option>';};
+  var groups=G.map(function(g){var a=g.away_school,h=g.home_school;if(!BX[a]&&!BX[h])return '';return '<optgroup label="'+esc(short(g.away))+' at '+esc(short(g.home))+', '+esc(kick(g.kickoff))+'">'+(BX[a]?opt(a):'')+(BX[h]?opt(h):'')+'</optgroup>';}).join('');
+  var rest=teams.filter(function(t){return !seenT[t];});
+  var gm=G.filter(function(g){return g.home_school===team||g.away_school===team;})[0];
+  var sel='<div class="trk-tools"><span class="tcell">'+logo(team,28)+'</span><select class="f" onchange="window.__ooTeam(this.value)">'+groups+(rest.length?'<optgroup label="Props only">'+rest.map(opt).join('')+'</optgroup>':'')+'</select>'+
+    '<span class="note">'+b.g.length+' games this season'+(gm?' &middot; today: '+esc(short(gm.away))+' at '+esc(short(gm.home))+', '+kick(gm.kickoff)+(gm.market_spread!=null?' &middot; '+esc(short(gm.home))+' '+(gm.market_spread>0?'+':'')+gm.market_spread:''):'')+'</span>'+
+    (gm?'<button class="tab sm" onclick="window.__mgOpen('+D.games.indexOf(gm)+')">Matchup &rarr;</button>':'')+'</div>';
   var chips='<div class="panel"><h3>Switch players off</h3><div class="pn">Tap a player to see the team without him (players on today&rsquo;s injury report start switched off). With two or more off, &ldquo;without&rdquo; = games all of them missed.</div><div class="oochips">'+
     roster.map(function(a){var on=off.indexOf(a)>=0,i=inj[a];return '<button class="oochip'+(on?' off':'')+'" onclick="window.__ooTog(&quot;'+a+'&quot;)"><b>'+esc(b.p[a][0])+'</b> <span class="note">'+esc(b.p[a][1]||'')+' &middot; '+gp[a]+' gp &middot; '+((tot[a]||0)/Math.max(1,gp[a])).toFixed(1)+' min</span>'+(i?' '+injPill(i.status):'')+(on?' <span class="ootag">OFF</span>':'')+'</button>';}).join('')+'</div></div>';
   if(!off.length)return head+sel+chips+'<div class="empty">Switch a player off to see the splits.</div>';
@@ -79,3 +86,31 @@ function propOnOff(p){var team=p.team;if(!BX[team])return '';var me=boxAid(team,
   return '<div class="panel pd-p"><h4>Without injured teammates</h4><table class="mini"><tr><th>Teammate out</th><th class="num">Games</th><th class="num">His min</th><th class="num">His '+STAT_SHORT[p.prop_market]+'</th><th class="num">Hit at '+p.line+' ('+p.side+')</th></tr>'+rows.join('')+'</table>'+
     '<button class="tab sm" style="margin-top:6px" onclick="window.__ooOpen(&quot;'+esc(team)+'&quot;)">Open On/Off for '+esc(short(team))+' &rarr;</button></div>';}
 window.__ooOpen=function(t){S.ooteam=t;S.ooff=null;S.page='onoff';try{localStorage.setItem('cbb_page','onoff');}catch(e){}render();window.scrollTo(0,0);};
+// ---- On/Off tied to today's board (12/2026, Rod: "turn that on/off to games being played today ... or props that
+// are on the model ... transparency and continuity"). One read per prop: for each injured teammate (Out / Doubtful /
+// Questionable) who has missed games, his hit rate at today's line in those games. Cached per prop.
+var OO_CACHE={};
+function propWithout(p){var k=p._key||pkey(p);if(OO_CACHE[k]!==undefined)return OO_CACHE[k];var team=p.team,out=null;
+  if(BX[team]){var me=boxAid(team,p.player),ix={Points:3,Rebounds:4,Assists:5,Threes:6}[p.prop_market];
+    if(me){var L=teamInj(team).filter(function(i){return (BLOCK[i.status]||WARN[i.status])&&ilKey(i.player)!==ilKey(p.player);});
+      L.forEach(function(i){var a=boxAid(team,i.player);if(!a)return;var sp=splitGames(team,[a]);if(!sp.wo.length)return;var s=playerSplit(team,me,sp);if(!s.wo.g)return;
+        var hr=hitRate(s.wo.rows.map(function(r){return r[ix];}),p.line,p.side),aw=avgLine(s.w.rows,ix),ao=avgLine(s.wo.rows,ix);
+        var r={who:i.player,status:i.status,key:!!i.key,n:s.wo.g,hr:hr,aw:aw,ao:ao,mw:s.w.min,mo:s.wo.min,aid:a};
+        // the read that matters most: the injured player with the most missed games, key players first
+        if(!out||(r.key&&!out.key)||(r.key===out.key&&r.n>out.n))out=r;});}}
+  OO_CACHE[k]=out;return out;}
+function lastName(n){var p=String(n||'').replace(/\b(Jr|Sr|II|III|IV)\.?$/,'').trim().split(/\s+/);return p[p.length-1];}
+function woChip(p){var w=propWithout(p);if(!w||!w.hr.n)return '';var pct=w.hr.h/w.hr.n,c=w.hr.n<2?'':pct>=0.6?'good':pct<0.4?'bad':'';
+  return '<span class="tag '+c+'" title="'+esc(w.who)+' ('+w.status+') missed '+w.n+' games: '+p.side+' '+p.line+' hit '+w.hr.h+' of '+w.hr.n+'; his avg '+f1(w.aw)+' with, '+f1(w.ao)+' without">w/o '+esc(lastName(w.who))+' '+w.hr.h+'/'+w.hr.n+'</span>';}
+function todaysImpact(){var rows=propGroups().filter(function(p){return Date.parse(p.kickoff)>Date.now()-3*3600e3;}).map(function(p){return {p:p,w:propWithout(p)};}).filter(function(x){return x.w&&x.w.hr.n;});
+  rows.sort(function(a,b){return (b.p.official-a.p.official)||({A:0,B:1,C:2}[a.p.grade]-{A:0,B:1,C:2}[b.p.grade])||(b.w.n-a.w.n);});
+  if(!rows.length)return '<div class="panel"><h3>Today&rsquo;s props with a teammate out</h3><div class="note">No prop on today&rsquo;s board has an injured teammate who&rsquo;s missed a game this season.</div></div>';
+  return '<div class="panel"><h3>Today&rsquo;s props with a teammate out</h3><div class="pn">Every prop on today&rsquo;s board whose team has someone on the injury report who&rsquo;s already missed games. The model doesn&rsquo;t know who&rsquo;s out, so this is the check on its number. Green = the without games back the model&rsquo;s side, red = they don&rsquo;t.</div><div class="tscroll"><table class="mini"><tr><th>Prop</th><th class="num">Model</th><th>Teammate out</th><th class="num">His min w &rarr; w/o</th><th class="num">His avg w &rarr; w/o</th><th class="num">Hit at line w/o</th><th></th></tr>'+
+    rows.slice(0,S.ooall?300:25).map(function(x){var p=x.p,w=x.w,pct=w.hr.h/w.hr.n,c=w.hr.n<2?'':pct>=0.6?'pos':pct<0.4?'neg':'';
+      return '<tr><td>'+logo(p.team,18)+' '+(p.official?badge(p.grade):'<span class="note">not official</span>')+' '+esc(p.player)+' <span class="'+(p.side==='over'?'over':'under')+'">'+(p.side==='over'?'O':'U')+' '+p.line+'</span> '+esc(p.prop_market.toLowerCase())+' <span class="note">'+new Date(p.kickoff).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})+'</span></td>'+
+        '<td class="num">'+f1(p.model)+'</td><td>'+esc(w.who)+' '+injPill(w.status)+' <span class="note">'+w.n+' gm</span></td><td class="num">'+f1(w.mw)+' &rarr; '+f1(w.mo)+'</td><td class="num">'+f1(w.aw)+' &rarr; <b>'+f1(w.ao)+'</b>'+dlt(w.aw,w.ao)+'</td><td class="num '+c+'"><b>'+w.hr.h+'/'+w.hr.n+'</b></td>'+
+        '<td><button class="tab sm" onclick="window.__ooOpen(&quot;'+esc(p.team)+'&quot;)">On/Off</button></td></tr>';}).join('')+'</table></div>'+
+    (rows.length>25&&!S.ooall?'<button class="tab sm" onclick="window.__set(&quot;ooall&quot;,true)">All '+rows.length+'</button>':'')+'</div>';}
+// team record without an injured key player (Matchups injuries panel)
+function teamWithout(team,player){if(!BX[team])return null;var a=boxAid(team,player);if(!a)return null;var sp=splitGames(team,[a]);if(!sp.wo.length)return null;
+  return {wo:teamSplit(team,sp.wo),w:teamSplit(team,sp.w)};}
