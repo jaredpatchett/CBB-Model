@@ -37,6 +37,23 @@ def pos_bucket(p):
     return None
 
 
+def infer_positions(players: pd.DataFrame) -> dict:
+    """athleteId -> G/F/C for players CBBD lists with no position (~1 in 6 prop players, 12/2026).
+    From the season's per-40 rates: big assist numbers = guard, big rebound numbers with few
+    assists = center, everyone else forward. Only used when the listed position is missing."""
+    if players is None or players.empty:
+        return {}
+    d = _clean(players)
+    d = d[d["minutes"].fillna(0) > 0]
+    a = d.groupby("athleteId").agg(m=("minutes", "sum"), r=("rebounds", "sum"), a=("assists", "sum"), t=("threes", "sum"))
+    a = a[a["m"] >= 30]
+    out = {}
+    for aid, r in a.iterrows():
+        reb40, ast40, thr40 = 40 * r["r"] / r["m"], 40 * r["a"] / r["m"], 40 * r["t"] / r["m"]
+        out[int(aid)] = "G" if (ast40 >= 3.8 or (ast40 >= 2.8 and reb40 < 6.5)) else ("C" if reb40 >= 10.5 and thr40 < 0.6 else "F")
+    return out
+
+
 def _clean(players: pd.DataFrame) -> pd.DataFrame:
     d = players.copy()
     d["start"] = pd.to_datetime(d["startDate"], utc=True, errors="coerce")

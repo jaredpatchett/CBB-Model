@@ -23,6 +23,7 @@ from scipy.stats import norm
 
 import config
 from src.analysis import play_log, prop_archive, prop_context, rules, team_context
+from src.data import injury_report
 from src.data import load
 from src.features import player_features as pf, team_features as tf
 from src.models.gbm import GBMModel
@@ -177,7 +178,9 @@ def main():
                 mv = rules.line_move(ev["side"], gm["market_spread"], play_log.first_line(log, base))
                 ev.update({"grade": rules.grade(ev["tier_pts"], mv), "move": mv})
                 gm["spread_play"] = ev
-                plays.append({**base, **ev, "cover_prob": round(float(norm.cdf(ev["edge"] / sd)), 3)})
+                wp = float(norm.cdf(m / sd))
+                plays.append({**base, **ev, "cover_prob": round(float(norm.cdf(ev["edge"] / sd)), 3),
+                              "win_prob": round(wp if ev["side"] == "home" else 1 - wp, 3)})
             # Total
             ev = rules.evaluate_total(t, gm["market_total"], R["total"])
             if ev:
@@ -189,6 +192,49 @@ def main():
                 plays.append({**base, **ev})
         games_out.append(gm)
 
+    # ---- Injuries (12/2026, ported from CFB): Covers' NCAAB page, never fatal. A filter and warning
+    # layer, never a model input (no injury history to learn from).
+    injuries = []
+    if not config.DEMO:
+        try:
+            injuries = injury_report.fetch_injuries(match)
+            print(f"injuries: {len(injuries)} players listed")
+        except Exception as e:
+            print(f"injuries: skipped ({e})")
+    if config.DEMO and len(pl_cur):   # demo only: a few made-up injuries so the page and warnings can be previewed
+        _d = pl_cur.assign(_m=pd.to_numeric(pl_cur["minutes"], errors="coerce")).sort_values("_m", ascending=False).drop_duplicates("name").head(120).sample(12, random_state=3)
+        injuries = [{"school": r["team"], "player": r["name"], "pos": str(r.get("position") or ""), "status": st, "injury": inj,
+                     "reported": "Mon, Dec 7", "note": None} for (_, r), st, inj in zip(_d.iterrows(), ["Out", "Questionable", "Doubtful", "Out For Season"] * 3,
+                                                                                       ["Knee", "Ankle", "Illness", "Undisclosed"] * 3)]
+    injuries = injury_report.apply_overrides(injuries)
+    inj_idx = injury_report.build_injury_index(injuries)
+    # each team's main players (top 5 by minutes this season) to say whether an injury matters
+    key_players = {}
+    if len(pl_cur):
+        _k = pl_cur.assign(minutes=pd.to_numeric(pl_cur["minutes"], errors="coerce"))
+        _k = _k[_k["minutes"].fillna(0) > 0].groupby(["team", "name"]).agg(mn=("minutes", "mean"), g=("gameId", "nunique"),
+                                                                           pts=("points", "mean")).reset_index()
+        for t, a in _k.groupby("team"):
+            a = a[a["g"] >= max(1, a["g"].max() // 3)].sort_values("mn", ascending=False).head(5)
+            key_players[t] = {str(r["name"]): [round(float(r["mn"]), 1), round(float(r["pts"]), 1)] for _, r in a.iterrows()}
+
+    def team_inj(school):
+        out = []
+        for i in injuries:
+            if i["school"] != school or i["status"] not in (injury_report.BLOCKING_STATUSES | injury_report.WARNING_STATUSES):
+                continue
+            kp = None
+            for nm, v in (key_players.get(school) or {}).items():
+                k1, k2 = injury_report._initial_last(nm), injury_report._initial_last(i["player"])
+                if k1 and k1 == k2:
+                    kp = [nm] + v
+            out.append({"player": i["player"], "pos": i["pos"], "status": i["status"], "injury": i["injury"],
+                        "reported": i["reported"], "key": kp})
+        out.sort(key=lambda x: (x["key"] is None, x["status"] not in injury_report.BLOCKING_STATUSES))
+        return out
+    for gm in games_out:
+        gm["inj_home"], gm["inj_away"] = team_inj(gm.get("home_school")), team_inj(gm.get("away_school"))
+
     # ---- Props
     props_out, archive_rows = [], []
     props = read_csv_safe(f"{config.DATA_CURRENT_DIR}/props.csv")
@@ -198,6 +244,7 @@ def main():
     if len(pl_cur) and "position" in pl_cur:
         _pp = pl_cur.sort_values("startDate").dropna(subset=["athleteId"])
         pos_of = {int(a): prop_context.pos_bucket(p) for a, p in zip(_pp["athleteId"], _pp["position"]) if prop_context.pos_bucket(p)}
+    pos_guess = {a: p for a, p in prop_context.infer_positions(pl_cur).items() if a not in pos_of}
     for _, p in props.iterrows():
         stat = pf.STATS.get(p["market_name"])
         if stat not in pmodels:
@@ -239,7 +286,7 @@ def main():
         ev.update({"grade": g, "cap": cap, "move": mv,
                    "matchup": "soft D" if soft else ("tough D" if tough else "average D"), "mu_pts": mu_grade})
         aid = st.get("athleteId")
-        pos = pos_of.get(int(aid)) if aid is not None and not pd.isna(aid) else None
+        pos = (pos_of.get(int(aid)) or pos_guess.get(int(aid))) if aid is not None and not pd.isna(aid) else None
         mus, mul = prop_context.matchup_score(dvp, opp, pos, stat, side)
         try:
             books = json.loads(p.get("books")) if isinstance(p.get("books"), str) and p.get("books") else {}
@@ -247,9 +294,24 @@ def main():
             books = {}
         row = {**base, **ev, "team": team, "opponent": opp, "hit_prob": round(p_over if side == "over" else 1 - p_over, 3),
                "minutes": r1(st.get("p_minutes")), "avg": r1(st.get(f"p_{stat}")), "games": int(st.get("p_games") or 0),
-               "book": p.get("book_used"), "pos": pos, "mu_score": mus, "mu_letter": mul, "sd": round(float(mdl.residual_std), 3),
+               "book": p.get("book_used"), "pos": pos, "pos_est": bool(aid is not None and not pd.isna(aid) and int(aid) not in pos_of and pos), "mu_score": mus, "mu_letter": mul, "sd": round(float(mdl.residual_std), 3),
                "p_over": round(p_over, 3), "over_price": r1(p["over_price"], 0), "under_price": r1(p["under_price"], 0),
                "books": books, "usage": r1(st.get("p_usage")), "per40": r1(st.get(f"p_{stat}_per40"))}
+        # injuries: a player listed Out/Doubtful can't be an official play (CFB rule); teammates out = more work for him
+        inj = injury_report.match_player(inj_idx, team, p["player_name"])
+        if inj:
+            row["inj"] = {k: inj.get(k) for k in ("status", "injury", "reported")}
+            if inj["status"] in injury_report.BLOCKING_STATUSES and row["official"]:
+                row["official"], row["why_not"] = False, f"listed {inj['status']} on the injury report"
+        mates = [i["player"] + " (" + i["status"] + ")" for i in team_inj(team)
+                 if i["key"] and i["status"] in injury_report.BLOCKING_STATUSES and injury_report._initial_last(i["player"]) != injury_report._initial_last(p["player_name"])]
+        if mates:
+            row["mates_out"] = mates
+        # Model favorites (logged so their record can be graded): official A, matchup A/A+, better than -150
+        try:
+            row["fav"] = bool(row["official"] and row["grade"] == "A" and (mus or 0) >= 80 and float(row["price"]) > -150)
+        except (TypeError, ValueError):
+            row["fav"] = False
         props_out.append(row)
         plays.append(row)
         archive_rows.append({**row, "over_price": p["over_price"], "under_price": p["under_price"], "p_over": round(p_over, 3)})
@@ -303,6 +365,7 @@ def main():
            "props": sorted(props_out, key=lambda p: (not p["official"], order[p["grade"]], -p["edge"])),
            "record": rec, "prelaunch": prelaunch, "lab": lab, "prop_lab": plab, "diagnostics": diag,
            "players": plogs, "dvp": dvp, "prop_hist": phist, "teams": tteams,
+           "injuries": injuries, "injuries_at": now_iso if injuries else None,
            "prop_sd": {s: round(float(m.residual_std), 3) for s, m in pmodels.items()}}
     os.makedirs(config.DOCS_DATA_DIR, exist_ok=True)
     json.dump(out, open(f"{config.DOCS_DATA_DIR}/latest.json", "w"), indent=1, default=str)
