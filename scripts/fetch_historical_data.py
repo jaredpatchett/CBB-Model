@@ -42,6 +42,14 @@ def cached(season):
     return all(os.path.exists(f"{config.DATA_RAW_DIR}/{n}_{season}.csv") for n in ("games", "game_teams", "players", "adjusted"))
 
 
+def save_teams(season):
+    """Conference and colors for the Power Ratings / Matchups pages (12/2026). One call; never fatal."""
+    try:
+        cbbd.get_teams(season).to_csv(f"{config.DATA_RAW_DIR}/teams_{season}.csv", index=False)
+    except Exception as e:
+        print(f"  teams: skipped ({e})")
+
+
 def incremental(season):
     """Current season, already saved: re-pull schedule + lines (one call
     each) and only the last few days of box scores, merged into the files."""
@@ -58,6 +66,7 @@ def incremental(season):
         since = None
     cbbd.get_games(season).to_csv(f"{config.DATA_RAW_DIR}/games_{season}.csv", index=False)
     json.dump(cbbd.get_lines(season), open(f"{config.DATA_RAW_DIR}/lines_raw_{season}.json", "w"))
+    save_teams(season)
     for name, fn, keys in (("game_teams", cbbd.get_game_teams, ["gameId", "team"]), ("players", cbbd.get_game_players, ["gameId", "athleteId"])):
         path = f"{config.DATA_RAW_DIR}/{name}_{season}.csv"
         old = pd.read_csv(path, low_memory=False)

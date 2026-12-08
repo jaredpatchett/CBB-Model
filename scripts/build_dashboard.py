@@ -74,6 +74,17 @@ td{padding:10px 12px;border-bottom:1px solid var(--rule);font-size:13px}tr.click
 .dots{display:flex;gap:3px}.dot{font-size:9px;font-weight:800;width:22px;height:18px;display:inline-flex;align-items:center;justify-content:center;border-radius:4px}.dot.u{background:rgba(57,240,122,.2);color:var(--neon)}.dot.d{background:rgba(255,90,90,.2);color:var(--red)}
 .panel{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:16px 18px;margin-bottom:14px}.panel h3{margin:0 0 4px;font-family:var(--display);font-style:italic;font-weight:900;font-size:20px;text-transform:uppercase}.pn{font-size:11.5px;color:var(--muted);margin-bottom:10px}
 .mnav{display:none}
+.rk{font-size:10.5px;font-weight:800;color:var(--muted)}.rk.rk-top,.rk2.rk-top{color:var(--neon)}.rk.rk-bot,.rk2.rk-bot{color:var(--red)}.rk.rk-hot{color:var(--neon)}.rk.rk-cold{color:var(--red)}
+.rk2{font-size:10px;color:var(--muted2);font-weight:700}th.sortable{cursor:pointer;white-space:nowrap}th.sortable.on{color:var(--neon)}tr.sel td{background:#111915}td.tdet{background:var(--panel2);padding:12px}
+.rtab td{padding:7px 8px}.mwrap{display:grid;grid-template-columns:250px 1fr;gap:14px;align-items:start}.mlist{background:var(--panel);border:1px solid var(--rule);border-radius:14px;max-height:80vh;overflow:auto;position:sticky;top:76px}
+.mli{padding:9px 12px;border-bottom:1px solid var(--rule);cursor:pointer;font-size:13px}.mli.on{background:#12201a;border-left:3px solid var(--neon)}.mli:hover{background:#111915}
+.mhead{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:14px 16px;margin-bottom:14px}.proj{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.verd{display:grid;grid-template-columns:70px 1fr;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule)}
+.advc{width:34%}.advbar{position:relative;height:8px;background:var(--chip);border-radius:4px}.advbar span{position:absolute;top:0;bottom:0;border-radius:4px}.advbar:before{content:'';position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--rule2)}
+table.cat th{font-size:9.5px}.drv2{display:grid;grid-template-columns:160px 1fr 46px;gap:8px;align-items:center;font-size:12px;margin:4px 0}
+.dvrow{padding:10px 14px;border-bottom:1px solid var(--rule)}.dvchips{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}.dvc{background:var(--panel2);border:1px solid var(--rule);border-left:3px solid var(--rule2);border-radius:9px;padding:7px 9px;min-width:150px}
+.dvc.A{border-left-color:var(--neon)}.dvc.B{border-left-color:var(--purple)}.dvc.C{border-left-color:var(--red)}
+@media(max-width:900px){.mwrap{grid-template-columns:1fr}.mlist{position:static;max-height:220px}.proj{grid-template-columns:1fr}.drv2{grid-template-columns:110px 1fr 40px}}
 .prow{display:grid;grid-template-columns:62px 1fr 96px 110px auto;gap:12px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--rule);border-left:3px solid var(--purple)}
 .prow.A{border-left-color:var(--neon)}.prow.C{border-left-color:var(--red)}.prow.off{border-left-color:var(--rule2)}.prow.open{background:#0d1512}
 .pr-main{cursor:pointer;min-width:0}.pr-num{text-align:right}.pr-act{display:flex;gap:5px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
@@ -118,7 +129,7 @@ window.MODEL_DATA = __DATA__;
 var D = window.MODEL_DATA, S = {page:'edge', open:null, totShow:'all', propShow:'official', propMk:'ALL', hist:'all', perfMk:'spread', tv:'model', tm:'all', tg:'all', ts:'all', td:'all', tq:'', tn:150, tpre:false, unit:100};
 try { var su = parseFloat(localStorage.getItem('cbb_unit')); if (su > 0) S.unit = su; } catch(e) {}
 try { var sp = localStorage.getItem('cbb_page'); if (sp) S.page = sp; } catch(e) {}
-var PAGES = [['edge','Edge Board'],['totals','Totals'],['props','Player Props'],['tracker','Tracker'],['perf','Model Performance']];
+var PAGES = [['edge','Edge Board'],['matchups','Matchups'],['props','Player Props'],['totals','Totals'],['ratings','Power Ratings'],['dvp','D vs Position'],['tracker','Tracker'],['perf','Model Performance']];
 var GM = {A:['&#128293;','Bet it'],B:['&#127922;','Degen play, not a bet'],C:['&#128683;','Don&rsquo;t play']};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function sg(x,d){if(x==null||isNaN(x))return '&ndash;';return (x>0?'+':'')+Number(x).toFixed(d==null?1:d);}
@@ -218,6 +229,7 @@ function pageTotals(){var arr=S.totShow==='a'?D.totals.filter(function(p){return
   '<div class="panel" style="margin-top:14px"><h3>Edge key &middot; unders</h3><div class="pn">How each edge size did in the backtest vs opening totals, by season.</div>'+edgeKey('total','under')+'</div>'+
   '<div class="panel"><h3>Edge key &middot; overs</h3>'+edgeKey('total','over')+'</div>';}
 /*__PROPS_JS__*/
+/*__RESEARCH_JS__*/
 // ---- Tracker (12/2026, Rod: "a tracker of all the spreads, totals, and player props like the CFB model").
 // Two views. Model plays: every official play the model has made, logged and graded by the pipeline
 // (D.tracker, read from the play log), so it is the same on every device. My bets: what you tracked
@@ -357,7 +369,7 @@ function render(){
   document.getElementById('asof').textContent='Updated '+kick(D.meta.generated_at);
   var banner=D.meta.demo?'<div class="demo">&#9888; DEMO DATA: every number on this page is made up to preview the layout. Real numbers appear after the first run with API keys. Official rules are provisional until the backtest sets them.</div>':
     '<div class="demo" style="border-color:rgba(94,200,255,.4);color:var(--blue);background:rgba(94,200,255,.08)">Rules (from the backtest): unders 10+ and spreads 10+ = &#128293; A, unders 5-10 = &#127922; B. The edge is vs opening lines, so bet early.</div>';
-  var body={edge:pageEdge,totals:pageTotals,props:pageProps,tracker:pageTracker,perf:pagePerf}[S.page]||pageEdge;
+  var body={edge:pageEdge,matchups:pageMatchups,totals:pageTotals,props:pageProps,ratings:pageRatings,dvp:pageDvp,tracker:pageTracker,perf:pagePerf}[S.page]||pageEdge;
   document.getElementById('app').innerHTML=banner+body();}
 render();
 })();
@@ -375,6 +387,7 @@ def main():
         data["tracker"] = play_log.tracker(play_log.load(lp), play_log.load(pp) if os.path.exists(pp) else None)
     js_dir = os.path.join(os.path.dirname(__file__), "dashboard_js")
     tpl = TEMPLATE.replace("/*__PROPS_JS__*/", open(os.path.join(js_dir, "props.js")).read())
+    tpl = tpl.replace("/*__RESEARCH_JS__*/", open(os.path.join(js_dir, "research.js")).read())
     html = tpl.replace("__DATA__", json.dumps(data, default=str).replace("</", "<\\/"))
     with open("docs/dashboard.html", "w") as f:
         f.write(html)

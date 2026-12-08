@@ -22,7 +22,7 @@ import pandas as pd
 from scipy.stats import norm
 
 import config
-from src.analysis import play_log, prop_archive, prop_context, rules
+from src.analysis import play_log, prop_archive, prop_context, rules, team_context
 from src.data import load
 from src.features import player_features as pf, team_features as tf
 from src.models.gbm import GBMModel
@@ -289,6 +289,10 @@ def main():
             opps.setdefault(int(r["athleteId"]), set()).add(r.get("opponent"))
     plogs = prop_context.player_logs(pl_two, cur, list(opps), {k: list(v) for k, v in opps.items()})
     phist = prop_context.price_history(prop_archive.load(), {f"{r['player']}|{r['prop_market']}|{r['kickoff']}" for r in props_out})
+    # 12/2026 Matchups / Power Ratings: every team's categories with national ranks, results, main players
+    tp = f"{config.DATA_RAW_DIR}/teams_{cur}.csv"
+    teams_df = read_csv_safe(tp)
+    tteams = team_context.team_table(states, games_cur, teams_df, pl_cur)
     order = {"A": 0, "B": 1, "C": 2}
     official = [p for p in plays if p["official"]]
     out = {"meta": {"generated_at": now_iso, "season": cur, "demo": config.DEMO, "rules": R, "unmatched": unmatched,
@@ -298,7 +302,7 @@ def main():
            "totals": sorted([p for p in official if p["market"] == "total"], key=lambda p: (order[p["grade"]], -p["edge"])),
            "props": sorted(props_out, key=lambda p: (not p["official"], order[p["grade"]], -p["edge"])),
            "record": rec, "prelaunch": prelaunch, "lab": lab, "prop_lab": plab, "diagnostics": diag,
-           "players": plogs, "dvp": dvp, "prop_hist": phist,
+           "players": plogs, "dvp": dvp, "prop_hist": phist, "teams": tteams,
            "prop_sd": {s: round(float(m.residual_std), 3) for s, m in pmodels.items()}}
     os.makedirs(config.DOCS_DATA_DIR, exist_ok=True)
     json.dump(out, open(f"{config.DOCS_DATA_DIR}/latest.json", "w"), indent=1, default=str)
