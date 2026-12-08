@@ -198,6 +198,7 @@ def main():
     if len(pl_cur) and "position" in pl_cur:
         _pp = pl_cur.sort_values("startDate").dropna(subset=["athleteId"])
         pos_of = {int(a): prop_context.pos_bucket(p) for a, p in zip(_pp["athleteId"], _pp["position"]) if prop_context.pos_bucket(p)}
+    pos_guess = {a: p for a, p in prop_context.infer_positions(pl_cur).items() if a not in pos_of}
     for _, p in props.iterrows():
         stat = pf.STATS.get(p["market_name"])
         if stat not in pmodels:
@@ -239,7 +240,7 @@ def main():
         ev.update({"grade": g, "cap": cap, "move": mv,
                    "matchup": "soft D" if soft else ("tough D" if tough else "average D"), "mu_pts": mu_grade})
         aid = st.get("athleteId")
-        pos = pos_of.get(int(aid)) if aid is not None and not pd.isna(aid) else None
+        pos = (pos_of.get(int(aid)) or pos_guess.get(int(aid))) if aid is not None and not pd.isna(aid) else None
         mus, mul = prop_context.matchup_score(dvp, opp, pos, stat, side)
         try:
             books = json.loads(p.get("books")) if isinstance(p.get("books"), str) and p.get("books") else {}
@@ -247,7 +248,7 @@ def main():
             books = {}
         row = {**base, **ev, "team": team, "opponent": opp, "hit_prob": round(p_over if side == "over" else 1 - p_over, 3),
                "minutes": r1(st.get("p_minutes")), "avg": r1(st.get(f"p_{stat}")), "games": int(st.get("p_games") or 0),
-               "book": p.get("book_used"), "pos": pos, "mu_score": mus, "mu_letter": mul, "sd": round(float(mdl.residual_std), 3),
+               "book": p.get("book_used"), "pos": pos, "pos_est": bool(aid is not None and not pd.isna(aid) and int(aid) not in pos_of and pos), "mu_score": mus, "mu_letter": mul, "sd": round(float(mdl.residual_std), 3),
                "p_over": round(p_over, 3), "over_price": r1(p["over_price"], 0), "under_price": r1(p["under_price"], 0),
                "books": books, "usage": r1(st.get("p_usage")), "per40": r1(st.get(f"p_{stat}_per40"))}
         props_out.append(row)
