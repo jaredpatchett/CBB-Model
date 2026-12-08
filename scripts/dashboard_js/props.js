@@ -144,12 +144,15 @@ function propDetails(p){var pl=PL(p),mk=p.prop_market,ix=STAT_IX[mk],vals=pl?sta
   why.push('<b>The rule.</b> '+(p.official?'Official: a '+sg(p.edge,1)+'% edge (10&ndash;40% is official), '+p.games+' games of data. Grade '+p.grade+' = edge tier'+(p.mu_pts>0?' + a '+p.matchup+' for the '+p.side:p.mu_pts<0?' &minus; a '+p.matchup+' against the '+p.side:'')+(p.move<0?' &minus; the line moved against it':'')+(p.cap?' (capped: '+esc(p.cap)+')':'')+'.':'Not official: '+esc(p.why_not||'outside the rules')+'.'));
   why.push('<b>The number.</b> Projected '+f1(p.model)+' vs a line of '+p.line+'; '+(p.hit_prob*100).toFixed(0)+'% to go '+p.side+(be!=null?' against the '+(be*100).toFixed(0)+'% the price needs':'')+'.');
   why.push('<b>What it&rsquo;s built on.</b> '+f1(as)+' a game this season ('+f1(a5)+' over his last 5) in '+f1(ms)+' minutes; '+f1(p.per40)+' per 40'+(pl&&pl.prev?'; '+f1(pl.prev[STAT_COL[mk]])+' a game last season':'')+'.');
+  if(p.mates_out&&p.side==='over')why.push('<b>Teammates out.</b> '+p.mates_out.map(esc).join(', ')+': more shots and minutes for him.');
   if(d)why.push('<b>Matchup.</b> '+esc(short(p.opponent))+' allows '+f1(d.allowed)+' '+STAT_SHORT[mk]+' a game to '+POSN[p.pos]+' (#'+d.rankMost+' most of '+d.n+', '+sg(d.vsUsual,0)+'% vs what those offenses usually get). Matchup grade '+(p.mu_letter||'&ndash;')+'.');
   var risks=[];if(p.games<6)risks.push('only '+p.games+' games of data');
   if(mins.length>=4){var sdm=Math.sqrt(avg(mins.map(function(m){return (m-ms)*(m-ms);})));if(sdm>7)risks.push('his minutes swing a lot (&plusmn;'+Math.round(sdm)+' min)');}
   if(a5!=null&&as!=null&&((p.side==='under'&&a5>as*1.15)||(p.side==='over'&&a5<as*0.85)))risks.push('his last 5 ('+f1(a5)+') are trending against the '+p.side);
   if(h10.n>=5&&h10.pct!=null&&h10.pct<0.4)risks.push('he&rsquo;s hit this line only '+h10.h+' of his last '+h10.n);
   if(p.move<0)risks.push('the line already moved against it');
+  if(p.inj)risks.push('he&rsquo;s listed '+p.inj.status.toLowerCase()+(p.inj.injury?' ('+esc(p.inj.injury)+')':'')+' on the injury report');
+  if(p.mates_out&&p.side==='under')risks.push('teammates out ('+p.mates_out.map(esc).join(', ')+') can mean more shots and minutes for him');
   if(d&&((p.side==='under'&&d.tough>=d.n*2/3)||(p.side==='over'&&d.tough<=d.n/3)))risks.push('the matchup favors the other side');
   why.push('<b>What could break it.</b> '+(risks.length?risks.join('; ')+'.':'Nothing stands out. A blowout (fewer minutes) or foul trouble is the usual way an under or over misses.'));
   var o1=liveRec(function(r){return r.pm===mk&&r.side===p.side&&edgeBucket(r.ed||0)===edgeBucket(p.edge);}),o2=liveRec(function(r){return r.g===p.grade&&r.pm===mk;}),o3=liveRec(function(r){return r.g===p.grade;});
@@ -158,16 +161,20 @@ function propDetails(p){var pl=PL(p),mk=p.prop_market,ix=STAT_IX[mk],vals=pl?sta
     (p.official?'<tr><td>'+p.grade+'-grade '+mk.toLowerCase()+'</td><td class="num">'+recLine(o2)+'</td></tr><tr><td>All '+p.grade+'-grade props</td><td class="num">'+recLine(o3)+'</td></tr>':
       '<tr><td>All official '+mk.toLowerCase()+' '+p.side+'s</td><td class="num">'+recLine(liveRec(function(r){return r.pm===mk&&r.side===p.side;}))+'</td></tr>')+'</table></div>';
   return html+'</div>';}
-function propRow(p){var pl=PL(p),vals=pl?statVals(pl,p.prop_market):[],h10=hitRate(vals.slice(0,10),p.line,p.side),h5=hitRate(vals.slice(0,5),p.line,p.side),
+function atBook(p){if(!S.pbook||S.pbook==='ALL')return null;var x=bookPrice(p,S.pbook);if(x==null)return null;return {price:x,edge:evAt(p.hit_prob,x),book:S.pbook};}
+function propRow(p){var ab=atBook(p),pl=PL(p),vals=pl?statVals(pl,p.prop_market):[],h10=hitRate(vals.slice(0,10),p.line,p.side),h5=hitRate(vals.slice(0,5),p.line,p.side),
   star=lsGet('cbb_pstar',{})[p._key],slip=lsGet('cbb_slip',[]).indexOf(p._key)>=0,open=S.pdet===p._key,be=beven(p.price),bb=bestBook(p),d=dvpOf(p);
   var hrc=function(o,l){if(!o.n)return '';var c=o.pct>=0.6?'good':o.pct<0.4?'bad':'';return '<span class="tag '+c+'" title="At '+p.line+', '+p.side+' hit in '+o.h+' of his last '+o.n+'">'+l+' '+o.h+'/'+o.n+'</span>';};
   return '<div class="prow '+(p.official?p.grade:'off')+(open?' open':'')+'"><div class="pr-g">'+(p.official?badge(p.grade):'<span class="gb" style="color:var(--muted)">&ndash;</span>')+'</div>'+
     '<div class="pr-main" onclick="window.__pdet(&quot;'+esc(p._key)+'&quot;)"><div class="tplay"><span class="'+(p.side==='over'?'over':'under')+'">'+(p.side==='over'?'O':'U')+' '+p.line+'</span> '+esc(p.player)+' <span class="note">'+esc(p.prop_market.toLowerCase())+'</span></div>'+
       '<div class="note">'+esc(short(p.team))+(p.pos?' '+p.pos+(p.pos_est?'<span title="Position estimated from his stats (none listed)">*</span>':''):'')+' vs '+esc(short(p.opponent))+' &middot; '+new Date(p.kickoff).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})+' &middot; proj <b>'+f1(p.model)+'</b> &middot; avg '+f1(p.avg)+' &middot; '+f1(p.minutes)+' min'+(p._alts.length?' &middot; +'+p._alts.length+' line'+(p._alts.length>1?'s':''):'')+'</div>'+
       '<div class="tags">'+muChip(p)+(d?'<span class="tag" title="'+esc(short(p.opponent))+' gives up '+f1(d.allowed)+' '+STAT_SHORT[p.prop_market]+' a game to '+POSN[p.pos]+'">D #'+d.tough+' vs '+p.pos+'</span>':'')+hrc(h5,'L5')+hrc(h10,'L10')+
+        (p.inj?'<span title="'+esc((p.inj.injury||'')+(p.inj.reported?' ('+p.inj.reported+')':''))+'">'+injPill(p.inj.status)+'</span>':'')+(p.mates_out?'<span class="tag good" title="Teammates out: more shots and minutes for him">teammate out</span>':'')+
         (p.move>0?'<span class="tag small">BET SMALL</span>':'')+(p.move<0?'<span class="tag bad">moved against</span>':'')+(p.cap?'<span class="tag">capped</span>':'')+(p.new?'<span class="tag new">NEW</span>':'')+'</div></div>'+
+    (ab?'<div class="pr-num"><div class="edge '+(ab.edge>=0?'pos':'neg')+'">'+sg(ab.edge,1)+'%<small>edge at '+esc(bookName(ab.book))+'</small></div><div class="note">'+(p.hit_prob*100).toFixed(0)+'% vs '+(beven(ab.price)*100).toFixed(0)+'%</div></div>'+
+      '<div class="pr-num hide-m"><div><b>'+amer(ab.price)+'</b></div><div class="note">'+esc(bookName(ab.book))+'<br>model line: '+amer(p.price)+' '+esc(bookName(p.book))+'</div></div>':
     '<div class="pr-num"><div class="edge pos">'+sg(p.edge,1)+'%<small>edge</small></div><div class="note">'+(p.hit_prob*100).toFixed(0)+'% vs '+(be!=null?(be*100).toFixed(0)+'%':'&ndash;')+'</div></div>'+
-    '<div class="pr-num hide-m"><div><b>'+amer(p.price)+'</b></div><div class="note">'+esc(bookName(p.book))+(bb.book&&bb.book!==p.book&&bb.price>p.price?'<br><span class="pos">'+amer(bb.price)+' '+esc(bookName(bb.book))+'</span>':'')+'</div></div>'+
+    '<div class="pr-num hide-m"><div><b>'+amer(p.price)+'</b></div><div class="note">'+esc(bookName(p.book))+(bb.book&&bb.book!==p.book&&bb.price>p.price?'<br><span class="pos">'+amer(bb.price)+' '+esc(bookName(bb.book))+'</span>':'')+'</div></div>')+
     '<div class="pr-act"><button class="star'+(star?' on':'')+'" title="My list" onclick="window.__pstar(&quot;'+esc(p._key)+'&quot;)">&#9733;</button>'+
       '<button class="trk'+(slip?' in':'')+'" title="Parlay slip" onclick="window.__slip(&quot;'+esc(p._key)+'&quot;)">'+(slip?'&#10003; SLIP':'+SLIP')+'</button>'+trkBtn(p._i,'props',p)+
       '<button class="trk" onclick="window.__pdet(&quot;'+esc(p._key)+'&quot;)">'+(open?'Hide':'Details')+'</button></div></div>'+(open?propDetails(p):'');}
@@ -236,5 +243,5 @@ function pageProps(){var all=propGroups(),F={};PS_KEYS.forEach(function(k){F[k]=
   var more=shown.length>120&&!S.pmore?'<div style="padding:12px;text-align:center"><button class="tab" onclick="window.__set(&quot;pmore&quot;,true)">Show all '+shown.length+'</button></div>':'';
   return '<div class="sh"><h2>Player Props</h2><span class="sub">points &middot; rebounds &middot; assists &middot; threes &middot; priced off sportsbook lines</span></div>'+kp+
     '<div class="grid2" style="margin-top:14px"><div>'+favH+'</div><div>'+(slipPanel(all)||'<div class="panel"><h3>Parlay slip</h3><div class="pn">Tap +SLIP on any prop to build a slip and see the chance every leg hits and the fair payout to compare with the app&rsquo;s.</div></div>')+'</div></div>'+
-    filt+'<div class="card">'+body+more+'</div>'+propRecordPanel()+
+    filt+'<div class="card">'+body+more+'</div>'+changesPanel(function(c){return c.market==='prop';})+propRecordPanel()+muRecordPanel()+
     '<div class="pn" style="margin-top:10px">Prices come from sportsbooks (The Odds API); pick&rsquo;em apps can hang different numbers, so use Try another line in Details for your app&rsquo;s line. Matchup grade = where the opponent ranks in what it gives up to the player&rsquo;s position, on the side of the bet (A+ = top 10% spot). Rules: a 10&ndash;40% edge and 3+ games is official; edge tier + matchup make the grade; a price of -150 or worse can&rsquo;t be an A.</div>';}

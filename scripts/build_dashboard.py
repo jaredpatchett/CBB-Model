@@ -74,6 +74,11 @@ td{padding:10px 12px;border-bottom:1px solid var(--rule);font-size:13px}tr.click
 .dots{display:flex;gap:3px}.dot{font-size:9px;font-weight:800;width:22px;height:18px;display:inline-flex;align-items:center;justify-content:center;border-radius:4px}.dot.u{background:rgba(57,240,122,.2);color:var(--neon)}.dot.d{background:rgba(255,90,90,.2);color:var(--red)}
 .panel{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:16px 18px;margin-bottom:14px}.panel h3{margin:0 0 4px;font-family:var(--display);font-style:italic;font-weight:900;font-size:20px;text-transform:uppercase}.pn{font-size:11.5px;color:var(--muted);margin-bottom:10px}
 .mnav{display:none}
+.ipill{font-size:10.5px;font-weight:900;border-radius:6px;padding:2px 7px;border:1px solid var(--rule2);color:var(--dim)}.ipill.neg{color:var(--red);border-color:rgba(255,90,90,.55)}.ipill.warn{color:var(--amber);border-color:rgba(255,176,32,.55)}
+.irow{display:grid;grid-template-columns:1fr 120px 1.2fr;gap:10px;align-items:center;padding:8px 14px;border-bottom:1px solid var(--rule)}
+.chg{font-size:10px;font-weight:900;letter-spacing:.06em;border-radius:5px;padding:2px 6px;border:1px solid var(--rule2)}.c-new,.c-back{color:var(--neon);border-color:rgba(57,240,122,.5)}.c-dropped{color:var(--red);border-color:rgba(255,90,90,.5)}.c-line,.c-grade{color:var(--amber);border-color:rgba(255,176,32,.5)}
+.v-wait{color:var(--blue);border-color:rgba(94,200,255,.6)}.bcrow.is-wait{border-left-color:var(--blue)}.tbtn{padding:0 14px 10px 86px;border-bottom:1px solid var(--rule)}.tedit{background:var(--panel2);padding:8px 14px;border-bottom:1px solid var(--rule)}
+@media(max-width:900px){.irow{grid-template-columns:1fr auto}.irow>div:last-child{grid-column:1/-1}.tbtn{padding-left:14px}}
 .shell{display:block}.side{display:none}
 @media(min-width:1100px){.shell{display:grid;grid-template-columns:220px 1fr}.side{display:block;position:sticky;top:64px;height:calc(100vh - 64px);overflow:auto;border-right:1px solid var(--rule);padding:14px 10px;background:var(--panel2)}
  .top .nav{display:none}.side-g{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted2);font-weight:800;margin:14px 10px 6px}
@@ -143,7 +148,7 @@ window.MODEL_DATA = __DATA__;
 var D = window.MODEL_DATA, S = {page:'overview', open:null, totShow:'all', propShow:'official', propMk:'ALL', hist:'all', perfMk:'spread', tv:'model', tm:'all', tg:'all', ts:'all', td:'all', tq:'', tn:150, tpre:false, unit:100};
 try { var su = parseFloat(localStorage.getItem('cbb_unit')); if (su > 0) S.unit = su; } catch(e) {}
 try { var sp = localStorage.getItem('cbb_page'); if (sp) S.page = sp; } catch(e) {}
-var PAGES = [['overview','Overview'],['edge','Edge Board'],['matchups','Matchups'],['props','Player Props'],['totals','Totals'],['ratings','Power Ratings'],['dvp','D vs Position'],['tracker','Tracker'],['perf','Model Performance']];
+var PAGES = [['overview','Overview'],['edge','Edge Board'],['matchups','Matchups'],['props','Player Props'],['totals','Totals'],['ratings','Power Ratings'],['dvp','D vs Position'],['injuries','Injury Report'],['tracker','Tracker'],['perf','Model Performance']];
 var GM = {A:['&#128293;','Bet it'],B:['&#127922;','Degen play, not a bet'],C:['&#128683;','Don&rsquo;t play']};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function sg(x,d){if(x==null||isNaN(x))return '&ndash;';return (x>0?'+':'')+Number(x).toFixed(d==null?1:d);}
@@ -226,12 +231,7 @@ function kpis(){var R=D.record||{},M=R.markets||{};var a=0;['spread','total','pr
 function edgeKey(block,side){var b=(((D.lab||{})[block]||{}).vs_open||{});if(side)b=b[side]||{};var T=(b.tiers||[]).filter(function(t){return t.n;});if(!T.length)return '<div class="pn">Run the backtest (Actions &rarr; Backtest lab) to fill this in.</div>';
   var mx=Math.max.apply(null,T.map(function(t){return Math.abs(t.roi);}).concat([1]));
   return T.map(function(t){var top=t.every&&t.roi>=10&&Object.keys(t.seasons).length>=3;return '<div class="keyrow'+(top?' top':'')+'"><span>'+(top?'&#127942; ':'')+esc(t.label)+'</span><span class="kbar"><i style="width:'+(Math.max(0,t.roi)/mx*100).toFixed(0)+'%"></i></span><b class="'+(t.roi>=0?'pos':'neg')+'" style="text-align:right">'+sg(t.roi)+'%</b><span class="note">'+t.w+'-'+t.l+'</span><span class="dots">'+Object.keys(t.seasons).sort().map(function(y){var v=t.seasons[y];return '<i class="dot '+(v>=0?'u':'d')+'" title="'+y+': '+sg(v)+'%">'+String(y).slice(2)+'</i>';}).join('')+'</span></div>';}).join('');}
-function pageTotals(){var arr=S.totShow==='a'?D.totals.filter(function(p){return p.grade==='A';}):D.totals;
-  return '<div class="sh"><h2>Game Totals</h2><span class="sub">official overs &amp; unders</span></div>'+
-  '<div class="tabs"><button class="tab'+(S.totShow==='a'?' on':'')+'" onclick="window.__set(&quot;totShow&quot;,&quot;a&quot;)">&#128293; A plays</button><button class="tab'+(S.totShow!=='a'?' on':'')+'" onclick="window.__set(&quot;totShow&quot;,&quot;all&quot;)">All official</button></div>'+
-  betCard('totals','TOTALS','tot',arr,'No official totals right now.')+
-  '<div class="panel" style="margin-top:14px"><h3>Edge key &middot; unders</h3><div class="pn">How each edge size did in the backtest vs opening totals, by season.</div>'+edgeKey('total','under')+'</div>'+
-  '<div class="panel"><h3>Edge key &middot; overs</h3>'+edgeKey('total','over')+'</div>';}
+/*__PHASE4_JS__*/
 /*__PROPS_JS__*/
 /*__RESEARCH_JS__*/
 // ---- Tracker (12/2026, Rod: "a tracker of all the spreads, totals, and player props like the CFB model").
@@ -320,11 +320,13 @@ function trModel(){
   return tools+kp+grid+'<div class="card">'+(rows||'<div class="empty">No plays match.</div>')+more+'</div>';}
 function trMine(){
   var unit=S.unit||100,t=trk().slice().sort(function(a,b){return a.kickoff<b.kickoff?1:-1;});
+  if(S.ttag)t=t.filter(function(x){return (x.tags||[]).indexOf(S.ttag)>=0;});
   var L=t.map(function(x){var r=TRI[x.id],auto=settleAt(r,x.line),res=x.res||auto;return {x:x,r:r,auto:auto,res:res==='V'?null:res,void:res==='V',u:payout(res,x.price),m:x.market||(r&&r.m),g:x.grade};});
-  var all=summ(L),pend=L.filter(function(o){return !o.res&&!o.void;}).length;
+  if(S.tst)L=L.filter(function(o){return S.tst==='pending'?(!o.res&&!o.void):o.res===S.tst;});
+  var all=summ(L),pend=L.filter(function(o){return !o.res&&!o.void;}).length,dollars=L.reduce(function(a,o){return a+(o.res?o.u*(o.x.stake!=null?o.x.stake:unit):0);},0);
   var kp='<div class="kpis"><div class="kpi"><div class="l">Record</div><div class="v">'+(all.n?recTxt(all):'0-0')+'</div></div>'+
     '<div class="kpi"><div class="l">Units</div><div class="v '+(all.u>=0?'g':'')+'" style="'+(all.u<0?'color:var(--red)':'')+'">'+sg(all.u,2)+'</div><div class="s">'+(all.roi==null?'':sg(all.roi)+'% ROI')+'</div></div>'+
-    '<div class="kpi"><div class="l">Profit</div><div class="v" style="color:'+(all.u>=0?'var(--neon)':'var(--red)')+'">'+(all.u<0?'-':'')+'$'+Math.abs(all.u*unit).toFixed(0)+'</div><div class="s">at $<input class="f" style="width:64px;padding:3px 6px" value="'+unit+'" onchange="window.__unit(this.value)"> a unit</div></div>'+
+    '<div class="kpi"><div class="l">Profit</div><div class="v" style="color:'+(dollars>=0?'var(--neon)':'var(--red)')+'">'+(dollars<0?'-':'')+'$'+Math.abs(dollars).toFixed(0)+'</div><div class="s">at $<input class="f" style="width:64px;padding:3px 6px" value="'+unit+'" onchange="window.__unit(this.value)"> a unit</div></div>'+
     '<div class="kpi"><div class="l">Pending</div><div class="v">'+pend+'</div></div></div>';
   var grid='<div class="panel" style="margin-top:14px"><h3>By market</h3><table><tr><th></th><th class="num">Record</th><th class="num">Units</th><th class="num">ROI</th></tr>'+
     ['spread','total','prop'].map(function(m){var o=summ(L.filter(function(z){return z.m===m;}));return '<tr><td><b>'+MKN[m]+'</b></td><td class="num">'+recTxt(o)+'</td><td class="num">'+uTxt(o,2)+'</td><td class="num">'+(o.roi==null?'&ndash;':sg(o.roi)+'%')+'</td></tr>';}).join('')+
@@ -336,8 +338,9 @@ function trMine(){
       '<div class="tres">'+(o.void?resPill('V'):resPill(o.res))+'<div class="note">'+(x.res?'set by you':o.auto?'auto':'')+'</div></div>'+
       '<div class="num tu">'+(o.res?'<span class="'+(o.u>=0?'pos':'neg')+'">'+sg(o.u,2)+'</span> ':'')+
       ['W','L','P'].map(function(r){return '<button class="tab sm'+(x.res===r?' on':'')+'" title="Set it yourself (tap again to go back to automatic)" onclick=\'window.__res('+id+',"'+r+'")\'>'+r+'</button>';}).join('')+
-      '<button class="trk" onclick=\'window.__del('+id+')\'>&times;</button></div></div>';}).join('');
-  return kp+grid+'<div class="card">'+(rows||'<div class="empty">Tap +TRK on any play (Edge Board, Totals, Props, or Model plays here) to track it.</div>')+'</div>'+
+      '<button class="trk" title="Edit: stake, note, tags" onclick=\'window.__set("tedit",'+(S.tedit===x.id?'null':id)+')\'>&#9998;</button><button class="trk" onclick=\'window.__del('+id+')\'>&times;</button></div></div>'+
+      ((x.tags&&x.tags.length)||x.note?'<div class="note" style="padding:0 14px 8px 86px">'+(x.tags||[]).map(function(g){return '<span class="tag">'+esc(g)+'</span>';}).join(' ')+(x.note?' '+esc(x.note):'')+'</div>':'')+(S.tedit===x.id?editPanel(x):'');}).join('');
+  return kp+trExtras(L)+grid+'<div class="card">'+(rows||'<div class="empty">Tap +TRK on any play (Edge Board, Totals, Props, or Model plays here) to track it.</div>')+'</div>'+
     '<div class="pn" style="margin-top:8px">Graded automatically from the final score or box score at the line and odds you entered. W/L/P set it by hand; tap it again to go back to automatic. Saved in this browser only.</div>';}
 
 function pagePerf(){var R=D.record||{},M=(R.markets||{})[S.perfMk]||{},G=M.grades||{};var mk=S.perfMk;
@@ -347,7 +350,7 @@ function pagePerf(){var R=D.record||{},M=(R.markets||{})[S.perfMk]||{},G=M.grade
   return '<div class="sh"><h2>Model Performance</h2><span class="sub">official plays, graded automatically</span></div>'+
   '<div class="tabs">'+[['spread','Spreads'],['total','Totals'],['prop','Props']].map(function(m){return '<button class="tab'+(mk===m[0]?' on':'')+'" onclick="window.__set(&quot;perfMk&quot;,&quot;'+m[0]+'&quot;)">'+m[1]+'</button>';}).join('')+'</div>'+
   '<div class="panel"><h3>Record by grade</h3><div class="pn">'+(R.since?'Tracked since '+new Date(R.since).toLocaleDateString()+'. ':'')+'Graded at the last line before tip, 1 unit a play.</div><table><tr><th>Grade</th><th class="num">Record</th><th class="num">Units</th><th class="num">ROI</th><th class="num hide-m">Hit</th></tr>'+['A','B','C'].map(grow).join('')+'</table></div>'+
-  pageAs()+clvPanel()+
+  pageAs()+clvPanel()+weeklyPanel()+confidencePanel()+(mk==='prop'?muRecordPanel():'')+
   '<div class="panel"><h3>History</h3><div class="tabs">'+['all','A','B','C'].map(function(g){return '<button class="tab'+(S.hist===g?' on':'')+'" onclick="window.__set(&quot;hist&quot;,&quot;'+g+'&quot;)">'+(g==='all'?'All':GM[g][0]+' '+g)+'</button>';}).join('')+'</div>'+
   (hist.length?'<table>'+hist.map(function(h){return '<tr><td><b class="'+(h.result==='W'?'pos':h.result==='L'?'neg':'')+'">'+h.result+'</b></td><td>'+badge(h.final_grade)+' '+esc(h.market==='prop'?h.player+' '+(h.side==='over'?'O':'U')+h.final_line+' '+(h.prop_market||'').toLowerCase():h.market==='total'?(h.side==='under'?'U ':'O ')+h.final_line:short(h.side==='home'?h.home:h.away)+' '+(function(){var l=h.side==='home'?h.final_line:-h.final_line;return (l>0?'+':'')+l;})())+'</td><td class="note hide-m">'+esc(short(h.away))+' at '+esc(short(h.home))+'</td><td class="num">'+(h.actual!=null?h.actual:h.final_score||'')+'</td></tr>';}).join('')+'</table>':'<div class="pn">No graded plays yet.</div>')+'</div>'+
   (mk!=='prop'?'<div class="panel"><h3>Edge key &middot; '+(mk==='spread'?'spreads':'totals')+'</h3><div class="pn">Backtest vs opening lines, each season predicted by a model trained only on earlier seasons. &#127942; = up every season.</div>'+edgeKey(mk)+'</div>':'')+
@@ -371,14 +374,14 @@ function render(){
   document.getElementById('nav').innerHTML=PAGES.map(function(p){return '<button class="'+(S.page===p[0]?'on':'')+'" onclick="window.__go(&quot;'+p[0]+'&quot;)">'+p[1]+'</button>';}).join('');
   document.getElementById('mnav').innerHTML=PAGES.map(function(p){return '<button class="'+(S.page===p[0]?'on':'')+'" onclick="window.__go(&quot;'+p[0]+'&quot;)">'+p[1].replace('Model ','').replace('Player ','')+'</button>';}).join('');
   document.getElementById('asof').textContent='Updated '+kick(D.meta.generated_at);
-  var GROUPS=[['Trading',['overview','edge','matchups','props','totals']],['Research',['ratings','dvp']],['Results',['tracker','perf']]],PN={};PAGES.forEach(function(p){PN[p[0]]=p[1];});
+  var GROUPS=[['Trading',['overview','edge','matchups','props','totals']],['Research',['ratings','dvp','injuries']],['Results',['tracker','perf']]],PN={};PAGES.forEach(function(p){PN[p[0]]=p[1];});
   var ICO={overview:'M3 3h8v10H3zM13 3h8v6h-8zM13 11h8v10h-8zM3 15h8v6H3z',edge:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',matchups:'M3 4h7v16H3zM14 4h7v16h-7z',props:'M4 15l5-5 4 4 7-7M14 7h6v6',
-    totals:'M12 4v16M5 9l7-5 7 5M5 15l7 5 7-5',ratings:'M4 20V10M10 20V4M16 20v-7M22 20H2',dvp:'M12 3l8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7z',tracker:'M3 3h18v18H3zM8 12l3 3 5-6',perf:'M3 3v18h18M7 15l4-4 3 3 6-7'};
+    totals:'M12 4v16M5 9l7-5 7 5M5 15l7 5 7-5',ratings:'M4 20V10M10 20V4M16 20v-7M22 20H2',dvp:'M12 3l8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7z',injuries:'M3 3h18v18H3zM12 8v8M8 12h8',tracker:'M3 3h18v18H3zM8 12l3 3 5-6',perf:'M3 3v18h18M7 15l4-4 3 3 6-7'};
   var sideRec=(function(){var all=gradedOfficial(),o=summ(all.map(function(r){return {res:r.r,u:r.u};}));return o.n?'<div class="side-rec"><div class="pd-l">Official record</div><b>'+recTxt(o)+'</b> <span class="'+(o.u>=0?'pos':'neg')+'">'+sg(o.u,1)+'u</span>'+spark(cumUnits(all),170,28)+'</div>':'';})();
   document.getElementById('side').innerHTML=GROUPS.map(function(g){return '<div class="side-g">'+g[0]+'</div>'+g[1].filter(function(id){return PN[id];}).map(function(id){return '<button class="'+(S.page===id?'on':'')+'" onclick="window.__go(&quot;'+id+'&quot;)"><svg viewBox="0 0 24 24"><path d="'+ICO[id]+'"/></svg>'+PN[id]+'</button>';}).join('');}).join('')+sideRec;
   var banner=D.meta.demo?'<div class="demo">&#9888; DEMO DATA: every number on this page is made up to preview the layout. Real numbers appear after the first run with API keys. Official rules are provisional until the backtest sets them.</div>':
     '<div class="demo" style="border-color:rgba(94,200,255,.4);color:var(--blue);background:rgba(94,200,255,.08)">Rules (from the backtest): unders 10+ and spreads 10+ = &#128293; A, unders 5-10 = &#127922; B. The edge is vs opening lines, so bet early.</div>';
-  var body={overview:pageOverview,edge:pageEdge,matchups:pageMatchups,totals:pageTotals,props:pageProps,ratings:pageRatings,dvp:pageDvp,tracker:pageTracker,perf:pagePerf}[S.page]||pageEdge;
+  var body={overview:pageOverview,edge:pageEdge,matchups:pageMatchups,totals:pageTotals,props:pageProps,ratings:pageRatings,dvp:pageDvp,injuries:pageInjuries,tracker:pageTracker,perf:pagePerf}[S.page]||pageEdge;
   document.getElementById('app').innerHTML=banner+body();}
 render();
 })();
@@ -393,11 +396,14 @@ def main():
     lp = f"{config.DOCS_DATA_DIR}/play_log.json"
     pp = f"{config.DOCS_DATA_DIR}/play_log_provisional_nov17-19.json"
     if os.path.exists(lp):
-        data["tracker"] = play_log.tracker(play_log.load(lp), play_log.load(pp) if os.path.exists(pp) else None)
+        _log = play_log.load(lp)
+        data["tracker"] = play_log.tracker(_log, play_log.load(pp) if os.path.exists(pp) else None)
+        data["changes"] = play_log.changes(_log, (data.get("meta") or {}).get("generated_at") or "")
     js_dir = os.path.join(os.path.dirname(__file__), "dashboard_js")
     tpl = TEMPLATE.replace("/*__PROPS_JS__*/", open(os.path.join(js_dir, "props.js")).read())
     tpl = tpl.replace("/*__RESEARCH_JS__*/", open(os.path.join(js_dir, "research.js")).read())
     tpl = tpl.replace("/*__LINES_JS__*/", open(os.path.join(js_dir, "lines.js")).read())
+    tpl = tpl.replace("/*__PHASE4_JS__*/", open(os.path.join(js_dir, "phase4.js")).read())
     html = tpl.replace("__DATA__", json.dumps(data, default=str).replace("</", "<\\/"))
     with open("docs/dashboard.html", "w") as f:
         f.write(html)

@@ -20,12 +20,16 @@ function cardVerdict(p){var tr=inTrk(p),v,why=[],act;var row=TRI[pid(p)];
   else if(p.grade==='B'){v='degen';why.push('B grade: a degen play, not a bet.');}
   else if(p.move>0){v='small';why.push('The market moved our way'+(moved?' ('+moved+')':'')+': the best number is gone.');}
   else{v='bet';why.push(moved?'Line moved less than it matters ('+moved+').':'Still at the number it was flagged at.');}
-  if(v==='pass')act=tr?{k:'remove',t:'In your tracker. Take it off if you haven&rsquo;t placed it.'}:{k:'none',t:'Don&rsquo;t add it.'};
+  var ir=(v==='bet'||v==='small')&&typeof injRead==='function'?injRead(p):null;
+  if(ir&&ir.q.length){v='wait';why.push(ir.q.map(function(i){return esc(i.player)+' ('+(i.key?f1(i.key[1])+' min, '+f1(i.key[2])+' ppg':'')+') is '+i.status.toLowerCase();}).join('; ')+': wait for the status.');}
+  if(ir&&ir.o.length)why.push(ir.o.map(function(i){return esc(i.player)+' is '+i.status.toLowerCase();}).join('; ')+(p.market==='spread'?' on our side':'')+'. The model line doesn&rsquo;t adjust for injuries.');
+  if(v==='wait')act=tr?{k:'keep',t:'In your tracker. Keep it only if he plays.'}:{k:'add',t:'Add it only if he plays.'};
+  else if(v==='pass')act=tr?{k:'remove',t:'In your tracker. Take it off if you haven&rsquo;t placed it.'}:{k:'none',t:'Don&rsquo;t add it.'};
   else if(v==='degen')act=tr?{k:'keep',t:'In your tracker (it won&rsquo;t count as an A).'}:{k:'none',t:'Not a bet. Track it only if you play it.'};
   else if(v==='small')act=tr?{k:'keep',t:'In your tracker. Keep it.'}:{k:'add',t:'Add it at a smaller stake (half a unit).'};
   else act=tr?{k:'keep',t:'In your tracker. Keep it.'}:{k:'add',t:'Add it to your tracker.'};
   return {v:v,why:why,act:act,tr:tr,moved:moved};}
-var VLAB={bet:'BET',small:'BET SMALL',pass:'PASS',degen:'DEGEN'};
+var VLAB={bet:'BET',small:'BET SMALL',pass:'PASS',degen:'DEGEN',wait:'WAIT'};
 function betRow(p,i,list){var c=cardVerdict(p),gi=gameOf(p),g=D.games[gi];
   var sub=p.market==='spread'?esc(short(p.away))+' at '+esc(short(p.home))+' &middot; '+kick(p.kickoff)+' &middot; model '+sg(p.model)+' &middot; '+p.edge+' pt edge'
     :esc(short(p.away))+' at '+esc(short(p.home))+' &middot; '+kick(p.kickoff)+' &middot; model '+p.model+' &middot; '+p.edge+' pt edge';
@@ -61,7 +65,7 @@ function pageEdge(){var G=(D.games||[]).map(function(g,i){g._i=i;return g;});var
   return '<div class="sh"><h2>Edge Board</h2><span class="sub">every game &middot; model vs market &middot; tap a game for the matchup</span></div>'+edgeKpis()+
     '<div class="grid2 eb"><div>'+tools+grid+'<div class="pn" style="margin-top:8px">Edge in points against the posted line. Green heat grows as an edge nears and passes the official bar (spreads '+spBar+'+, unders '+toBar+'+). Ranks next to teams = Power Ratings.</div></div>'+
     '<div><div class="sh" style="margin-top:0"><h2>Bet Card</h2><span class="sub">one call per play</span></div>'+betCard('spreads','SPREADS','sp',D.spreads,'No official spreads right now.')+'<div style="height:12px"></div>'+betCard('totals','TOTALS','tot',D.totals,'No official totals right now.')+
-    '<div class="pn" style="margin-top:8px">BET = bet it at this number. BET SMALL = the line moved our way, so the best number is gone. PASS = C grade, or the line moved against it. DEGEN = a B: not a bet. Moneylines are never official.</div></div></div>'+edgePanels();}
+    '<div class="pn" style="margin-top:8px">BET = bet it at this number. BET SMALL = the line moved our way, so the best number is gone. PASS = C grade, or the line moved against it. DEGEN = a B: not a bet. WAIT = a top player on our side is questionable. Moneylines are never official.</div>'+changesPanel(function(c){return c.market!=="prop";})+'</div></div>'+edgePanels();}
 window.__eq=function(v){S.eq=v;render();var e=document.getElementById('eq');if(e){e.focus();try{e.setSelectionRange(v.length,v.length);}catch(x){}}};
 function edgeKpis(){var gl=gradedOfficial(function(r){return r.m!=='prop';}),o=summ(gl.map(function(r){return {res:r.r,u:r.u};})),cl=gl.map(clvOf).filter(function(x){return x!=null;});
   var beat=cl.filter(function(x){return x>0;}).length,nA=(D.spreads||[]).filter(function(p){return p.grade==='A';}).length+(D.totals||[]).filter(function(p){return p.grade==='A';}).length;
@@ -104,7 +108,7 @@ function pageOverview(){var all=gradedOfficial(),o=summ(all.map(function(r){retu
     '<div class="ovc"><div><div class="pd-l">Backtest: spreads 10+</div><div class="pd-v pos">+19.1%</div><div class="note">vs openers, up every season</div></div><div><div class="pd-l">Backtest: unders 10+</div><div class="pd-v pos">+14.4%</div><div class="note">vs openers, up every season</div></div>'+
     '<div><div class="pd-l">Margin error</div><div class="pd-v">'+(acc.margin_mae||'&ndash;')+'</div><div class="note">avg miss vs market '+(acc.market_spread_mae||'&ndash;')+' (the bar to beat)</div></div></div></div>';
   return '<div class="sh"><h2>Overview</h2><span class="sub">today&rsquo;s card &middot; results &middot; updated '+kick(D.meta.generated_at)+'</span></div>'+kp+
-    '<div class="grid2" style="margin-top:14px"><div>'+card+'</div><div>'+favH+nearH+cred+'</div></div>';}
+    '<div class="grid2" style="margin-top:14px"><div>'+card+changesPanel()+'</div><div>'+favH+nearH+cred+'</div></div>';}
 window.__ovProp=function(k){S.pdet=k;S.pv='all';S.pq='';S.page='props';try{localStorage.setItem('cbb_page','props');}catch(e){}render();setTimeout(function(){var e=document.getElementById('pd-'+k.replace(/[^a-z0-9]/gi,''));if(e)e.scrollIntoView({block:'center'});},50);};
 // ---- CLV panel for Model Performance
 function clvPanel(){var gl=gradedOfficial(function(r){return r.m!=='prop';});var rows=gl.map(function(r){return {r:r,c:clvOf(r)};}).filter(function(x){return x.c!=null;});

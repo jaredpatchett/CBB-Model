@@ -68,6 +68,13 @@ def record_run(log, rows, now_iso):
                             "athleteId": r.get("athleteId"), "home_cbbd": r.get("home_cbbd"), "away_cbbd": r.get("away_cbbd"),
                             "first": {"at": now_iso, "line": r["line"]}, "h": []}
         p["h"].append([now_iso, r["line"], r.get("model"), r["edge"], r["grade"], 1 if r["official"] else 0, r.get("price")])
+        # 12/2026: what the page needs to grade later -- matchup grade (props), Model favorite, model win % (spreads)
+        if r.get("mu_letter"):
+            p["mu"] = r["mu_letter"] if not p.get("mu") or r["official"] else p["mu"]
+        if r.get("fav") and r["official"]:
+            p["fav"] = 1
+        if r.get("win_prob") is not None and r["official"]:
+            p["wp"] = r["win_prob"]
         r["new"] = len(p["h"]) == 1
     log["updated"] = now_iso
 
@@ -220,6 +227,34 @@ def tracker(log, provisional=None):
                 "md": f[2], "ed": f[3], "pr": f[6] if len(f) > 6 else None,
                 "r": r, "u": p.get("units"), "sc": p.get("final_score"), "act": p.get("actual"),
                 "st": st, "pre": pre, "at": (p.get("first") or {}).get("at"),
+                "mu": p.get("mu"), "fav": p.get("fav"), "wp": p.get("wp"),
             })
     rows.sort(key=lambda x: (x["ko"], x["at"] or ""), reverse=True)
     return rows
+
+
+def changes(log, run_at: str, prev_at: str = None):
+    """What changed at the latest run for plays still to tip (12/2026, CFB's 'since the last model
+    run'): new official plays, plays dropped, line moves and grade changes, vs the run before."""
+    out = []
+    now = run_at
+    for p in (log.get("plays") or {}).values():
+        h = p.get("h") or []
+        if not h or str(p.get("kickoff")) <= now[:19] or h[-1][0] != run_at:
+            continue
+        cur, prev = h[-1], (h[-2] if len(h) > 1 else None)
+        base = {k: p.get(k) for k in ("market", "home", "away", "kickoff", "side", "player", "prop_market")}
+        if prev is None:
+            if cur[5]:
+                out.append({**base, "what": "new", "line": cur[1], "grade": cur[4], "edge": cur[3]})
+            continue
+        if prev[5] and not cur[5]:
+            out.append({**base, "what": "dropped", "line": cur[1], "was": prev[1], "grade": prev[4]})
+        elif not prev[5] and cur[5]:
+            out.append({**base, "what": "back", "line": cur[1], "grade": cur[4], "edge": cur[3]})
+        elif cur[5]:
+            if cur[1] != prev[1]:
+                out.append({**base, "what": "line", "line": cur[1], "was": prev[1], "grade": cur[4], "was_grade": prev[4]})
+            elif cur[4] != prev[4]:
+                out.append({**base, "what": "grade", "line": cur[1], "grade": cur[4], "was_grade": prev[4]})
+    return out
