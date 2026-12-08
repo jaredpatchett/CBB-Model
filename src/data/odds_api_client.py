@@ -7,6 +7,7 @@ Basketball prop markets requested: points, rebounds, assists, threes.
 Books post far fewer NCAAB props than NFL/NBA -- expect props mainly on
 bigger games and tournament games.
 """
+import json
 from datetime import datetime, timedelta, timezone
 
 import pandas as pd
@@ -88,11 +89,14 @@ def get_player_props(events: list, max_days_out: float = 2.0, regions="us,us2") 
                         continue
                     slot = merged.setdefault((player, mname, line), {})
                     f = "over_price" if side == "Over" else "under_price"
+                    # every book's price too (12/2026): sportsbook filter and best price on the Props page
+                    slot.setdefault("books", {}).setdefault(bk, [None, None])[0 if side == "Over" else 1] = o.get("price")
                     if f not in slot:
                         slot[f] = o.get("price")
                         slot["book_used"] = bk
         for (player, mname, line), s in merged.items():
             rows.append({"fixture_id": game["id"], "start_time": game["commence_time"], "home_team": game.get("home_team"),
                          "away_team": game.get("away_team"), "player_name": player, "market_name": mname, "line": line,
-                         "over_price": s.get("over_price"), "under_price": s.get("under_price"), "book_used": s.get("book_used")})
+                         "over_price": s.get("over_price"), "under_price": s.get("under_price"), "book_used": s.get("book_used"),
+                         "books": json.dumps(s.get("books") or {}, separators=(",", ":"))})
     return pd.DataFrame(rows)

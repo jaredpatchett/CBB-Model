@@ -22,7 +22,7 @@ import pandas as pd
 from scipy.stats import norm
 
 import config
-from src.analysis import play_log, prop_archive, rules
+from src.analysis import play_log, prop_archive, prop_context, rules
 from src.data import load
 from src.features import player_features as pf, team_features as tf
 from src.models.gbm import GBMModel
@@ -192,6 +192,12 @@ def main():
     # ---- Props
     props_out, archive_rows = [], []
     props = read_csv_safe(f"{config.DATA_CURRENT_DIR}/props.csv")
+    # 12/2026: defense vs position (what each D gives up to guards/forwards/centers) and each player's position
+    dvp = prop_context.dvp(pl_cur)
+    pos_of = {}
+    if len(pl_cur) and "position" in pl_cur:
+        _pp = pl_cur.sort_values("startDate").dropna(subset=["athleteId"])
+        pos_of = {int(a): prop_context.pos_bucket(p) for a, p in zip(_pp["athleteId"], _pp["position"]) if prop_context.pos_bucket(p)}
     for _, p in props.iterrows():
         stat = pf.STATS.get(p["market_name"])
         if stat not in pmodels:
@@ -232,9 +238,18 @@ def main():
                                       p["market_name"], base["price"], R["prop"])
         ev.update({"grade": g, "cap": cap, "move": mv,
                    "matchup": "soft D" if soft else ("tough D" if tough else "average D"), "mu_pts": mu_grade})
+        aid = st.get("athleteId")
+        pos = pos_of.get(int(aid)) if aid is not None and not pd.isna(aid) else None
+        mus, mul = prop_context.matchup_score(dvp, opp, pos, stat, side)
+        try:
+            books = json.loads(p.get("books")) if isinstance(p.get("books"), str) and p.get("books") else {}
+        except ValueError:
+            books = {}
         row = {**base, **ev, "team": team, "opponent": opp, "hit_prob": round(p_over if side == "over" else 1 - p_over, 3),
                "minutes": r1(st.get("p_minutes")), "avg": r1(st.get(f"p_{stat}")), "games": int(st.get("p_games") or 0),
-               "book": p.get("book_used")}
+               "book": p.get("book_used"), "pos": pos, "mu_score": mus, "mu_letter": mul, "sd": round(float(mdl.residual_std), 3),
+               "p_over": round(p_over, 3), "over_price": r1(p["over_price"], 0), "under_price": r1(p["under_price"], 0),
+               "books": books, "usage": r1(st.get("p_usage")), "per40": r1(st.get(f"p_{stat}_per40"))}
         props_out.append(row)
         plays.append(row)
         archive_rows.append({**row, "over_price": p["over_price"], "under_price": p["under_price"], "p_over": round(p_over, 3)})
@@ -267,6 +282,13 @@ def main():
     plab = prop_archive.lab()
     lab = json.load(open(f"{config.DOCS_DATA_DIR}/lab.json")) if os.path.exists(f"{config.DOCS_DATA_DIR}/lab.json") else {}
     diag = json.load(open(f"{config.DOCS_DATA_DIR}/model_diagnostics.json")) if os.path.exists(f"{config.DOCS_DATA_DIR}/model_diagnostics.json") else {}
+    # 12/2026 Props page context: game logs (hit rates at any line), last season, vs this opponent, price history
+    opps = {}
+    for r in props_out:
+        if r.get("athleteId") is not None:
+            opps.setdefault(int(r["athleteId"]), set()).add(r.get("opponent"))
+    plogs = prop_context.player_logs(pl_two, cur, list(opps), {k: list(v) for k, v in opps.items()})
+    phist = prop_context.price_history(prop_archive.load(), {f"{r['player']}|{r['prop_market']}|{r['kickoff']}" for r in props_out})
     order = {"A": 0, "B": 1, "C": 2}
     official = [p for p in plays if p["official"]]
     out = {"meta": {"generated_at": now_iso, "season": cur, "demo": config.DEMO, "rules": R, "unmatched": unmatched,
@@ -275,7 +297,9 @@ def main():
            "spreads": sorted([p for p in official if p["market"] == "spread"], key=lambda p: (order[p["grade"]], -p["edge"]))[:R["spread"]["card_size"]],
            "totals": sorted([p for p in official if p["market"] == "total"], key=lambda p: (order[p["grade"]], -p["edge"])),
            "props": sorted(props_out, key=lambda p: (not p["official"], order[p["grade"]], -p["edge"])),
-           "record": rec, "prelaunch": prelaunch, "lab": lab, "prop_lab": plab, "diagnostics": diag}
+           "record": rec, "prelaunch": prelaunch, "lab": lab, "prop_lab": plab, "diagnostics": diag,
+           "players": plogs, "dvp": dvp, "prop_hist": phist,
+           "prop_sd": {s: round(float(m.residual_std), 3) for s, m in pmodels.items()}}
     os.makedirs(config.DOCS_DATA_DIR, exist_ok=True)
     json.dump(out, open(f"{config.DOCS_DATA_DIR}/latest.json", "w"), indent=1, default=str)
     print(f"slate: {len(games_out)} games | official: {len(out['spreads'])} spreads, {len(out['totals'])} totals, "

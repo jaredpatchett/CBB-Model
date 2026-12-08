@@ -74,6 +74,26 @@ td{padding:10px 12px;border-bottom:1px solid var(--rule);font-size:13px}tr.click
 .dots{display:flex;gap:3px}.dot{font-size:9px;font-weight:800;width:22px;height:18px;display:inline-flex;align-items:center;justify-content:center;border-radius:4px}.dot.u{background:rgba(57,240,122,.2);color:var(--neon)}.dot.d{background:rgba(255,90,90,.2);color:var(--red)}
 .panel{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:16px 18px;margin-bottom:14px}.panel h3{margin:0 0 4px;font-family:var(--display);font-style:italic;font-weight:900;font-size:20px;text-transform:uppercase}.pn{font-size:11.5px;color:var(--muted);margin-bottom:10px}
 .mnav{display:none}
+.prow{display:grid;grid-template-columns:62px 1fr 96px 110px auto;gap:12px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--rule);border-left:3px solid var(--purple)}
+.prow.A{border-left-color:var(--neon)}.prow.C{border-left-color:var(--red)}.prow.off{border-left-color:var(--rule2)}.prow.open{background:#0d1512}
+.pr-main{cursor:pointer;min-width:0}.pr-num{text-align:right}.pr-act{display:flex;gap:5px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+.star{background:none;border:1px solid var(--rule2);color:var(--muted2);border-radius:7px;padding:4px 7px;cursor:pointer;font-size:12px}.star.on{color:var(--gold);border-color:rgba(255,210,74,.5)}
+.mu{display:inline-flex;align-items:center;justify-content:center;min-width:28px;font-size:11px;font-weight:900;border-radius:6px;padding:2px 6px;border:1px solid var(--rule2)}
+.mu.mAp{background:rgba(57,240,122,.25);color:var(--neon);border-color:var(--neon)}.mu.mA{background:rgba(57,240,122,.12);color:var(--neon);border-color:rgba(57,240,122,.55)}
+.mu.mB{color:var(--blue);border-color:rgba(94,200,255,.5)}.mu.mC{color:var(--amber);border-color:rgba(255,176,32,.45)}.mu.mD{color:var(--red);border-color:rgba(255,90,90,.5)}.mu.na{color:var(--muted2)}
+.cn{font-size:10px;opacity:.7;margin-left:3px}
+.pfilter{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:12px 16px;margin:14px 0}.pf-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.pf-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}.pf-g{display:flex;flex-direction:column;gap:3px}.pf-g .tabs{margin:0}.pf-l{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:800}
+select.f{background:var(--chip);border:1px solid var(--rule2);color:var(--text);border-radius:8px;padding:7px 8px;font-size:12px}
+.pdet{background:var(--panel2);border-bottom:1px solid var(--rule);padding:14px}.pd-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-bottom:12px}
+.pd-cell{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:9px 10px}.pd-l{font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:800}.pd-v{font-size:18px;font-weight:900;margin-top:3px}
+.pd-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pd-p{margin-bottom:12px}.pd-p h4{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--neon);margin:0 0 8px;font-weight:900}
+table.mini td,table.mini th{padding:5px 7px;font-size:12px}table.mini tr.dim td{opacity:.5}.glog td.hit{color:var(--neon);font-weight:800}.glog td.miss{color:var(--red);font-weight:800}
+.tscroll{overflow:auto;max-width:100%}.lchart{width:100%;height:92px;margin-top:8px;display:block}.pd-mu{display:flex;gap:10px;align-items:center;margin-bottom:6px}
+.wi{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.wi-out{margin-top:8px;font-size:13px}
+.favs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}.fav{background:var(--panel2);border:1px solid var(--rule);border-radius:10px;padding:10px}
+.slip-sum{display:flex;gap:16px;align-items:center;margin:10px 0}.prec{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.prec h4{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--neon);margin:0 0 4px}
+@media(max-width:900px){.prow{grid-template-columns:48px 1fr auto}.prow .pr-act{grid-column:1/-1;justify-content:flex-start}.pd-grid{grid-template-columns:repeat(2,1fr)}.pd-two{grid-template-columns:1fr}.prec{grid-template-columns:1fr 1fr}}
 .trk-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 14px}.trk-tools input.f{min-width:200px}
 .trow{display:grid;grid-template-columns:62px 1fr auto auto;gap:12px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--rule);border-left:3px solid var(--purple)}
 .trow.A{border-left-color:var(--neon)}.trow.C{border-left-color:var(--red)}.trow.off{opacity:.55}
@@ -197,15 +217,7 @@ function pageTotals(){var arr=S.totShow==='a'?D.totals.filter(function(p){return
   card('totals','TOTALS','tot',arr,'No official totals right now.')+
   '<div class="panel" style="margin-top:14px"><h3>Edge key &middot; unders</h3><div class="pn">How each edge size did in the backtest vs opening totals, by season.</div>'+edgeKey('total','under')+'</div>'+
   '<div class="panel"><h3>Edge key &middot; overs</h3>'+edgeKey('total','over')+'</div>';}
-function pageProps(){var mk=S.propMk,arr=D.props.filter(function(p){return (S.propShow==='official'?p.official:true)&&(mk==='ALL'||p.prop_market===mk);});
-  var mks=['ALL','Points','Rebounds','Assists','Threes'];
-  return '<div class="sh"><h2>Player Props</h2><span class="sub">points &middot; rebounds &middot; assists &middot; threes</span></div>'+
-   '<div class="pn" style="margin:0 0 10px">Since 11/25: Points props and props priced -150 or worse top out at &#127922; B (A&rsquo;s weren&rsquo;t beating the juice).</div>'+
-  '<div class="tabs">'+['official','all'].map(function(v){return '<button class="tab'+(S.propShow===v?' on':'')+'" onclick="window.__set(&quot;propShow&quot;,&quot;'+v+'&quot;)">'+(v==='official'?'Official':'All lines')+'</button>';}).join('')+'<span style="width:10px"></span>'+
-  mks.map(function(m){return '<button class="tab'+(mk===m?' on':'')+'" onclick="window.__set(&quot;propMk&quot;,&quot;'+m+'&quot;)">'+m+'</button>';}).join('')+'</div>'+
-  '<div class="card"><div class="grp"><span class="pill pr">PROPS</span> '+(S.propShow==='official'?'official plays':'every line the model priced')+'<span style="margin-left:auto">'+arr.length+'</span></div>'+
-  (arr.length?arr.slice(0,150).map(function(p){return playRow(p,D.props.indexOf(p),'props');}).join(''):'<div class="empty">No props posted yet. Books post college props mostly on bigger games, usually the day before.</div>')+'</div>'+
-  '<div class="pn" style="margin-top:10px">Every prop line is saved and graded from the box score. Backtest (Nov 11-17): &#128293; A&rsquo;s 45-22 (+25%), B&rsquo;s and C&rsquo;s lost. One early-season week, so treat props as watch-only until the live record backs it up.</div>';}
+/*__PROPS_JS__*/
 // ---- Tracker (12/2026, Rod: "a tracker of all the spreads, totals, and player props like the CFB model").
 // Two views. Model plays: every official play the model has made, logged and graded by the pipeline
 // (D.tracker, read from the play log), so it is the same on every device. My bets: what you tracked
@@ -361,7 +373,9 @@ def main():
     pp = f"{config.DOCS_DATA_DIR}/play_log_provisional_nov17-19.json"
     if os.path.exists(lp):
         data["tracker"] = play_log.tracker(play_log.load(lp), play_log.load(pp) if os.path.exists(pp) else None)
-    html = TEMPLATE.replace("__DATA__", json.dumps(data, default=str).replace("</", "<\\/"))
+    js_dir = os.path.join(os.path.dirname(__file__), "dashboard_js")
+    tpl = TEMPLATE.replace("/*__PROPS_JS__*/", open(os.path.join(js_dir, "props.js")).read())
+    html = tpl.replace("__DATA__", json.dumps(data, default=str).replace("</", "<\\/"))
     with open("docs/dashboard.html", "w") as f:
         f.write(html)
     with open("docs/index.html", "w") as f:
