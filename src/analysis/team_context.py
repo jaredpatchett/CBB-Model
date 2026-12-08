@@ -62,12 +62,36 @@ def team_logo(r):
     return f"https://a.espncdn.com/i/teamlogos/ncaa/500/{sid}.png"
 
 
+def espn_logos(resolve) -> dict:
+    """CBBD school -> {logo, color, color2, abbr} from ESPN's public college basketball team list
+    (the same ESPN-hosted images CFB gets via CFBD). resolve: 'School Mascot' -> CBBD school."""
+    import requests
+    r = requests.get("https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams",
+                     params={"limit": 1000}, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+    r.raise_for_status()
+    out = {}
+    for lg in (r.json().get("sports") or [{}])[0].get("leagues") or []:
+        for t in lg.get("teams") or []:
+            t = t.get("team") or {}
+            school = resolve(t.get("displayName") or "") or resolve(t.get("location") or "")
+            if not school or school in out:
+                continue
+            logos = t.get("logos") or []
+            out[school] = {"logo": logos[0].get("href") if logos else None, "color": t.get("color"),
+                           "color2": t.get("alternateColor"), "abbr": t.get("abbreviation")}
+    return out
+
+
 def team_table(states: dict, games: pd.DataFrame, teams: pd.DataFrame = None, players: pd.DataFrame = None) -> dict:
     """{'cats': [[key, label, unit, hib], ...], 'n': teams ranked, 'T': {school: {...}}}"""
     if not states:
         return {}
     df = pd.DataFrame.from_dict(states, orient="index")
     df["net"] = df["r_adj_off"] - df["r_adj_def"]
+    if teams is not None and len(teams) and "conference" in teams:     # D1 only (non-D1 opponents have games too)
+        d1 = set(teams.loc[teams["conference"].notna(), "school"])
+        if len(d1) > 200:
+            df = df[df.index.isin(d1)]
     df = df[df["games_prior"].fillna(0) >= 1]
     ranks = {}
     for k, _, _, hib in CATS:

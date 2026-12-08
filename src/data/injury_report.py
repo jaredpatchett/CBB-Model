@@ -124,7 +124,12 @@ def parse_covers_html(html: str, team_full_names: dict) -> list:
     walker.feed(html)
     injuries, team = [], None
     for kind, val in walker.tokens:
-        if kind in ("text", "team"):
+        # NCAAB (12/2026): every team section starts with a link to the team's page, so only those
+        # switch teams. Plain text and one-cell rows are notes ("Malone has suffered an ACL injury..."),
+        # and a note that starts with a school name must not be read as a new team.
+        if kind == "text":
+            continue
+        if kind == "team":
             school = team_full_names.get(_norm(val))
             if school:
                 team = school
@@ -133,9 +138,6 @@ def parse_covers_html(html: str, team_full_names: dict) -> list:
             continue
         cells = [c for c in val if c]
         if not cells:
-            continue
-        if len(cells) == 1 and team_full_names.get(_norm(cells[0])):
-            team = team_full_names[_norm(cells[0])]
             continue
         if len(cells) >= 3 and cells[0].lower() == "player":
             continue  # header row
@@ -160,6 +162,15 @@ def fetch_injuries(resolve) -> list:
     class _Names(dict):
         def get(self, k, d=None):
             return resolve(k) or d
+
+        def __getitem__(self, k):
+            v = resolve(k)
+            if v is None:
+                raise KeyError(k)
+            return v
+
+        def __contains__(self, k):
+            return resolve(k) is not None
     resp = requests.get(COVERS_URL, timeout=30, headers={
         "User-Agent": ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                        "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"),
