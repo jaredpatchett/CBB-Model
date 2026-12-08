@@ -6714,10 +6714,6 @@
     "fanduel": [
      102,
      -140
-    ],
-    "williamhill_us": [
-     104,
-     null
     ]
    },
    "usage": 25.6,
@@ -6831,6 +6827,62 @@
    "usage": 15.9,
    "per40": 8.0,
    "fav": false,
+   "new": false
+  },
+  {
+   "market": "prop",
+   "home": "Houston Cougars",
+   "away": "Alabama Crimson Tide",
+   "home_cbbd": "Houston",
+   "away_cbbd": "Alabama",
+   "kickoff": "2026-12-08T23:30:00Z",
+   "side": "under",
+   "line": 2.5,
+   "player": "Aden Holloway",
+   "prop_market": "Threes",
+   "athleteId": 92,
+   "model": 2.0,
+   "price": -120.0,
+   "edge": 25.1,
+   "tier": "20-30",
+   "tier_pts": 1,
+   "official": true,
+   "why_not": "",
+   "grade": "A",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Alabama",
+   "opponent": "Houston",
+   "hit_prob": 0.683,
+   "minutes": 28.4,
+   "avg": 2.4,
+   "games": 7,
+   "book": "williamhill_us",
+   "pos": "G",
+   "mu_score": 45,
+   "mu_letter": "C",
+   "sd": 0.991,
+   "p_over": 0.317,
+   "over_price": -113.0,
+   "under_price": -120.0,
+   "books": {
+    "williamhill_us": [
+     -113,
+     -120
+    ],
+    "betonlineag": [
+     -114,
+     -114
+    ],
+    "hardrockbet": [
+     105,
+     -150
+    ]
+   },
+   "usage": 18.4,
+   "per40": 3.6,
    "new": false
   },
   {
@@ -8505,6 +8557,110 @@
   },
   {
    "market": "prop",
+   "home": "Penn State Nittany Lions",
+   "away": "Nebraska Cornhuskers",
+   "home_cbbd": "Penn State",
+   "away_cbbd": "Nebraska",
+   "kickoff": "2026-12-09T01:00:00Z",
+   "side": "under",
+   "line": 18.5,
+   "player": "Pryce Sandfort",
+   "prop_market": "Points",
+   "athleteId": 5485,
+   "model": 16.9,
+   "price": -110.0,
+   "edge": 18.6,
+   "tier": "10-20",
+   "tier_pts": 0,
+   "official": true,
+   "why_not": "",
+   "grade": "B",
+   "cap": "",
+   "move": 1,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Nebraska",
+   "opponent": "Penn State",
+   "hit_prob": 0.621,
+   "minutes": 32.5,
+   "avg": 19.3,
+   "games": 9,
+   "book": "betmgm",
+   "pos": "F",
+   "mu_score": 54,
+   "mu_letter": "C",
+   "sd": 5.033,
+   "p_over": 0.379,
+   "over_price": -120.0,
+   "under_price": -110.0,
+   "books": {
+    "betmgm": [
+     -120,
+     -110
+    ]
+   },
+   "usage": 24.2,
+   "per40": 24.0,
+   "new": false
+  },
+  {
+   "market": "prop",
+   "home": "Penn State Nittany Lions",
+   "away": "Nebraska Cornhuskers",
+   "home_cbbd": "Penn State",
+   "away_cbbd": "Nebraska",
+   "kickoff": "2026-12-09T01:00:00Z",
+   "side": "under",
+   "line": 11.5,
+   "player": "Ivan Juric",
+   "prop_market": "Rebounds",
+   "athleteId": 201410,
+   "model": 11.1,
+   "price": 105.0,
+   "edge": 18.3,
+   "tier": "10-20",
+   "tier_pts": 0,
+   "official": true,
+   "why_not": "",
+   "grade": "B",
+   "cap": "",
+   "move": 1,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Penn State",
+   "opponent": "Nebraska",
+   "hit_prob": 0.577,
+   "minutes": 28.7,
+   "avg": 13.5,
+   "games": 9,
+   "book": "betmgm",
+   "pos": "F",
+   "mu_score": 20,
+   "mu_letter": "D",
+   "sd": 2.254,
+   "p_over": 0.423,
+   "over_price": -140.0,
+   "under_price": 105.0,
+   "books": {
+    "betmgm": [
+     -140,
+     105
+    ],
+    "williamhill_us": [
+     -139,
+     null
+    ],
+    "betonlineag": [
+     -110,
+     -118
+    ]
+   },
+   "usage": 25.6,
+   "per40": 19.5,
+   "new": false
+  },
+  {
+   "market": "prop",
    "home": "Duke Blue Devils",
    "away": "Georgia Bulldogs",
    "home_cbbd": "Duke",
@@ -9053,6 +9209,58 @@
   },
   {
    "market": "prop",
+   "home": "Houston Cougars",
+   "away": "Alabama Crimson Tide",
+   "home_cbbd": "Houston",
+   "away_cbbd": "Alabama",
+   "kickoff": "2026-12-08T23:30:00Z",
+   "side": "under",
+   "line": 1.5,
+   "player": "Amari Allen",
+   "prop_market": "Threes",
+   "athleteId": 197881,
+   "model": 1.3,
+   "price": -108.0,
+   "edge": 14.8,
+   "tier": "10-20",
+   "tier_pts": 0,
+   "official": true,
+   "why_not": "",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Alabama",
+   "opponent": "Houston",
+   "hit_prob": 0.596,
+   "minutes": 28.5,
+   "avg": 1.3,
+   "games": 9,
+   "book": "betonlineag",
+   "pos": "F",
+   "mu_score": 12,
+   "mu_letter": "D",
+   "sd": 0.991,
+   "p_over": 0.404,
+   "over_price": -125.0,
+   "under_price": -108.0,
+   "books": {
+    "williamhill_us": [
+     -125,
+     null
+    ],
+    "betonlineag": [
+     -120,
+     -108
+    ]
+   },
+   "usage": 21.7,
+   "per40": 1.9,
+   "new": false
+  },
+  {
+   "market": "prop",
    "home": "Wisconsin Badgers",
    "away": "Purdue Boilermakers",
    "home_cbbd": "Wisconsin",
@@ -9211,6 +9419,54 @@
    "usage": 24.9,
    "per40": 5.3,
    "fav": false,
+   "new": false
+  },
+  {
+   "market": "prop",
+   "home": "San Diego Toreros",
+   "away": "USC Trojans",
+   "home_cbbd": "San Diego",
+   "away_cbbd": "USC",
+   "kickoff": "2026-12-09T02:30:00Z",
+   "side": "under",
+   "line": 4.5,
+   "player": "Rodney Rice",
+   "prop_market": "Assists",
+   "athleteId": 3300,
+   "model": 4.4,
+   "price": 120.0,
+   "edge": 13.7,
+   "tier": "10-20",
+   "tier_pts": 0,
+   "official": true,
+   "why_not": "",
+   "grade": "B",
+   "cap": "",
+   "move": 1,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "USC",
+   "opponent": "San Diego",
+   "hit_prob": 0.517,
+   "minutes": 33.6,
+   "avg": 4.5,
+   "games": 10,
+   "book": "betonlineag",
+   "pos": "G",
+   "mu_score": 9,
+   "mu_letter": "D",
+   "sd": 1.353,
+   "p_over": 0.483,
+   "over_price": -156.0,
+   "under_price": 120.0,
+   "books": {
+    "betonlineag": [
+     -156,
+     120
+    ]
+   },
+   "usage": 24.9,
+   "per40": 5.3,
    "new": false
   },
   {
@@ -9377,19 +9633,19 @@
   },
   {
    "market": "prop",
-   "home": "Houston Cougars",
-   "away": "Alabama Crimson Tide",
-   "home_cbbd": "Houston",
-   "away_cbbd": "Alabama",
-   "kickoff": "2026-12-08T23:30:00Z",
+   "home": "Wisconsin Badgers",
+   "away": "Purdue Boilermakers",
+   "home_cbbd": "Wisconsin",
+   "away_cbbd": "Purdue",
+   "kickoff": "2026-12-09T02:00:00Z",
    "side": "under",
-   "line": 1.5,
-   "player": "Amari Allen",
-   "prop_market": "Threes",
-   "athleteId": 197881,
-   "model": 1.3,
-   "price": -114.0,
-   "edge": 11.9,
+   "line": 11.5,
+   "player": "Nolan Winter",
+   "prop_market": "Points",
+   "athleteId": 5416,
+   "model": 9.8,
+   "price": -130.0,
+   "edge": 12.1,
    "tier": "10-20",
    "tier_pts": 0,
    "official": true,
@@ -9399,11 +9655,11 @@
    "move": 0,
    "matchup": "tough D",
    "mu_pts": 1,
-   "team": "Alabama",
-   "opponent": "Houston",
-   "hit_prob": 0.596,
-   "minutes": 28.5,
-   "avg": 1.3,
+   "team": "Wisconsin",
+   "opponent": "Purdue",
+   "hit_prob": 0.633,
+   "minutes": 24.4,
+   "avg": 9.4,
    "games": 9,
    "book": "betonlineag",
    "pos": "F",
@@ -9420,8 +9676,8 @@
      null
     ],
     "betonlineag": [
-     -114,
-     -114
+     100,
+     -130
     ]
    },
    "usage": 21.7,
@@ -10646,6 +10902,57 @@
   },
   {
    "market": "prop",
+   "home": "Penn State Nittany Lions",
+   "away": "Nebraska Cornhuskers",
+   "home_cbbd": "Penn State",
+   "away_cbbd": "Nebraska",
+   "kickoff": "2026-12-09T01:00:00Z",
+   "side": "under",
+   "line": 4.5,
+   "player": "Pryce Sandfort",
+   "prop_market": "Threes",
+   "athleteId": 5485,
+   "model": 2.9,
+   "price": -152.0,
+   "edge": 56.7,
+   "tier": "30+",
+   "tier_pts": 1,
+   "official": false,
+   "why_not": "edge 40%+ (usually a data problem)",
+   "grade": "B",
+   "cap": "price -152 capped at B",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Nebraska",
+   "opponent": "Penn State",
+   "hit_prob": 0.945,
+   "minutes": 32.5,
+   "avg": 3.8,
+   "games": 9,
+   "book": "betonlineag",
+   "pos": "F",
+   "mu_score": 38,
+   "mu_letter": "D",
+   "sd": 0.991,
+   "p_over": 0.055,
+   "over_price": 119.0,
+   "under_price": -152.0,
+   "books": {
+    "williamhill_us": [
+     119,
+     null
+    ],
+    "betonlineag": [
+     117,
+     -152
+    ]
+   },
+   "usage": 24.2,
+   "per40": 4.7
+  },
+  {
+   "market": "prop",
    "home": "Minnesota Golden Gophers",
    "away": "Illinois Fighting Illini",
    "home_cbbd": "Minnesota",
@@ -10794,6 +11101,104 @@
    "usage": 18.1,
    "per40": 15.2,
    "fav": false
+  },
+  {
+   "market": "prop",
+   "home": "Penn State Nittany Lions",
+   "away": "Nebraska Cornhuskers",
+   "home_cbbd": "Penn State",
+   "away_cbbd": "Nebraska",
+   "kickoff": "2026-12-09T01:00:00Z",
+   "side": "under",
+   "line": 0.5,
+   "player": "Dasonte Bowen",
+   "prop_market": "Threes",
+   "athleteId": 2826,
+   "model": 0.5,
+   "price": 117.0,
+   "edge": 9.8,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Penn State",
+   "opponent": "Nebraska",
+   "hit_prob": 0.506,
+   "minutes": 29.1,
+   "avg": 0.7,
+   "games": 9,
+   "book": "betonlineag",
+   "pos": "G",
+   "mu_score": 12,
+   "mu_letter": "D",
+   "sd": 0.991,
+   "p_over": 0.494,
+   "over_price": -154.0,
+   "under_price": 117.0,
+   "books": {
+    "williamhill_us": [
+     -154,
+     null
+    ],
+    "betonlineag": [
+     -152,
+     117
+    ]
+   },
+   "usage": 20.7,
+   "per40": 1.0
+  },
+  {
+   "market": "prop",
+   "home": "Penn State Nittany Lions",
+   "away": "Nebraska Cornhuskers",
+   "home_cbbd": "Penn State",
+   "away_cbbd": "Nebraska",
+   "kickoff": "2026-12-09T01:00:00Z",
+   "side": "under",
+   "line": 9.5,
+   "player": "Cale Jacobsen",
+   "prop_market": "Points",
+   "athleteId": 5590,
+   "model": 7.2,
+   "price": -164.0,
+   "edge": 9.1,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Nebraska",
+   "opponent": "Penn State",
+   "hit_prob": 0.677,
+   "minutes": 27.6,
+   "avg": 7.3,
+   "games": 9,
+   "book": "betonlineag",
+   "pos": "G",
+   "mu_score": 85,
+   "mu_letter": "A",
+   "sd": 5.033,
+   "p_over": 0.323,
+   "over_price": 126.0,
+   "under_price": -164.0,
+   "books": {
+    "betonlineag": [
+     126,
+     -164
+    ]
+   },
+   "usage": 13.8,
+   "per40": 10.1
   },
   {
    "market": "prop",
@@ -11385,6 +11790,57 @@
    "usage": 24.0,
    "per40": 4.1,
    "fav": false
+  },
+  {
+   "market": "prop",
+   "home": "Penn State Nittany Lions",
+   "away": "Nebraska Cornhuskers",
+   "home_cbbd": "Penn State",
+   "away_cbbd": "Nebraska",
+   "kickoff": "2026-12-09T01:00:00Z",
+   "side": "under",
+   "line": 15.5,
+   "player": "Ivan Juric",
+   "prop_market": "Points",
+   "athleteId": 201410,
+   "model": 14.9,
+   "price": -114.0,
+   "edge": 3.3,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Penn State",
+   "opponent": "Nebraska",
+   "hit_prob": 0.551,
+   "minutes": 28.7,
+   "avg": 16.0,
+   "games": 9,
+   "book": "williamhill_us",
+   "pos": "F",
+   "mu_score": 49,
+   "mu_letter": "C",
+   "sd": 5.033,
+   "p_over": 0.449,
+   "over_price": -117.0,
+   "under_price": -114.0,
+   "books": {
+    "williamhill_us": [
+     -117,
+     -114
+    ],
+    "betonlineag": [
+     -122,
+     -106
+    ]
+   },
+   "usage": 25.6,
+   "per40": 22.4
   },
   {
    "market": "prop",
@@ -12409,6 +12865,65 @@
   },
   {
    "market": "prop",
+   "home": "Penn State Nittany Lions",
+   "away": "Nebraska Cornhuskers",
+   "home_cbbd": "Penn State",
+   "away_cbbd": "Nebraska",
+   "kickoff": "2026-12-09T01:00:00Z",
+   "side": "under",
+   "line": 11.5,
+   "player": "Brant Byers",
+   "prop_market": "Points",
+   "athleteId": 1340,
+   "model": 11.4,
+   "price": -115.0,
+   "edge": -4.6,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Penn State",
+   "opponent": "Nebraska",
+   "hit_prob": 0.51,
+   "minutes": 27.9,
+   "avg": 11.9,
+   "games": 7,
+   "book": "fanduel",
+   "pos": "F",
+   "mu_score": 49,
+   "mu_letter": "C",
+   "sd": 5.033,
+   "p_over": 0.49,
+   "over_price": -115.0,
+   "under_price": -115.0,
+   "books": {
+    "fanduel": [
+     -115,
+     -115
+    ],
+    "betmgm": [
+     -105,
+     -125
+    ],
+    "williamhill_us": [
+     -109,
+     -122
+    ],
+    "betonlineag": [
+     -103,
+     -125
+    ]
+   },
+   "usage": 19.6,
+   "per40": 17.0
+  },
+  {
+   "market": "prop",
    "home": "Houston Cougars",
    "away": "Alabama Crimson Tide",
    "home_cbbd": "Houston",
@@ -12459,6 +12974,100 @@
    "usage": 22.2,
    "per40": 2.8,
    "fav": false
+  },
+  {
+   "market": "prop",
+   "home": "Minnesota Golden Gophers",
+   "away": "Illinois Fighting Illini",
+   "home_cbbd": "Minnesota",
+   "away_cbbd": "Illinois",
+   "kickoff": "2026-12-09T00:00:00Z",
+   "side": "under",
+   "line": 1.5,
+   "player": "Tomislav Ivisic",
+   "prop_market": "Threes",
+   "athleteId": 5640,
+   "model": 1.5,
+   "price": -114.0,
+   "edge": -5.2,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Illinois",
+   "opponent": "Minnesota",
+   "hit_prob": 0.505,
+   "minutes": 20.8,
+   "avg": 1.7,
+   "games": 9,
+   "book": "betonlineag",
+   "pos": "C",
+   "mu_score": 26,
+   "mu_letter": "D",
+   "sd": 0.991,
+   "p_over": 0.495,
+   "over_price": -114.0,
+   "under_price": -114.0,
+   "books": {
+    "betonlineag": [
+     -114,
+     -114
+    ]
+   },
+   "usage": 23.7,
+   "per40": 3.2
+  },
+  {
+   "market": "prop",
+   "home": "Houston Cougars",
+   "away": "Alabama Crimson Tide",
+   "home_cbbd": "Houston",
+   "away_cbbd": "Alabama",
+   "kickoff": "2026-12-08T23:30:00Z",
+   "side": "under",
+   "line": 10.5,
+   "player": "Joseph Tugler",
+   "prop_market": "Points",
+   "athleteId": 112,
+   "model": 10.4,
+   "price": -117.0,
+   "edge": -5.3,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Houston",
+   "opponent": "Alabama",
+   "hit_prob": 0.511,
+   "minutes": 28.7,
+   "avg": 8.8,
+   "games": 10,
+   "book": "williamhill_us",
+   "pos": "F",
+   "mu_score": 8,
+   "mu_letter": "D",
+   "sd": 5.033,
+   "p_over": 0.489,
+   "over_price": -114.0,
+   "under_price": -117.0,
+   "books": {
+    "williamhill_us": [
+     -114,
+     -117
+    ]
+   },
+   "usage": 17.7,
+   "per40": 12.0
   },
   {
    "market": "prop",
@@ -12705,7 +13314,7 @@
    "under_price": 130.0,
    "books": {
     "williamhill_us": [
-     -164,
+     -173,
      null
     ],
     "betonlineag": [
@@ -14575,6 +15184,62 @@
    "away_cbbd": "Purdue",
    "kickoff": "2026-12-09T02:00:00Z",
    "side": "under",
+   "line": 6.5,
+   "player": "Daniel Jacobsen",
+   "prop_market": "Rebounds",
+   "athleteId": 367,
+   "model": 5.6,
+   "price": -158.0,
+   "edge": 6.4,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Purdue",
+   "opponent": "Wisconsin",
+   "hit_prob": 0.652,
+   "minutes": 27.4,
+   "avg": 5.7,
+   "games": 10,
+   "book": "fanduel",
+   "pos": "C",
+   "mu_score": 48,
+   "mu_letter": "C",
+   "sd": 2.254,
+   "p_over": 0.348,
+   "over_price": 112.0,
+   "under_price": -158.0,
+   "books": {
+    "fanduel": [
+     112,
+     -158
+    ],
+    "williamhill_us": [
+     -134,
+     null
+    ],
+    "betonlineag": [
+     -102,
+     -127
+    ]
+   },
+   "usage": 18.4,
+   "per40": 8.5,
+   "new": false
+  },
+  {
+   "market": "prop",
+   "home": "Wisconsin Badgers",
+   "away": "Purdue Boilermakers",
+   "home_cbbd": "Wisconsin",
+   "away_cbbd": "Purdue",
+   "kickoff": "2026-12-09T02:00:00Z",
+   "side": "under",
    "line": 4.5,
    "player": "Caden Pierce",
    "prop_market": "Rebounds",
@@ -15343,6 +16008,54 @@
    "away_cbbd": "USC",
    "kickoff": "2026-12-09T02:30:00Z",
    "side": "under",
+   "line": 5.5,
+   "player": "Rodney Rice",
+   "prop_market": "Assists",
+   "athleteId": 3300,
+   "model": 4.4,
+   "price": NaN,
+   "edge": NaN,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "line too small",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "USC",
+   "opponent": "San Diego",
+   "hit_prob": 0.783,
+   "minutes": 33.6,
+   "avg": 4.5,
+   "games": 10,
+   "book": "williamhill_us",
+   "pos": "G",
+   "mu_score": 9,
+   "mu_letter": "D",
+   "sd": 1.353,
+   "p_over": 0.217,
+   "over_price": 103.0,
+   "under_price": null,
+   "books": {
+    "williamhill_us": [
+     103,
+     null
+    ]
+   },
+   "usage": 24.9,
+   "per40": 5.3,
+   "new": false
+  },
+  {
+   "market": "prop",
+   "home": "San Diego Toreros",
+   "away": "USC Trojans",
+   "home_cbbd": "San Diego",
+   "away_cbbd": "USC",
+   "kickoff": "2026-12-09T02:30:00Z",
+   "side": "under",
    "line": 2.5,
    "player": "Marqui Worthy Jr.",
    "prop_market": "Assists",
@@ -15597,17 +16310,17 @@
    "away_cbbd": "USC",
    "kickoff": "2026-12-09T02:30:00Z",
    "side": "under",
-   "line": 17.5,
+   "line": 16.5,
    "player": "Rodney Rice",
    "prop_market": "Points",
    "athleteId": 3300,
    "model": 15.6,
-   "price": NaN,
-   "edge": NaN,
+   "price": -118.0,
+   "edge": 5.3,
    "tier": null,
    "tier_pts": 0,
    "official": false,
-   "why_not": "line too small",
+   "why_not": "edge too small",
    "grade": "B",
    "cap": "",
    "move": 0,
@@ -15615,23 +16328,27 @@
    "mu_pts": 1,
    "team": "USC",
    "opponent": "San Diego",
-   "hit_prob": 0.646,
+   "hit_prob": 0.57,
    "minutes": 33.6,
    "avg": 16.5,
    "games": 10,
-   "book": "williamhill_us",
+   "book": "betonlineag",
    "pos": "G",
    "pos_est": false,
    "mu_score": 13,
    "mu_letter": "D",
    "sd": 5.033,
-   "p_over": 0.354,
-   "over_price": -104.0,
-   "under_price": null,
+   "p_over": 0.43,
+   "over_price": -130.0,
+   "under_price": -118.0,
    "books": {
     "williamhill_us": [
-     -104,
+     -130,
      null
+    ],
+    "betonlineag": [
+     -110,
+     -118
     ]
    },
    "usage": 24.9,
@@ -15909,8 +16626,8 @@
    "prop_market": "Assists",
    "athleteId": 233259,
    "model": 0.9,
-   "price": -200.0,
-   "edge": 2.6,
+   "price": -208.0,
+   "edge": 1.3,
    "tier": null,
    "tier_pts": 0,
    "official": false,
@@ -15933,12 +16650,12 @@
    "mu_letter": "B",
    "sd": 1.353,
    "p_over": 0.316,
-   "over_price": 152.0,
-   "under_price": -200.0,
+   "over_price": 158.0,
+   "under_price": -208.0,
    "books": {
     "betonlineag": [
-     152,
-     -200
+     158,
+     -208
     ]
    },
    "usage": 19.8,
@@ -17214,6 +17931,57 @@
   },
   {
    "market": "prop",
+   "home": "Penn State Nittany Lions",
+   "away": "Nebraska Cornhuskers",
+   "home_cbbd": "Penn State",
+   "away_cbbd": "Nebraska",
+   "kickoff": "2026-12-09T01:00:00Z",
+   "side": "under",
+   "line": 5.5,
+   "player": "Pryce Sandfort",
+   "prop_market": "Rebounds",
+   "athleteId": 5485,
+   "model": 5.1,
+   "price": -143.0,
+   "edge": -1.8,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "B",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": 1,
+   "team": "Nebraska",
+   "opponent": "Penn State",
+   "hit_prob": 0.578,
+   "minutes": 32.5,
+   "avg": 5.4,
+   "games": 9,
+   "book": "betonlineag",
+   "pos": "F",
+   "mu_score": 22,
+   "mu_letter": "D",
+   "sd": 2.254,
+   "p_over": 0.422,
+   "over_price": 105.0,
+   "under_price": -143.0,
+   "books": {
+    "williamhill_us": [
+     105,
+     null
+    ],
+    "betonlineag": [
+     110,
+     -143
+    ]
+   },
+   "usage": 24.2,
+   "per40": 6.8
+  },
+  {
+   "market": "prop",
    "home": "San Diego Toreros",
    "away": "USC Trojans",
    "home_cbbd": "San Diego",
@@ -18164,6 +18932,210 @@
    "avg": 17.4,
    "games": 9,
    "book": "betonlineag",
+   "pos": "G",
+   "mu_score": 44,
+   "mu_letter": "C",
+   "sd": 2.254,
+   "p_over": 0.549,
+   "over_price": -104.0,
+   "under_price": -123.0,
+   "books": {
+    "williamhill_us": [
+     -104,
+     null
+    ],
+    "betonlineag": [
+     -105,
+     -123
+    ]
+   },
+   "usage": 18.3,
+   "per40": 7.1
+  },
+  {
+   "market": "prop",
+   "home": "Wisconsin Badgers",
+   "away": "Purdue Boilermakers",
+   "home_cbbd": "Wisconsin",
+   "away_cbbd": "Purdue",
+   "kickoff": "2026-12-09T02:00:00Z",
+   "side": "over",
+   "line": 6.5,
+   "player": "Nolan Winter",
+   "prop_market": "Rebounds",
+   "athleteId": 5416,
+   "model": 6.5,
+   "price": 112,
+   "edge": 7.6,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Wisconsin",
+   "opponent": "Purdue",
+   "hit_prob": 0.507,
+   "minutes": 24.4,
+   "avg": 6.6,
+   "games": 9,
+   "book": "fanduel",
+   "pos": "F",
+   "mu_score": 2,
+   "mu_letter": "D",
+   "sd": 2.254,
+   "p_over": 0.507,
+   "over_price": 112.0,
+   "under_price": -158.0,
+   "books": {
+    "fanduel": [
+     112,
+     -158
+    ],
+    "williamhill_us": [
+     104,
+     -139
+    ],
+    "betonlineag": [
+     110,
+     -143
+    ]
+   },
+   "usage": 20.5,
+   "per40": 10.8
+  },
+  {
+   "market": "prop",
+   "home": "Wisconsin Badgers",
+   "away": "Purdue Boilermakers",
+   "home_cbbd": "Wisconsin",
+   "away_cbbd": "Purdue",
+   "kickoff": "2026-12-09T02:00:00Z",
+   "side": "over",
+   "line": 3.5,
+   "player": "Owen Foxwell",
+   "prop_market": "Rebounds",
+   "athleteId": 233751,
+   "model": 3.7,
+   "price": 101,
+   "edge": 7.0,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Wisconsin",
+   "opponent": "Purdue",
+   "hit_prob": 0.532,
+   "minutes": 29.4,
+   "avg": 3.6,
+   "games": 9,
+   "book": "betonlineag",
+   "pos": null,
+   "mu_score": null,
+   "mu_letter": null,
+   "sd": 2.254,
+   "p_over": 0.532,
+   "over_price": 101.0,
+   "under_price": -130.0,
+   "books": {
+    "williamhill_us": [
+     101,
+     null
+    ],
+    "betonlineag": [
+     100,
+     -130
+    ]
+   },
+   "usage": 23.1,
+   "per40": 5.0
+  },
+  {
+   "market": "prop",
+   "home": "San Diego Toreros",
+   "away": "USC Trojans",
+   "home_cbbd": "San Diego",
+   "away_cbbd": "USC",
+   "kickoff": "2026-12-09T02:30:00Z",
+   "side": "over",
+   "line": 10.5,
+   "player": "Dusty Stromer",
+   "prop_market": "Points",
+   "athleteId": 181,
+   "model": 11.5,
+   "price": -120,
+   "edge": 6.7,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "San Diego",
+   "opponent": "USC",
+   "hit_prob": 0.582,
+   "minutes": 32.7,
+   "avg": 11.8,
+   "games": 10,
+   "book": "betonlineag",
+   "pos": "G",
+   "mu_score": 21,
+   "mu_letter": "D",
+   "sd": 5.033,
+   "p_over": 0.582,
+   "over_price": -120.0,
+   "under_price": -108.0,
+   "books": {
+    "betonlineag": [
+     -120,
+     -108
+    ]
+   },
+   "usage": 19.3,
+   "per40": 14.3
+  },
+  {
+   "market": "prop",
+   "home": "Minnesota Golden Gophers",
+   "away": "Illinois Fighting Illini",
+   "home_cbbd": "Minnesota",
+   "away_cbbd": "Illinois",
+   "kickoff": "2026-12-09T00:00:00Z",
+   "side": "over",
+   "line": 15.5,
+   "player": "Jaylen Crocker-Johnson",
+   "prop_market": "Points",
+   "athleteId": 6785,
+   "model": 15.9,
+   "price": -101,
+   "edge": 6.4,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Minnesota",
+   "opponent": "Illinois",
+   "hit_prob": 0.535,
+   "minutes": 29.8,
+   "avg": 17.4,
+   "games": 9,
+   "book": "betonlineag",
    "pos": "F",
    "pos_est": false,
    "mu_score": 5,
@@ -18406,6 +19378,108 @@
   },
   {
    "market": "prop",
+   "home": "Duke Blue Devils",
+   "away": "Georgia Bulldogs",
+   "home_cbbd": "Duke",
+   "away_cbbd": "Georgia",
+   "kickoff": "2026-12-09T02:00:00Z",
+   "side": "over",
+   "line": 1.5,
+   "player": "Kyan Evans",
+   "prop_market": "Threes",
+   "athleteId": 6786,
+   "model": 1.9,
+   "price": -175,
+   "edge": 6.0,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Minnesota",
+   "opponent": "Illinois",
+   "hit_prob": 0.675,
+   "minutes": 33.7,
+   "avg": 2.0,
+   "games": 9,
+   "book": "betonlineag",
+   "pos": "G",
+   "mu_score": 70,
+   "mu_letter": "B",
+   "sd": 1.353,
+   "p_over": 0.662,
+   "over_price": -170.0,
+   "under_price": 122.0,
+   "books": {
+    "williamhill_us": [
+     -170,
+     null
+    ],
+    "betonlineag": [
+     -159,
+     122
+    ]
+   },
+   "usage": 17.4,
+   "per40": 3.5
+  },
+  {
+   "market": "prop",
+   "home": "Wisconsin Badgers",
+   "away": "Purdue Boilermakers",
+   "home_cbbd": "Wisconsin",
+   "away_cbbd": "Purdue",
+   "kickoff": "2026-12-09T02:00:00Z",
+   "side": "over",
+   "line": 2.5,
+   "player": "Luke Ertel",
+   "prop_market": "Rebounds",
+   "athleteId": 231917,
+   "model": 2.8,
+   "price": -109,
+   "edge": 5.0,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Purdue",
+   "opponent": "Wisconsin",
+   "hit_prob": 0.548,
+   "minutes": 21.2,
+   "avg": 2.8,
+   "games": 10,
+   "book": "betonlineag",
+   "pos": null,
+   "mu_score": null,
+   "mu_letter": null,
+   "sd": 2.254,
+   "p_over": 0.548,
+   "over_price": -109.0,
+   "under_price": -118.0,
+   "books": {
+    "williamhill_us": [
+     -109,
+     null
+    ],
+    "betonlineag": [
+     -110,
+     -118
+    ]
+   },
+   "usage": 24.9,
+   "per40": 6.1
+  },
+  {
+   "market": "prop",
    "home": "Houston Cougars",
    "away": "Alabama Crimson Tide",
    "home_cbbd": "Houston",
@@ -18562,6 +19636,108 @@
    "usage": 16.3,
    "per40": 11.7,
    "fav": false
+  },
+  {
+   "market": "prop",
+   "home": "Penn State Nittany Lions",
+   "away": "Nebraska Cornhuskers",
+   "home_cbbd": "Penn State",
+   "away_cbbd": "Nebraska",
+   "kickoff": "2026-12-09T01:00:00Z",
+   "side": "over",
+   "line": 3.5,
+   "player": "Braden Frager",
+   "prop_market": "Rebounds",
+   "athleteId": 5587,
+   "model": 3.8,
+   "price": -112,
+   "edge": 4.8,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Nebraska",
+   "opponent": "Penn State",
+   "hit_prob": 0.553,
+   "minutes": 29.8,
+   "avg": 3.6,
+   "games": 9,
+   "book": "betonlineag",
+   "pos": "F",
+   "mu_score": 78,
+   "mu_letter": "B",
+   "sd": 2.254,
+   "p_over": 0.553,
+   "over_price": -112.0,
+   "under_price": -125.0,
+   "books": {
+    "williamhill_us": [
+     -112,
+     null
+    ],
+    "betonlineag": [
+     -103,
+     -125
+    ]
+   },
+   "usage": 23.9,
+   "per40": 4.8
+  },
+  {
+   "market": "prop",
+   "home": "Wisconsin Badgers",
+   "away": "Purdue Boilermakers",
+   "home_cbbd": "Wisconsin",
+   "away_cbbd": "Purdue",
+   "kickoff": "2026-12-09T02:00:00Z",
+   "side": "over",
+   "line": 5.5,
+   "player": "Caden Pierce",
+   "prop_market": "Points",
+   "athleteId": 3383,
+   "model": 5.6,
+   "price": 105,
+   "edge": 4.6,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Purdue",
+   "opponent": "Wisconsin",
+   "hit_prob": 0.51,
+   "minutes": 21.7,
+   "avg": 5.7,
+   "games": 10,
+   "book": "betonlineag",
+   "pos": "F",
+   "mu_score": 9,
+   "mu_letter": "D",
+   "sd": 5.033,
+   "p_over": 0.51,
+   "over_price": 105.0,
+   "under_price": -130.0,
+   "books": {
+    "williamhill_us": [
+     105,
+     null
+    ],
+    "betonlineag": [
+     100,
+     -130
+    ]
+   },
+   "usage": 16.3,
+   "per40": 11.7
   },
   {
    "market": "prop",
@@ -18728,6 +19904,112 @@
   },
   {
    "market": "prop",
+   "home": "Duke Blue Devils",
+   "away": "Georgia Bulldogs",
+   "home_cbbd": "Duke",
+   "away_cbbd": "Georgia",
+   "kickoff": "2026-12-09T02:00:00Z",
+   "side": "over",
+   "line": 1.5,
+   "player": "Marcus Millender",
+   "prop_market": "Threes",
+   "athleteId": 5229,
+   "model": 1.7,
+   "price": -121,
+   "edge": 4.2,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Georgia",
+   "opponent": "Duke",
+   "hit_prob": 0.571,
+   "minutes": 32.7,
+   "avg": 1.6,
+   "games": 8,
+   "book": "betonlineag",
+   "pos": "G",
+   "mu_score": 6,
+   "mu_letter": "D",
+   "sd": 0.991,
+   "p_over": 0.571,
+   "over_price": -121.0,
+   "under_price": -109.0,
+   "books": {
+    "williamhill_us": [
+     -121,
+     null
+    ],
+    "betonlineag": [
+     -119,
+     -109
+    ],
+    "hardrockbet": [
+     110,
+     -155
+    ]
+   },
+   "usage": 19.4,
+   "per40": 2.1
+  },
+  {
+   "market": "prop",
+   "home": "Wisconsin Badgers",
+   "away": "Purdue Boilermakers",
+   "home_cbbd": "Wisconsin",
+   "away_cbbd": "Purdue",
+   "kickoff": "2026-12-09T02:00:00Z",
+   "side": "over",
+   "line": 3.5,
+   "player": "Braeden Carrington",
+   "prop_market": "Rebounds",
+   "athleteId": 4402,
+   "model": 4.0,
+   "price": -129,
+   "edge": 3.5,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Wisconsin",
+   "opponent": "Purdue",
+   "hit_prob": 0.583,
+   "minutes": 28.3,
+   "avg": 4.1,
+   "games": 9,
+   "book": "betonlineag",
+   "pos": "G",
+   "mu_score": 62,
+   "mu_letter": "B",
+   "sd": 2.254,
+   "p_over": 0.583,
+   "over_price": -129.0,
+   "under_price": -102.0,
+   "books": {
+    "williamhill_us": [
+     -129,
+     null
+    ],
+    "betonlineag": [
+     -127,
+     -102
+    ]
+   },
+   "usage": 19.5,
+   "per40": 6.0
+  },
+  {
+   "market": "prop",
    "home": "Minnesota Golden Gophers",
    "away": "Illinois Fighting Illini",
    "home_cbbd": "Minnesota",
@@ -18885,6 +20167,104 @@
    "away_cbbd": "Illinois",
    "kickoff": "2026-12-09T00:00:00Z",
    "side": "over",
+   "line": 0.5,
+   "player": "Nolan Winter",
+   "prop_market": "Threes",
+   "athleteId": 5416,
+   "model": 0.8,
+   "price": -150,
+   "edge": 2.4,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Wisconsin",
+   "opponent": "Purdue",
+   "hit_prob": 0.614,
+   "minutes": 24.4,
+   "avg": 0.5,
+   "games": 9,
+   "book": "betonlineag",
+   "pos": "F",
+   "mu_score": 27,
+   "mu_letter": "D",
+   "sd": 0.991,
+   "p_over": 0.614,
+   "over_price": -150.0,
+   "under_price": 115.0,
+   "books": {
+    "williamhill_us": [
+     -150,
+     null
+    ],
+    "betonlineag": [
+     -149,
+     115
+    ]
+   },
+   "usage": 20.5,
+   "per40": 0.8
+  },
+  {
+   "market": "prop",
+   "home": "Duke Blue Devils",
+   "away": "Georgia Bulldogs",
+   "home_cbbd": "Duke",
+   "away_cbbd": "Georgia",
+   "kickoff": "2026-12-09T02:00:00Z",
+   "side": "over",
+   "line": 5.5,
+   "player": "Kanon Catchings",
+   "prop_market": "Rebounds",
+   "athleteId": 6785,
+   "model": 7.1,
+   "price": -145,
+   "edge": 2.0,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Minnesota",
+   "opponent": "Illinois",
+   "hit_prob": 0.604,
+   "minutes": 29.8,
+   "avg": 7.2,
+   "games": 9,
+   "book": "betmgm",
+   "pos": "F",
+   "mu_score": 54,
+   "mu_letter": "C",
+   "sd": 2.254,
+   "p_over": 0.621,
+   "over_price": -155.0,
+   "under_price": 115.0,
+   "books": {
+    "betmgm": [
+     -155,
+     115
+    ]
+   },
+   "usage": 31.6,
+   "per40": 9.3
+  },
+  {
+   "market": "prop",
+   "home": "Minnesota Golden Gophers",
+   "away": "Illinois Fighting Illini",
+   "home_cbbd": "Minnesota",
+   "away_cbbd": "Illinois",
+   "kickoff": "2026-12-09T00:00:00Z",
+   "side": "over",
    "line": 6.5,
    "player": "Jaylen Crocker-Johnson",
    "prop_market": "Rebounds",
@@ -18982,6 +20362,57 @@
    "usage": 19.3,
    "per40": 1.7,
    "fav": false
+  },
+  {
+   "market": "prop",
+   "home": "San Diego Toreros",
+   "away": "USC Trojans",
+   "home_cbbd": "San Diego",
+   "away_cbbd": "USC",
+   "kickoff": "2026-12-09T02:30:00Z",
+   "side": "over",
+   "line": 1.5,
+   "player": "Dusty Stromer",
+   "prop_market": "Threes",
+   "athleteId": 181,
+   "model": 1.5,
+   "price": 109,
+   "edge": 1.9,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "San Diego",
+   "opponent": "USC",
+   "hit_prob": 0.488,
+   "minutes": 32.7,
+   "avg": 1.4,
+   "games": 10,
+   "book": "betonlineag",
+   "pos": "G",
+   "mu_score": 13,
+   "mu_letter": "D",
+   "sd": 0.991,
+   "p_over": 0.488,
+   "over_price": 109.0,
+   "under_price": -147.0,
+   "books": {
+    "williamhill_us": [
+     109,
+     null
+    ],
+    "betonlineag": [
+     113,
+     -147
+    ]
+   },
+   "usage": 19.3,
+   "per40": 1.7
   },
   {
    "market": "prop",
@@ -19141,6 +20572,61 @@
    "usage": 24.5,
    "per40": 2.6,
    "fav": false
+  },
+  {
+   "market": "prop",
+   "home": "Minnesota Golden Gophers",
+   "away": "Illinois Fighting Illini",
+   "home_cbbd": "Minnesota",
+   "away_cbbd": "Illinois",
+   "kickoff": "2026-12-09T00:00:00Z",
+   "side": "over",
+   "line": 12.5,
+   "player": "Kyan Evans",
+   "prop_market": "Points",
+   "athleteId": 6786,
+   "model": 12.5,
+   "price": 102,
+   "edge": 1.6,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Minnesota",
+   "opponent": "Illinois",
+   "hit_prob": 0.503,
+   "minutes": 33.7,
+   "avg": 12.6,
+   "games": 9,
+   "book": "betonlineag",
+   "pos": "G",
+   "mu_score": 6,
+   "mu_letter": "D",
+   "sd": 0.991,
+   "p_over": 0.612,
+   "over_price": -152.0,
+   "under_price": 109.0,
+   "books": {
+    "williamhill_us": [
+     -152,
+     null
+    ],
+    "betonlineag": [
+     -141,
+     109
+    ],
+    "hardrockbet": [
+     -125,
+     -110
+    ]
+   },
+   "usage": 24.5,
+   "per40": 2.6
   },
   {
    "market": "prop",
@@ -20173,6 +21659,227 @@
   },
   {
    "market": "prop",
+   "home": "Houston Cougars",
+   "away": "Alabama Crimson Tide",
+   "home_cbbd": "Houston",
+   "away_cbbd": "Alabama",
+   "kickoff": "2026-12-08T23:30:00Z",
+   "side": "over",
+   "line": 18.5,
+   "player": "Mercy Miller",
+   "prop_market": "Points",
+   "athleteId": 120,
+   "model": 18.7,
+   "price": -114,
+   "edge": -3.2,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 1,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Houston",
+   "opponent": "Alabama",
+   "hit_prob": 0.516,
+   "minutes": 30.4,
+   "avg": 21.6,
+   "games": 10,
+   "book": "fanduel",
+   "pos": "G",
+   "mu_score": 49,
+   "mu_letter": "C",
+   "sd": 5.033,
+   "p_over": 0.516,
+   "over_price": -114.0,
+   "under_price": -114.0,
+   "books": {
+    "fanduel": [
+     -114,
+     -114
+    ],
+    "betmgm": [
+     -120,
+     -111
+    ],
+    "williamhill_us": [
+     -110,
+     -121
+    ],
+    "bovada": [
+     -120,
+     -120
+    ],
+    "betonlineag": [
+     100,
+     -130
+    ],
+    "hardrockbet": [
+     -105,
+     -125
+    ]
+   },
+   "usage": 26.1,
+   "per40": 27.8,
+   "new": false
+  },
+  {
+   "market": "prop",
+   "home": "Minnesota Golden Gophers",
+   "away": "Illinois Fighting Illini",
+   "home_cbbd": "Minnesota",
+   "away_cbbd": "Illinois",
+   "kickoff": "2026-12-09T00:00:00Z",
+   "side": "over",
+   "line": 13.5,
+   "player": "Isaac Asuma",
+   "prop_market": "Points",
+   "athleteId": 8311,
+   "model": 14.0,
+   "price": -125,
+   "edge": -3.3,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Minnesota",
+   "opponent": "Illinois",
+   "hit_prob": 0.537,
+   "minutes": 33.5,
+   "avg": 14.1,
+   "games": 9,
+   "book": "fanduel",
+   "pos": "G",
+   "mu_score": 41,
+   "mu_letter": "C",
+   "sd": 5.033,
+   "p_over": 0.537,
+   "over_price": -125.0,
+   "under_price": -104.0,
+   "books": {
+    "fanduel": [
+     -125,
+     -104
+    ],
+    "betonlineag": [
+     -114,
+     -114
+    ],
+    "hardrockbet": [
+     -115,
+     -115
+    ]
+   },
+   "usage": 23.3,
+   "per40": 17.2
+  },
+  {
+   "market": "prop",
+   "home": "St. John's Red Storm",
+   "away": "Wagner Seahawks",
+   "home_cbbd": "St. John's",
+   "away_cbbd": "Wagner",
+   "kickoff": "2026-12-08T23:30:00Z",
+   "side": "over",
+   "line": 1.5,
+   "player": "Tounde Yessoufou",
+   "prop_market": "Threes",
+   "athleteId": 198155,
+   "model": 1.7,
+   "price": -139,
+   "edge": -3.6,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "St. John's",
+   "opponent": "Wagner",
+   "hit_prob": 0.561,
+   "minutes": 25.2,
+   "avg": 1.7,
+   "games": 10,
+   "book": "betonlineag",
+   "pos": "G",
+   "mu_score": 39,
+   "mu_letter": "D",
+   "sd": 0.991,
+   "p_over": 0.561,
+   "over_price": -139.0,
+   "under_price": -104.0,
+   "books": {
+    "williamhill_us": [
+     -139,
+     null
+    ],
+    "betonlineag": [
+     -123,
+     -104
+    ]
+   },
+   "usage": 24.0,
+   "per40": 3.0
+  },
+  {
+   "market": "prop",
+   "home": "St. John's Red Storm",
+   "away": "Wagner Seahawks",
+   "home_cbbd": "St. John's",
+   "away_cbbd": "Wagner",
+   "kickoff": "2026-12-08T23:30:00Z",
+   "side": "over",
+   "line": 14.5,
+   "player": "Ian Jackson",
+   "prop_market": "Points",
+   "athleteId": 243,
+   "model": 13.9,
+   "price": 113,
+   "edge": -4.0,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "St. John's",
+   "opponent": "Wagner",
+   "hit_prob": 0.451,
+   "minutes": 24.5,
+   "avg": 14.3,
+   "games": 10,
+   "book": "betonlineag",
+   "pos": "G",
+   "mu_score": 37,
+   "mu_letter": "D",
+   "sd": 5.033,
+   "p_over": 0.451,
+   "over_price": 113.0,
+   "under_price": -147.0,
+   "books": {
+    "betonlineag": [
+     113,
+     -147
+    ]
+   },
+   "usage": 27.2,
+   "per40": 23.3
+  },
+  {
+   "market": "prop",
    "home": "Duke Blue Devils",
    "away": "Georgia Bulldogs",
    "home_cbbd": "Duke",
@@ -20284,6 +21991,53 @@
    "usage": 31.9,
    "per40": 1.0,
    "fav": false
+  },
+  {
+   "market": "prop",
+   "home": "Minnesota Golden Gophers",
+   "away": "Illinois Fighting Illini",
+   "home_cbbd": "Minnesota",
+   "away_cbbd": "Illinois",
+   "kickoff": "2026-12-09T00:00:00Z",
+   "side": "over",
+   "line": 0.5,
+   "player": "Andrej Stojakovic",
+   "prop_market": "Threes",
+   "athleteId": 7384,
+   "model": 0.8,
+   "price": -192,
+   "edge": -4.2,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Illinois",
+   "opponent": "Minnesota",
+   "hit_prob": 0.63,
+   "minutes": 27.2,
+   "avg": 0.7,
+   "games": 9,
+   "book": "betonlineag",
+   "pos": "G",
+   "mu_score": 15,
+   "mu_letter": "D",
+   "sd": 0.991,
+   "p_over": 0.63,
+   "over_price": -192.0,
+   "under_price": 147.0,
+   "books": {
+    "betonlineag": [
+     -192,
+     147
+    ]
+   },
+   "usage": 31.9,
+   "per40": 1.0
   },
   {
    "market": "prop",
@@ -20451,6 +22205,109 @@
    "usage": 15.1,
    "per40": 21.2,
    "fav": false
+  },
+  {
+   "market": "prop",
+   "home": "Minnesota Golden Gophers",
+   "away": "Illinois Fighting Illini",
+   "home_cbbd": "Minnesota",
+   "away_cbbd": "Illinois",
+   "kickoff": "2026-12-09T00:00:00Z",
+   "side": "over",
+   "line": 10.5,
+   "player": "Ethan Brown",
+   "prop_market": "Points",
+   "athleteId": 224737,
+   "model": 10.9,
+   "price": -125,
+   "edge": -4.7,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "edge too small",
+   "grade": "C",
+   "cap": "",
+   "move": 0,
+   "matchup": "tough D",
+   "mu_pts": -1,
+   "team": "Illinois",
+   "opponent": "Minnesota",
+   "hit_prob": 0.53,
+   "minutes": 26.5,
+   "avg": 13.8,
+   "games": 9,
+   "book": "fanduel",
+   "pos": null,
+   "mu_score": null,
+   "mu_letter": null,
+   "sd": 5.033,
+   "p_over": 0.53,
+   "over_price": -125.0,
+   "under_price": -104.0,
+   "books": {
+    "fanduel": [
+     -125,
+     -104
+    ],
+    "betonlineag": [
+     -118,
+     -110
+    ],
+    "hardrockbet": [
+     -110,
+     -120
+    ]
+   },
+   "usage": 15.1,
+   "per40": 21.2
+  },
+  {
+   "market": "prop",
+   "home": "UConn Huskies",
+   "away": "Miss Valley St Delta Devils",
+   "home_cbbd": "UConn",
+   "away_cbbd": null,
+   "kickoff": "2026-12-09T00:00:00Z",
+   "side": "under",
+   "line": 18.5,
+   "player": "Braylon Mullins",
+   "prop_market": "Points",
+   "athleteId": 202778,
+   "model": 15.8,
+   "price": NaN,
+   "edge": NaN,
+   "tier": null,
+   "tier_pts": 0,
+   "official": false,
+   "why_not": "line too small",
+   "grade": "C",
+   "cap": "",
+   "move": -1,
+   "matchup": "average D",
+   "mu_pts": 0,
+   "team": "UConn",
+   "opponent": null,
+   "hit_prob": 0.706,
+   "minutes": 27.7,
+   "avg": 16.6,
+   "games": 8,
+   "book": "williamhill_us",
+   "pos": "G",
+   "mu_score": null,
+   "mu_letter": null,
+   "sd": 5.033,
+   "p_over": 0.294,
+   "over_price": -114.0,
+   "under_price": null,
+   "books": {
+    "williamhill_us": [
+     -114,
+     null
+    ]
+   },
+   "usage": 28.5,
+   "per40": 23.4,
+   "new": false
   },
   {
    "market": "prop",
@@ -76251,7 +78108,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     108,
     null,
@@ -76295,14 +78152,14 @@
     "hardrockbet"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     13.5,
     -110,
     -118,
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     14.5,
     105,
     -140,
@@ -76332,7 +78189,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     101,
     null,
@@ -76355,7 +78212,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -107,
     -118,
@@ -76385,14 +78242,14 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
-    152,
-    -200,
+    158,
+    -208,
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     -176,
     null,
@@ -76422,7 +78279,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     7.5,
     -118,
     -116,
@@ -76445,7 +78302,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     -114,
     -116,
@@ -76468,7 +78325,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     -205,
     146,
@@ -76491,7 +78348,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     122,
     -167,
@@ -76521,14 +78378,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     20.5,
     -109,
     null,
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     19.5,
     -128,
     -101,
@@ -76558,7 +78415,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     110,
     -143,
@@ -76581,7 +78438,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -162,
     115,
@@ -76618,7 +78475,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     -105,
     -125,
@@ -76655,7 +78512,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     13.5,
     -118,
     -110,
@@ -76699,14 +78556,14 @@
     "betmgm"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     120,
     -160,
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     5.5,
     -135,
     100,
@@ -76736,10 +78593,10 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
-    -113,
-    -114,
+    -125,
+    -108,
     "betonlineag"
    ],
    [
@@ -76759,7 +78616,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -114,
     -114,
@@ -76796,7 +78653,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     18.5,
     -113,
     -118,
@@ -76819,7 +78676,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     5.5,
     115,
     -155,
@@ -76842,7 +78699,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     -192,
     147,
@@ -76865,7 +78722,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -145,
     108,
@@ -76888,14 +78745,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     14.5,
     -125,
     -105,
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     16.5,
     -110,
     -137,
@@ -76925,7 +78782,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -134,
     105,
@@ -76948,7 +78805,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     117,
     -149,
@@ -76998,7 +78855,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -121,
     -114,
@@ -77021,7 +78878,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     13.5,
     -125,
     -105,
@@ -77044,7 +78901,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     5.5,
     108,
     -152,
@@ -77067,7 +78924,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -152,
     109,
@@ -77090,7 +78947,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     139,
     -179,
@@ -77127,24 +78984,24 @@
     "betmgm"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     12.5,
     -102,
     -128,
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     10.5,
     -115,
     -115,
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     11.5,
-    -115,
-    -115,
+    -120,
+    -111,
     "betmgm"
    ],
    [
@@ -77178,7 +79035,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     -148,
     104,
@@ -77201,7 +79058,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     -176,
     138,
@@ -77224,7 +79081,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -162,
     122,
@@ -77247,7 +79104,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     16.5,
     -105,
     -125,
@@ -77270,7 +79127,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     -112,
     -125,
@@ -77293,7 +79150,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -132,
     -111,
@@ -77316,7 +79173,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -164,
     121,
@@ -77346,14 +79203,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     12.5,
     -105,
     null,
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     11.5,
     -123,
     -104,
@@ -77383,7 +79240,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     -129,
     -102,
@@ -77406,7 +79263,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -136,
     -105,
@@ -77429,7 +79286,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     100,
     -130,
@@ -77452,10 +79309,10 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     11.5,
-    -125,
-    -105,
+    -115,
+    -115,
     "fanduel"
    ],
    [
@@ -77475,7 +79332,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     121,
     -164,
@@ -77498,7 +79355,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -120,
     -108,
@@ -77521,7 +79378,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -145,
     114,
@@ -77551,14 +79408,14 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     17.5,
     -120,
     -108,
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     18.5,
     -114,
     null,
@@ -77588,7 +79445,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     106,
     -141,
@@ -77611,7 +79468,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     -113,
     -133,
@@ -77634,7 +79491,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -127,
     -102,
@@ -77657,7 +79514,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     7.5,
     -134,
     -102,
@@ -77680,7 +79537,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     -103,
     -128,
@@ -77703,10 +79560,10 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     144,
-    -208,
+    -213,
     "betonlineag"
    ],
    [
@@ -77726,7 +79583,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     13.5,
     -110,
     -118,
@@ -77756,14 +79613,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     -159,
     null,
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     158,
     -208,
@@ -77793,7 +79650,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     5.5,
     105,
     -130,
@@ -77816,7 +79673,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     -152,
     100,
@@ -77839,7 +79696,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     -152,
     100,
@@ -77869,14 +79726,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     9.5,
     126,
     -164,
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     8.5,
     -122,
     null,
@@ -77906,7 +79763,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     115,
     -159,
@@ -77929,7 +79786,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     -108,
     -132,
@@ -77966,7 +79823,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     9.5,
     -105,
     -125,
@@ -77989,7 +79846,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     -104,
     -123,
@@ -78012,7 +79869,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -115,
     -114,
@@ -78035,7 +79892,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     13.5,
     -113,
     -122,
@@ -78058,7 +79915,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     8.5,
     -102,
     -137,
@@ -78081,7 +79938,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     111,
     -152,
@@ -78104,7 +79961,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -170,
     122,
@@ -78148,14 +80005,14 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     9.5,
     -120,
     -111,
     "betmgm"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     10.5,
     -105,
     -125,
@@ -78185,7 +80042,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     113,
     -159,
@@ -78208,7 +80065,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -110,
     -118,
@@ -78231,7 +80088,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -108,
     -125,
@@ -78254,14 +80111,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     12.5,
     -130,
     100,
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     13.5,
     -109,
     -122,
@@ -78291,7 +80148,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     112,
     -158,
@@ -78314,7 +80171,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     -209,
     null,
@@ -78344,7 +80201,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     101,
     -133,
@@ -78374,14 +80231,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     5.5,
     116,
     null,
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     -156,
     121,
@@ -78411,7 +80268,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     115,
     -149,
@@ -78434,7 +80291,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     5.5,
     108,
     -149,
@@ -78471,14 +80328,14 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     9.5,
     -156,
     121,
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     10.5,
     -124,
     null,
@@ -78508,7 +80365,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -132,
     100,
@@ -78531,7 +80388,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     -154,
     117,
@@ -78554,7 +80411,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     134,
     -175,
@@ -78584,14 +80441,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
-    13.5,
-    -108,
-    -120,
-    "fanduel"
-   ],
-   [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     12.5,
     -118,
     -110,
@@ -78621,10 +80471,10 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
-    -103,
-    -125,
+    -102,
+    -127,
     "betonlineag"
    ],
    [
@@ -78644,7 +80494,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     100,
     -130,
@@ -78708,7 +80558,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     110,
     -145,
@@ -78745,7 +80595,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     16.5,
     -108,
     -120,
@@ -78768,7 +80618,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -134,
     108,
@@ -78791,9 +80641,9 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
-    -164,
+    -173,
     133,
     "betonlineag"
    ],
@@ -78814,7 +80664,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     116,
     null,
@@ -78837,7 +80687,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     7.5,
     -132,
     null,
@@ -78860,7 +80710,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     100,
     null,
@@ -78883,7 +80733,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     108,
     null,
@@ -78906,7 +80756,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     132,
     -175,
@@ -78929,14 +80779,14 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     11.5,
     -102,
     -132,
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     10.5,
     -120,
     -108,
@@ -78966,7 +80816,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     -113,
     -118,
@@ -78989,7 +80839,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     109,
     -147,
@@ -79030,7 +80880,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     -135,
     104,
@@ -79067,7 +80917,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     10.5,
     -125,
     -104,
@@ -79090,7 +80940,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     107,
     -139,
@@ -79113,7 +80963,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     122,
     -159,
@@ -79136,7 +80986,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -136,
     101,
@@ -79210,14 +81060,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     130,
     null,
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -185,
     142,
@@ -79247,7 +81097,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -157,
     113,
@@ -79270,7 +81120,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     120,
     -160,
@@ -79293,7 +81143,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     13.5,
     -125,
     -104,
@@ -79316,7 +81166,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     110,
     -145,
@@ -79339,10 +81189,10 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
-    128,
-    -167,
+    130,
+    -169,
     "betonlineag"
    ],
    [
@@ -79380,7 +81230,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     120,
     -172,
@@ -79410,14 +81260,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     14.5,
     -125,
     -105,
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     15.5,
     -130,
     -106,
@@ -79454,17 +81304,17 @@
     "betmgm"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     12.5,
     102,
     -140,
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     11.5,
-    -135,
-    100,
+    -140,
+    105,
     "betmgm"
    ],
    [
@@ -79491,7 +81341,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     -152,
     115,
@@ -79514,7 +81364,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -103,
     -128,
@@ -79537,7 +81387,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     -106,
     -120,
@@ -79560,7 +81410,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     -127,
     -108,
@@ -79583,7 +81433,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     161,
     -213,
@@ -79606,7 +81456,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     136,
     -189,
@@ -79629,7 +81479,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     11.5,
     -129,
     -108,
@@ -79652,7 +81502,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     106,
     -133,
@@ -79675,7 +81525,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     5.5,
     -107,
     -130,
@@ -79698,7 +81548,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     112,
     -145,
@@ -79721,7 +81571,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     9.5,
     -121,
     -111,
@@ -79744,7 +81594,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -170,
     120,
@@ -79767,7 +81617,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -157,
     113,
@@ -79790,7 +81640,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     124,
     -161,
@@ -79813,14 +81663,14 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     14.5,
     -118,
     -110,
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     15.5,
     -101,
     -128,
@@ -79857,14 +81707,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     -145,
     110,
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     7.5,
     118,
     -154,
@@ -79894,7 +81744,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -133,
     103,
@@ -79917,14 +81767,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     10.5,
     -123,
     -105,
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     11.5,
     105,
     -140,
@@ -79954,7 +81804,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     5.5,
     103,
     -133,
@@ -79998,14 +81848,14 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     14.5,
     -103,
     -125,
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     13.5,
     -115,
     -115,
@@ -80035,7 +81885,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     -102,
     -143,
@@ -80058,7 +81908,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -152,
     107,
@@ -80081,7 +81931,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -162,
     121,
@@ -80125,14 +81975,14 @@
     "betmgm"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     9.5,
     -108,
     -120,
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     10.5,
     105,
     -140,
@@ -80176,7 +82026,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     7.5,
     -120,
     -110,
@@ -80199,7 +82049,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     107,
     -137,
@@ -80229,14 +82079,14 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     11.5,
     -125,
     -103,
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     12.5,
     -102,
     null,
@@ -80266,7 +82116,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     -130,
     -101,
@@ -80289,7 +82139,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     108,
     -143,
@@ -80312,7 +82162,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     109,
     -147,
@@ -80342,14 +82192,14 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     17.5,
     -124,
     -112,
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     16.5,
     100,
     -130,
@@ -80386,14 +82236,14 @@
     "betmgm"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     5.5,
     -155,
     115,
     "betmgm"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     104,
     -146,
@@ -80423,7 +82273,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     118,
     -156,
@@ -80446,7 +82296,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     103,
     -139,
@@ -80476,14 +82326,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     16.5,
     -127,
     null,
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     17.5,
     100,
     -130,
@@ -80513,7 +82363,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     -125,
     -111,
@@ -80536,7 +82386,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -117,
     -122,
@@ -80559,7 +82409,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     -120,
     -110,
@@ -80589,14 +82439,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     12.5,
     102,
     -132,
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     11.5,
     -116,
     -111,
@@ -80626,7 +82476,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -141,
     108,
@@ -80649,14 +82499,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     155,
     -204,
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -175,
     120,
@@ -80686,7 +82536,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -143,
     100,
@@ -80709,7 +82559,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     18.5,
     -109,
     -120,
@@ -80732,7 +82582,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     7.5,
     -109,
     -123,
@@ -80755,7 +82605,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     -225,
     165,
@@ -80778,7 +82628,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     11.5,
     102,
     -137,
@@ -80801,7 +82651,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -109,
     -118,
@@ -80831,14 +82681,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -155,
     121,
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     167,
     -222,
@@ -80868,7 +82718,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     109,
     -154,
@@ -80891,7 +82741,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     11.5,
     -125,
     -105,
@@ -80914,7 +82764,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -148,
     112,
@@ -80937,7 +82787,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -121,
     -109,
@@ -80960,7 +82810,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     102,
     null,
@@ -80983,7 +82833,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     13.5,
     -122,
     null,
@@ -81006,7 +82856,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     -110,
     null,
@@ -81029,7 +82879,7 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     148,
     null,
@@ -81070,10 +82920,10 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     107,
-    -154,
+    -156,
     "betonlineag"
    ],
    [
@@ -81107,7 +82957,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     18.5,
     -114,
     -114,
@@ -81130,7 +82980,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     107,
     -159,
@@ -81153,9 +83003,9 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
-    123,
+    115,
     -182,
     "betonlineag"
    ],
@@ -81176,7 +83026,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     102,
     -143,
@@ -81199,17 +83049,17 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     10.5,
     100,
     -130,
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     11.5,
     -127,
-    -109,
+    -130,
     "betonlineag"
    ],
    [
@@ -81236,7 +83086,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     112,
     -158,
@@ -81259,7 +83109,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     -150,
     115,
@@ -81282,7 +83132,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     -112,
     -122,
@@ -81305,7 +83155,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     13.5,
     -105,
     -125,
@@ -81328,7 +83178,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     101,
     -130,
@@ -81351,10 +83201,10 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     -162,
-    131,
+    138,
     "betonlineag"
    ],
    [
@@ -81395,14 +83245,14 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     15.5,
     -115,
     -115,
     "betmgm"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     16.5,
     -105,
     -125,
@@ -81432,7 +83282,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     7.5,
     -106,
     -134,
@@ -81462,14 +83312,14 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     155,
     -204,
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -159,
     null,
@@ -81513,7 +83363,7 @@
     "betmgm"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     19.5,
     -115,
     -115,
@@ -81550,10 +83400,10 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     5.5,
     105,
-    -152,
+    -143,
     "betonlineag"
    ],
    [
@@ -81573,10 +83423,10 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     119,
-    -154,
+    -152,
     "betonlineag"
    ],
    [
@@ -81603,7 +83453,7 @@
     "hardrockbet"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     5.5,
     100,
     -130,
@@ -81640,7 +83490,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     15.5,
     -118,
     -110,
@@ -81663,7 +83513,7 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     100,
     -130,
@@ -81686,7 +83536,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     158,
     -208,
@@ -81709,7 +83559,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     -148,
     102,
@@ -81732,7 +83582,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     9.5,
     -103,
     -143,
@@ -81769,14 +83619,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     -162,
     null,
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     128,
     -167,
@@ -81806,7 +83656,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     118,
     -147,
@@ -81829,7 +83679,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
+    4.5,
+    -156,
+    120,
+    "betonlineag"
+   ],
+   [
+    "2026-12-08T18:32",
     5.5,
     103,
     -147,
@@ -81866,17 +83723,10 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
-    17.5,
-    -104,
-    null,
-    "williamhill_us"
-   ],
-   [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     16.5,
-    -112,
-    -115,
+    -130,
+    -118,
     "betonlineag"
    ],
    [
@@ -81903,7 +83753,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     -102,
     -133,
@@ -81926,7 +83776,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     -136,
     -108,
@@ -81949,7 +83799,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     2.5,
     121,
     -156,
@@ -81979,14 +83829,14 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     10.5,
     -118,
     -110,
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     11.5,
     -115,
     null,
@@ -82016,7 +83866,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     -114,
     -123,
@@ -82039,7 +83889,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -136,
     105,
@@ -82062,7 +83912,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     -120,
     -112,
@@ -82085,7 +83935,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     5.5,
     -134,
     103,
@@ -82108,7 +83958,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     0.5,
     127,
     -169,
@@ -82131,7 +83981,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     -130,
     -111,
@@ -82161,14 +84011,14 @@
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     14.5,
     -123,
     -105,
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     15.5,
     -106,
     null,
@@ -82198,7 +84048,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     3.5,
     -162,
     115,
@@ -82221,7 +84071,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -159,
     110,
@@ -82244,7 +84094,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -164,
     125,
@@ -82281,14 +84131,14 @@
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     8.5,
     -125,
     -104,
     "fanduel"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     9.5,
     115,
     -150,
@@ -82318,7 +84168,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     4.5,
     102,
     -132,
@@ -82341,7 +84191,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -114,
     -114,
@@ -82364,7 +84214,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     123,
     -169,
@@ -82387,7 +84237,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     13.5,
     -115,
     -112,
@@ -82424,14 +84274,14 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     5.5,
     -143,
     null,
     "williamhill_us"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     6.5,
     132,
     -172,
@@ -82461,7 +84311,7 @@
     "betonlineag"
    ],
    [
-    "2026-12-08T18:05",
+    "2026-12-08T18:32",
     1.5,
     -139,
     -104,

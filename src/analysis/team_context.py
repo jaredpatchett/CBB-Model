@@ -40,6 +40,28 @@ def _r(x, n=1):
         return None
 
 
+def _clean(x):
+    return None if x is None or (isinstance(x, float) and pd.isna(x)) or str(x).strip() in ("", "nan") else str(x).strip()
+
+
+def team_logo(r):
+    """Logo URL for a CBBD /teams row (12/2026, Rod asked for logos like CFB). CFB takes CFBD's 'logos'
+    (ESPN-hosted); CBBD's team rows carry ESPN's id as sourceId, so the same ESPN image is built from it.
+    Linked, not copied. None if neither is there (the page draws a color badge instead)."""
+    for k in ("logo", "logos", "logos[0]"):
+        v = r.get(k) if hasattr(r, "get") else None
+        if isinstance(v, list) and v:
+            return str(v[0])
+        if isinstance(v, str) and v.startswith("http"):
+            return v.strip("[]'\" ")
+    sid = r.get("sourceId") if hasattr(r, "get") else None
+    try:
+        sid = int(float(sid))
+    except (TypeError, ValueError):
+        return None
+    return f"https://a.espncdn.com/i/teamlogos/ncaa/500/{sid}.png"
+
+
 def team_table(states: dict, games: pd.DataFrame, teams: pd.DataFrame = None, players: pd.DataFrame = None) -> dict:
     """{'cats': [[key, label, unit, hib], ...], 'n': teams ranked, 'T': {school: {...}}}"""
     if not states:
@@ -52,12 +74,15 @@ def team_table(states: dict, games: pd.DataFrame, teams: pd.DataFrame = None, pl
         if k not in df:
             continue
         ranks[k] = df[k].rank(ascending=not (hib is None or hib), method="min")
-    conf, color = {}, {}
+    conf, color, color2, logo, abbr = {}, {}, {}, {}, {}
     if teams is not None and len(teams):
         for _, r in teams.iterrows():
             s = r.get("school")
             conf[s] = r.get("conference")
             color[s] = r.get("primaryColor")
+            color2[s] = r.get("secondaryColor")
+            abbr[s] = r.get("abbreviation")
+            logo[s] = team_logo(r)
     # results
     res = {}
     if games is not None and len(games):
@@ -90,7 +115,8 @@ def team_table(states: dict, games: pd.DataFrame, teams: pd.DataFrame = None, pl
         last5 = gl[-5:]
         e = {"s": {k: _r(r.get(k), 3 if (r.get(k) is not None and not pd.isna(r.get(k)) and abs(r.get(k)) < 2) else 1) for k, *_ in CATS if k in df},
              "rk": {k: int(ranks[k][t]) for k in ranks if not pd.isna(ranks[k][t])},
-             "rec": [w, len(gl) - w], "conf": conf.get(t), "color": color.get(t), "games": int(r.get("games_prior") or 0),
+             "rec": [w, len(gl) - w], "conf": conf.get(t), "color": _clean(color.get(t)), "color2": _clean(color2.get(t)),
+             "logo": logo.get(t), "abbr": _clean(abbr.get(t)), "games": int(r.get("games_prior") or 0),
              "ppg": _r(np.mean([x[3] for x in gl])) if gl else None, "opp": _r(np.mean([x[4] for x in gl])) if gl else None,
              "last": gl[-8:][::-1], "l5": [sum(1 for x in last5 if x[3] > x[4]), sum(1 for x in last5 if x[3] < x[4])],
              "l5m": _r(np.mean([x[3] - x[4] for x in last5])) if last5 else None,

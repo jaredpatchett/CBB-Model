@@ -33,7 +33,8 @@ var VLAB={bet:'BET',small:'BET SMALL',pass:'PASS',degen:'DEGEN',wait:'WAIT'};
 function betRow(p,i,list){var c=cardVerdict(p),gi=gameOf(p),g=D.games[gi];
   var sub=p.market==='spread'?esc(short(p.away))+' at '+esc(short(p.home))+' &middot; '+kick(p.kickoff)+' &middot; model '+sg(p.model)+' &middot; '+p.edge+' pt edge'
     :esc(short(p.away))+' at '+esc(short(p.home))+' &middot; '+kick(p.kickoff)+' &middot; model '+p.model+' &middot; '+p.edge+' pt edge';
-  return '<div class="bcrow is-'+c.v+'"><div>'+badge(p.grade)+'</div><div class="bc-main" onclick="window.__mgOpen('+gi+')"><div class="play">'+esc(label(p))+'</div><div class="note">'+sub+'</div>'+
+  var tl=p.market==='spread'?logo(p.side==='home'?p.home:p.away,30):'<span class="tcell">'+logo(p.away,20)+logo(p.home,20)+'</span>';
+  return '<div class="bcrow is-'+c.v+'"><div>'+badge(p.grade)+'</div><div class="bc-main" onclick="window.__mgOpen('+gi+')"><div class="play tcell">'+tl+esc(label(p))+'</div><div class="note">'+sub+'</div>'+
     '<div class="note bc-why">'+c.why.join(' ')+(c.moved&&c.v==='bet'?'':'')+'</div><div class="bc-act is-'+c.act.k+'">'+c.act.t+'</div></div>'+
     '<div class="bc-v"><span class="vpill v-'+c.v+'">'+VLAB[c.v]+'</span>'+(c.tr?'<span class="trk in">&#10003; TRK</span>':'<button class="trk'+(c.v==='bet'||c.v==='small'?' bc-add':'')+'" onclick="window.__trk('+i+',&quot;'+list+'&quot;)">+TRK</button>')+'</div></div>';}
 function betCard(list,title,cls,arr,empty){return '<div class="card"><div class="grp"><span class="pill '+cls+'">'+title+'</span> official &middot; bet the &#128293; A&rsquo;s <span style="margin-left:auto">'+arr.length+'</span></div>'+
@@ -51,7 +52,7 @@ function pageEdge(){var G=(D.games||[]).map(function(g,i){g._i=i;return g;});var
   rows.sort(function(a,b){if(srt==='edge')return gameEdges(b).max-gameEdges(a).max;if(srt==='prob')return Math.max(b.home_win_prob||0,1-(b.home_win_prob||1))-Math.max(a.home_win_prob||0,1-(a.home_win_prob||1));return a.kickoff<b.kickoff?-1:1;});
   var grid='<div class="card tscroll"><table class="egrid"><tr><th>Game</th><th class="num">Spread</th><th class="num">Model</th><th class="num">Edge</th><th class="num hide-m">Total</th><th class="num hide-m">Model</th><th class="num hide-m">Edge</th><th class="num hide-m">Win %</th><th>Plays</th></tr>'+
     rows.map(function(g){var sp=g.spread_play||{},tp=g.total_play||{},fav=g.home_win_prob==null?null:(g.home_win_prob>=0.5?[short(g.home),g.home_win_prob]:[short(g.away),1-g.home_win_prob]);
-      return '<tr class="click" onclick="window.__mgOpen('+g._i+')"><td><b>'+esc(short(g.away))+'</b> '+rkTxt(((tOf(g.away)||{}).rk||{}).net)+' at <b>'+esc(short(g.home))+'</b> '+rkTxt(((tOf(g.home)||{}).rk||{}).net)+'<div class="note">'+kick(g.kickoff)+(g.neutral?' &middot; neutral':'')+'</div></td>'+
+      return '<tr class="click" onclick="window.__mgOpen('+g._i+')"><td><div class="tcell">'+logo(g.away,20)+'<b>'+esc(short(g.away))+'</b> '+rkTxt(((tOf(g.away)||{}).rk||{}).net)+'</div><div class="tcell">'+logo(g.home,20)+'<b>'+esc(short(g.home))+'</b> '+rkTxt(((tOf(g.home)||{}).rk||{}).net)+'</div><div class="note">'+kick(g.kickoff)+(g.neutral?' &middot; neutral':'')+'</div></td>'+
         '<td class="num">'+(g.market_spread==null?'&ndash;':sg(g.market_spread))+'</td><td class="num">'+(g.model_spread==null?'&ndash;':sg(g.model_spread))+'</td>'+
         '<td class="num" style="'+heat(sp.edge,spBar)+'">'+(sp.edge!=null?'<b>'+sp.edge+'</b><div class="note">'+esc(short(sp.side==='home'?g.home:g.away))+'</div>':'&ndash;')+'</td>'+
         '<td class="num hide-m">'+(g.market_total==null?'&ndash;':g.market_total)+'</td><td class="num hide-m">'+(g.model_total==null?'&ndash;':g.model_total)+'</td>'+
