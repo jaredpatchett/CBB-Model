@@ -40141,6 +40141,15 @@
      "B",
      1,
      null
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     141.5,
+     135.4,
+     6.1,
+     "B",
+     1,
+     null
     ]
    ]
   },
@@ -40189,6 +40198,15 @@
     ],
     [
      "2026-12-08T18:32:54.737359+00:00",
+     151.5,
+     146.0,
+     5.5,
+     "B",
+     1,
+     null
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
      151.5,
      146.0,
      5.5,
@@ -40303,6 +40321,15 @@
      "B",
      0,
      null
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     139.5,
+     135.4,
+     4.1,
+     "B",
+     0,
+     null
     ]
    ]
   },
@@ -40357,8 +40384,18 @@
      "A",
      1,
      null
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     10.5,
+     -0.6,
+     11.1,
+     "A",
+     1,
+     null
     ]
-   ]
+   ],
+   "wp": 0.521
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|under|Amari Allen|Assists": {
    "market": "prop",
@@ -40411,8 +40448,18 @@
      "B",
      1,
      -125.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     4.5,
+     3.9,
+     19.0,
+     "B",
+     1,
+     -125.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|under|Amari Allen|Points": {
    "market": "prop",
@@ -40465,8 +40512,18 @@
      "A",
      1,
      -110.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     13.5,
+     11.1,
+     31.0,
+     "A",
+     1,
+     -110.0
     ]
-   ]
+   ],
+   "mu": "B"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|over|Mercy Miller|Points": {
    "market": "prop",
@@ -40519,8 +40576,18 @@
      "C",
      0,
      -114
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     18.5,
+     18.7,
+     -3.2,
+     "C",
+     0,
+     -114
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|under|Dedan Thomas Jr.|Points": {
    "market": "prop",
@@ -40573,8 +40640,18 @@
      "B",
      1,
      -120.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     16.5,
+     14.3,
+     22.4,
+     "B",
+     1,
+     -120.0
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|under|Aden Holloway|Points": {
    "market": "prop",
@@ -40645,8 +40722,27 @@
      "B",
      1,
      -140.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     13.5,
+     10.6,
+     33.2,
+     "B",
+     1,
+     -118.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     14.5,
+     10.6,
+     34.3,
+     "B",
+     1,
+     -140.0
     ]
-   ]
+   ],
+   "mu": "B"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|over|Joseph Tugler|Points": {
    "market": "prop",
@@ -40708,8 +40804,27 @@
      "C",
      0,
      -108
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     10.5,
+     10.4,
+     -4.0,
+     "C",
+     0,
+     -104
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     9.5,
+     10.4,
+     -2.6,
+     "C",
+     0,
+     -140
     ]
-   ]
+   ],
+   "mu": "A+"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|over|Tomislav Ivisic|Points": {
    "market": "prop",
@@ -40771,8 +40886,27 @@
      "C",
      1,
      115
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     8.5,
+     10.1,
+     11.9,
+     "C",
+     1,
+     -125
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     9.5,
+     10.1,
+     17.0,
+     "C",
+     1,
+     115
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Duke Blue Devils|Georgia Bulldogs|2026-12-09T02:00:00Z|under|John Blackwell|Points": {
    "market": "prop",
@@ -40843,8 +40977,27 @@
      "B",
      1,
      -125.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     13.5,
+     11.8,
+     17.8,
+     "B",
+     1,
+     -115.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     14.5,
+     11.8,
+     26.4,
+     "B",
+     1,
+     -125.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|under|Mercy Miller|Assists": {
    "market": "prop",
@@ -40879,8 +41032,18 @@
      "B",
      1,
      -156.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     3.5,
+     2.8,
+     16.2,
+     "B",
+     1,
+     -156.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|under|Amari Allen|Threes": {
    "market": "prop",
@@ -40915,8 +41078,18 @@
      "B",
      1,
      -108.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     1.5,
+     1.3,
+     11.9,
+     "B",
+     1,
+     -114.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|under|Aden Holloway|Threes": {
    "market": "prop",
@@ -40951,8 +41124,18 @@
      "A",
      1,
      -120.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     2.0,
+     26.1,
+     "A",
+     1,
+     -118.0
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|St. John's Red Storm|Wagner Seahawks|2026-12-08T23:30:00Z|over|Keyshawn Hall|Assists": {
    "market": "prop",
@@ -40987,8 +41170,18 @@
      "B",
      1,
      103
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     3.1,
+     36.4,
+     "B",
+     1,
+     103
     ]
-   ]
+   ],
+   "mu": "A"
   },
   "prop|St. John's Red Storm|Wagner Seahawks|2026-12-08T23:30:00Z|under|Quinn Ellis|Assists": {
    "market": "prop",
@@ -41023,8 +41216,18 @@
      "A",
      1,
      102.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     6.5,
+     6.1,
+     23.6,
+     "A",
+     1,
+     102.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|St. John's Red Storm|Wagner Seahawks|2026-12-08T23:30:00Z|over|Quinn Ellis|Points": {
    "market": "prop",
@@ -41059,8 +41262,18 @@
      "C",
      1,
      -103
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     9.5,
+     10.2,
+     21.3,
+     "B",
+     1,
+     117
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|St. John's Red Storm|Wagner Seahawks|2026-12-08T23:30:00Z|over|Ruben Prey|Threes": {
    "market": "prop",
@@ -41095,8 +41308,18 @@
      "B",
      1,
      127
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     0.5,
+     0.7,
+     30.6,
+     "B",
+     1,
+     127
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|St. John's Red Storm|Wagner Seahawks|2026-12-08T23:30:00Z|over|Ian Jackson|Threes": {
    "market": "prop",
@@ -41131,8 +41354,18 @@
      "C",
      1,
      -157
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     1.5,
+     2.1,
+     17.6,
+     "C",
+     1,
+     -157
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|St. John's Red Storm|Wagner Seahawks|2026-12-08T23:30:00Z|over|Quinn Ellis|Threes": {
    "market": "prop",
@@ -41167,8 +41400,18 @@
      "B",
      1,
      118
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     0.5,
+     0.7,
+     26.3,
+     "B",
+     1,
+     118
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|St. John's Red Storm|Wagner Seahawks|2026-12-08T23:30:00Z|over|Quinn Ellis|Rebounds": {
    "market": "prop",
@@ -41203,8 +41446,18 @@
      "B",
      1,
      128
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     4.5,
+     4.7,
+     22.0,
+     "B",
+     1,
+     128
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|under|Kyan Evans|Assists": {
    "market": "prop",
@@ -41239,8 +41492,18 @@
      "A",
      1,
      -110.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     6.5,
+     5.8,
+     12.2,
+     "B",
+     1,
+     -160.0
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|over|Isaac Asuma|Rebounds": {
    "market": "prop",
@@ -41275,8 +41538,18 @@
      "B",
      1,
      110
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     4.5,
+     5.1,
+     28.4,
+     "B",
+     1,
+     110
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|over|Tomislav Ivisic|Assists": {
    "market": "prop",
@@ -41311,8 +41584,18 @@
      "C",
      1,
      -164
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     1.5,
+     2.3,
+     17.1,
+     "C",
+     1,
+     -164
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|over|Jaylen Crocker-Johnson|Assists": {
    "market": "prop",
@@ -41347,8 +41630,18 @@
      "B",
      1,
      124
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     1.5,
+     1.6,
+     20.5,
+     "B",
+     1,
+     124
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|under|Ethan Brown|Assists": {
    "market": "prop",
@@ -41383,8 +41676,18 @@
      "A",
      1,
      104.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     3.5,
+     2.9,
+     39.6,
+     "A",
+     1,
+     104.0
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|under|Jaylen Crocker-Johnson|Threes": {
    "market": "prop",
@@ -41419,8 +41722,19 @@
      "A",
      1,
      103.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     2.2,
+     22.5,
+     "A",
+     1,
+     103.0
     ]
-   ]
+   ],
+   "mu": "A+",
+   "fav": 1
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|under|Ethan Brown|Threes": {
    "market": "prop",
@@ -41455,8 +41769,18 @@
      "B",
      1,
      -159.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     1.7,
+     29.3,
+     "B",
+     1,
+     -159.0
     ]
-   ]
+   ],
+   "mu": "A"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|under|Quentin Coleman|Threes": {
    "market": "prop",
@@ -41491,8 +41815,18 @@
      "B",
      1,
      -208.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     1.6,
+     19.6,
+     "B",
+     1,
+     -208.0
     ]
-   ]
+   ],
+   "mu": "A"
   },
   "prop|UConn Huskies|Miss Valley St Delta Devils|2026-12-09T00:00:00Z|under|Colben Landrew|Points": {
    "market": "prop",
@@ -41521,6 +41855,15 @@
     ],
     [
      "2026-12-08T18:32:54.737359+00:00",
+     13.5,
+     10.5,
+     31.9,
+     "B",
+     1,
+     -122.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
      13.5,
      10.5,
      31.9,
@@ -41557,6 +41900,15 @@
     ],
     [
      "2026-12-08T18:32:54.737359+00:00",
+     8.5,
+     7.3,
+     20.4,
+     "B",
+     1,
+     -137.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
      8.5,
      7.3,
      20.4,
@@ -41608,6 +41960,24 @@
      "B",
      1,
      -108.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     18.5,
+     15.8,
+     25.3,
+     "B",
+     1,
+     -129.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     17.5,
+     15.8,
+     22.1,
+     "B",
+     1,
+     -108.0
     ]
    ]
   },
@@ -41644,8 +42014,18 @@
      "B",
      1,
      -125.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     16.5,
+     15.0,
+     10.9,
+     "B",
+     1,
+     -125.0
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Pryce Sandfort|Points": {
    "market": "prop",
@@ -41698,8 +42078,27 @@
      "B",
      1,
      -110.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     19.5,
+     16.9,
+     30.3,
+     "A",
+     1,
+     -114.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     18.5,
+     16.9,
+     18.6,
+     "B",
+     1,
+     -110.0
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Ivan Juric|Rebounds": {
    "market": "prop",
@@ -41752,8 +42151,27 @@
      "B",
      1,
      105.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     12.5,
+     11.1,
+     26.6,
+     "A",
+     1,
+     -140.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     11.5,
+     11.1,
+     18.3,
+     "B",
+     1,
+     105.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Boden Kapke|Points": {
    "market": "prop",
@@ -41815,8 +42233,36 @@
      "B",
      1,
      -128.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     10.5,
+     10.1,
+     -0.2,
+     "B",
+     0,
+     -114.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     11.5,
+     10.1,
+     15.8,
+     "B",
+     1,
+     -111.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     12.5,
+     10.1,
+     21.7,
+     "B",
+     1,
+     -128.0
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Roko Prkacin|Assists": {
    "market": "prop",
@@ -41851,8 +42297,18 @@
      "B",
      1,
      -156.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     1.9,
+     10.9,
+     "B",
+     1,
+     -156.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Braden Frager|Assists": {
    "market": "prop",
@@ -41887,8 +42343,18 @@
      "B",
      1,
      122.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     1.5,
+     1.4,
+     19.2,
+     "B",
+     1,
+     122.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Cale Jacobsen|Assists": {
    "market": "prop",
@@ -41923,8 +42389,18 @@
      "A",
      1,
      100.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     3.5,
+     3.0,
+     28.7,
+     "A",
+     1,
+     100.0
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Dasonte Bowen|Assists": {
    "market": "prop",
@@ -41959,8 +42435,27 @@
      "A",
      1,
      -149.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     5.5,
+     4.5,
+     NaN,
+     "B",
+     0,
+     NaN
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     4.5,
+     4.5,
+     4.6,
+     "B",
+     0,
+     104.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Braden Frager|Threes": {
    "market": "prop",
@@ -41995,8 +42490,18 @@
      "B",
      1,
      -111.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     2.2,
+     18.0,
+     "B",
+     1,
+     -111.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Brant Byers|Threes": {
    "market": "prop",
@@ -42031,8 +42536,18 @@
      "B",
      1,
      -108.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     2.2,
+     17.4,
+     "B",
+     1,
+     -108.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Pryce Sandfort|Assists": {
    "market": "prop",
@@ -42076,8 +42591,27 @@
      "B",
      1,
      -204.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     2.4,
+     NaN,
+     "B",
+     0,
+     NaN
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     3.5,
+     2.4,
+     18.9,
+     "B",
+     1,
+     -204.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|over|Dasonte Bowen|Points": {
    "market": "prop",
@@ -42112,8 +42646,18 @@
      "C",
      1,
      -156
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     9.5,
+     11.8,
+     10.6,
+     "C",
+     1,
+     -156
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|SMU Mustangs|UTSA Roadrunners|2026-12-09T01:00:00Z|over|Jaden Toombs|Assists": {
    "market": "prop",
@@ -42148,8 +42692,18 @@
      "B",
      1,
      136
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     2.4,
+     10.9,
+     "B",
+     1,
+     136
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Duke Blue Devils|Georgia Bulldogs|2026-12-09T02:00:00Z|under|Cayden Boozer|Assists": {
    "market": "prop",
@@ -42184,8 +42738,18 @@
      "B",
      1,
      -132.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     4.5,
+     3.9,
+     15.7,
+     "B",
+     1,
+     -132.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Duke Blue Devils|Georgia Bulldogs|2026-12-09T02:00:00Z|over|Kanon Catchings|Assists": {
    "market": "prop",
@@ -42220,8 +42784,18 @@
      "C",
      1,
      109
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     1.5,
+     1.7,
+     15.4,
+     "C",
+     1,
+     109
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|Duke Blue Devils|Georgia Bulldogs|2026-12-09T02:00:00Z|over|Blue Cain|Assists": {
    "market": "prop",
@@ -42256,8 +42830,18 @@
      "B",
      1,
      -121
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     3.2,
+     27.8,
+     "B",
+     1,
+     -121
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Duke Blue Devils|Georgia Bulldogs|2026-12-09T02:00:00Z|under|Kanon Catchings|Points": {
    "market": "prop",
@@ -42292,8 +42876,18 @@
      "B",
      1,
      -112.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     17.5,
+     16.2,
+     13.5,
+     "B",
+     1,
+     -112.0
     ]
-   ]
+   ],
+   "mu": "B"
   },
   "prop|Duke Blue Devils|Georgia Bulldogs|2026-12-09T02:00:00Z|under|John Blackwell|Threes": {
    "market": "prop",
@@ -42328,8 +42922,18 @@
      "B",
      1,
      107.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     2.3,
+     18.2,
+     "B",
+     1,
+     107.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Antione West Jr|Assists": {
    "market": "prop",
@@ -42364,8 +42968,18 @@
      "B",
      1,
      108.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     2.3,
+     13.8,
+     "B",
+     1,
+     108.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Daniel Jacobsen|Points": {
    "market": "prop",
@@ -42409,8 +43023,28 @@
      "A",
      1,
      -122.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     12.5,
+     10.7,
+     27.4,
+     "A",
+     1,
+     100.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     13.5,
+     10.7,
+     28.9,
+     "A",
+     1,
+     -122.0
     ]
-   ]
+   ],
+   "mu": "A+",
+   "fav": 1
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Luke Ertel|Points": {
    "market": "prop",
@@ -42445,8 +43079,18 @@
      "A",
      1,
      -137.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     11.5,
+     8.5,
+     24.9,
+     "A",
+     1,
+     -137.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Owen Foxwell|Points": {
    "market": "prop",
@@ -42481,8 +43125,18 @@
      "B",
      1,
      -125.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     13.5,
+     11.7,
+     14.7,
+     "B",
+     1,
+     -125.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Nolan Winter|Points": {
    "market": "prop",
@@ -42526,8 +43180,27 @@
      "B",
      1,
      -130.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     10.5,
+     9.8,
+     -1.5,
+     "B",
+     0,
+     -130.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     11.5,
+     9.8,
+     12.1,
+     "B",
+     1,
+     -130.0
     ]
-   ]
+   ],
+   "mu": "A"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Antione West Jr|Points": {
    "market": "prop",
@@ -42571,8 +43244,36 @@
      "A",
      1,
      -137.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     14.5,
+     13.2,
+     17.4,
+     "B",
+     1,
+     -105.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     16.5,
+     13.2,
+     NaN,
+     "B",
+     0,
+     NaN
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     15.5,
+     13.2,
+     26.8,
+     "A",
+     1,
+     -114.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Daniel Jacobsen|Rebounds": {
    "market": "prop",
@@ -42607,8 +43308,18 @@
      "B",
      0,
      -158.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     6.5,
+     5.6,
+     6.4,
+     "B",
+     0,
+     -158.0
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|over|Owen Foxwell|Threes": {
    "market": "prop",
@@ -42643,8 +43354,18 @@
      "C",
      1,
      -162
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     0.5,
+     1.0,
+     12.1,
+     "C",
+     1,
+     -162
     ]
-   ]
+   ],
+   "mu": "B"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Antione West Jr|Threes": {
    "market": "prop",
@@ -42679,8 +43400,18 @@
      "A",
      1,
      -149.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     1.9,
+     20.8,
+     "A",
+     1,
+     -149.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Luke Ertel|Threes": {
    "market": "prop",
@@ -42715,8 +43446,18 @@
      "B",
      1,
      -222.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     1.7,
+     15.2,
+     "B",
+     1,
+     -222.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|under|Rodney Rice|Assists": {
    "market": "prop",
@@ -42760,8 +43501,27 @@
      "B",
      1,
      120.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     5.5,
+     4.4,
+     NaN,
+     "B",
+     0,
+     NaN
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     4.5,
+     4.4,
+     13.7,
+     "B",
+     1,
+     120.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|over|Dusty Stromer|Assists": {
    "market": "prop",
@@ -42796,8 +43556,18 @@
      "C",
      1,
      132
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     1.5,
+     1.4,
+     11.2,
+     "C",
+     1,
+     132
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|under|Adonis Ratliff|Rebounds": {
    "market": "prop",
@@ -42832,8 +43602,18 @@
      "A",
      1,
      -116.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     4.5,
+     3.5,
+     24.3,
+     "A",
+     1,
+     -116.0
     ]
-   ]
+   ],
+   "mu": "B"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|under|Alijah Arenas|Threes": {
    "market": "prop",
@@ -42868,8 +43648,18 @@
      "B",
      1,
      115.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     1.5,
+     1.5,
+     10.4,
+     "B",
+     1,
+     115.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|over|Darius Ratliff|Threes": {
    "market": "prop",
@@ -42904,8 +43694,18 @@
      "C",
      1,
      115
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     0.5,
+     0.5,
+     10.2,
+     "C",
+     1,
+     115
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|under|Alijah Arenas|Points": {
    "market": "prop",
@@ -42949,8 +43749,27 @@
      "B",
      1,
      -101.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     20.5,
+     18.4,
+     NaN,
+     "B",
+     0,
+     NaN
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     19.5,
+     18.4,
+     17.3,
+     "B",
+     1,
+     -101.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|under|Darius Ratliff|Rebounds": {
    "market": "prop",
@@ -42994,8 +43813,18 @@
      "A",
      1,
      121.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     4.5,
+     4.1,
+     16.3,
+     "B",
+     1,
+     105.0
     ]
-   ]
+   ],
+   "mu": "B"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|over|Jacob Cofie|Threes": {
    "market": "prop",
@@ -43030,8 +43859,18 @@
      "C",
      1,
      161
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     0.5,
+     0.4,
+     19.1,
+     "C",
+     1,
+     161
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|Washington Huskies|Southern Utah Thunderbirds|2026-12-09T03:00:00Z|under|LeJuan Watts|Assists": {
    "market": "prop",
@@ -43066,8 +43905,18 @@
      "B",
      1,
      100.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     2.5,
+     2.1,
+     24.3,
+     "B",
+     1,
+     100.0
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Washington Huskies|Southern Utah Thunderbirds|2026-12-09T03:00:00Z|under|LeJuan Watts|Points": {
    "market": "prop",
@@ -43102,8 +43951,18 @@
      "B",
      1,
      -120.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     18.5,
+     17.0,
+     11.2,
+     "B",
+     1,
+     -125.0
     ]
-   ]
+   ],
+   "mu": "C"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|over|Jaylen Crocker-Johnson|Points": {
    "market": "prop",
@@ -43138,8 +43997,18 @@
      "C",
      0,
      -101
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     14.5,
+     15.9,
+     13.1,
+     "C",
+     1,
+     -118
     ]
-   ]
+   ],
+   "mu": "D"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Owen Foxwell|Assists": {
    "market": "prop",
@@ -43165,9 +44034,102 @@
      "A",
      1,
      -122.0
+    ],
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     4.5,
+     3.9,
+     21.9,
+     "A",
+     1,
+     -122.0
+    ]
+   ],
+   "mu": "C"
+  },
+  "total|Boston College Eagles|Northeastern Huskies|2026-12-10T02:00:00Z|under": {
+   "market": "total",
+   "home": "Boston College Eagles",
+   "away": "Northeastern Huskies",
+   "kickoff": "2026-12-10T02:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Boston College",
+   "away_cbbd": "Northeastern",
+   "first": {
+    "at": "2026-12-08T19:31:52.437497+00:00",
+    "line": 142.5
+   },
+   "h": [
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     142.5,
+     135.6,
+     6.9,
+     "B",
+     1,
+     null
     ]
    ]
+  },
+  "prop|Texas Longhorns|Jackson St Tigers|2026-12-09T01:00:00Z|over|David Punch|Points": {
+   "market": "prop",
+   "home": "Texas Longhorns",
+   "away": "Jackson St Tigers",
+   "kickoff": "2026-12-09T01:00:00Z",
+   "side": "over",
+   "player": "David Punch",
+   "prop_market": "Points",
+   "athleteId": 5674,
+   "home_cbbd": "Texas",
+   "away_cbbd": "Jackson State",
+   "first": {
+    "at": "2026-12-08T19:31:52.437497+00:00",
+    "line": 11.5
+   },
+   "h": [
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     11.5,
+     12.2,
+     11.9,
+     "B",
+     1,
+     103
+    ]
+   ],
+   "mu": "A+"
+  },
+  "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|C.J. Cox|Points": {
+   "market": "prop",
+   "home": "Wisconsin Badgers",
+   "away": "Purdue Boilermakers",
+   "kickoff": "2026-12-09T02:00:00Z",
+   "side": "under",
+   "player": "C.J. Cox",
+   "prop_market": "Points",
+   "athleteId": 375,
+   "home_cbbd": "Wisconsin",
+   "away_cbbd": "Purdue",
+   "first": {
+    "at": "2026-12-08T19:31:52.437497+00:00",
+    "line": 7.5
+   },
+   "h": [
+    [
+     "2026-12-08T19:31:52.437497+00:00",
+     7.5,
+     6.9,
+     18.4,
+     "B",
+     1,
+     115.0
+    ]
+   ],
+   "mu": "D"
   }
  },
- "updated": "2026-12-08T18:32:54.737359+00:00"
+ "updated": "2026-12-08T19:31:52.437497+00:00"
 }
