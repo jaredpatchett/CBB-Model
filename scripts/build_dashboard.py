@@ -74,6 +74,14 @@ td{padding:10px 12px;border-bottom:1px solid var(--rule);font-size:13px}tr.click
 .dots{display:flex;gap:3px}.dot{font-size:9px;font-weight:800;width:22px;height:18px;display:inline-flex;align-items:center;justify-content:center;border-radius:4px}.dot.u{background:rgba(57,240,122,.2);color:var(--neon)}.dot.d{background:rgba(255,90,90,.2);color:var(--red)}
 .panel{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:16px 18px;margin-bottom:14px}.panel h3{margin:0 0 4px;font-family:var(--display);font-style:italic;font-weight:900;font-size:20px;text-transform:uppercase}.pn{font-size:11.5px;color:var(--muted);margin-bottom:10px}
 .mnav{display:none}
+.trk-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 14px}.trk-tools input.f{min-width:200px}
+.trow{display:grid;grid-template-columns:62px 1fr auto auto;gap:12px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--rule);border-left:3px solid var(--purple)}
+.trow.A{border-left-color:var(--neon)}.trow.C{border-left-color:var(--red)}.trow.off{opacity:.55}
+.tplay{font-weight:800;font-size:14px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}.tres{text-align:right;min-width:86px}.tu{display:flex;gap:4px;align-items:center;justify-content:flex-end;min-width:70px}
+.rp{display:inline-block;font-size:10.5px;font-weight:900;letter-spacing:.08em;border-radius:6px;padding:3px 8px;border:1px solid var(--rule2);background:var(--chip);color:var(--dim)}
+.rp.pos{color:var(--neon);border-color:rgba(57,240,122,.55)}.rp.neg{color:var(--red);border-color:rgba(255,90,90,.55)}.rp.dropped{color:var(--muted2)}.rp.pending{color:var(--amber);border-color:rgba(255,176,32,.45)}
+input.f.sm{width:54px;padding:2px 5px;font-size:11px}.tab.sm{padding:3px 7px;font-size:11px}
+@media(max-width:900px){.trow{grid-template-columns:50px 1fr auto}.trow .tu{grid-column:2/-1;justify-content:flex-start}.trk-tools input.f{min-width:0;width:100%;flex:1 1 100%}}
 input.f{background:var(--chip);border:1px solid var(--rule2);color:var(--text);border-radius:8px;padding:7px 10px;font-size:12px}
 @media(max-width:900px){.grid2{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.nav,.asof{display:none}.top{padding:0 16px}.wrap{padding:14px 12px 96px}
 .mnav{display:flex;position:fixed;bottom:0;left:0;right:0;background:rgba(7,9,10,.97);border-top:1px solid var(--rule);z-index:30;overflow-x:auto}
@@ -87,9 +95,10 @@ input.f{background:var(--chip);border:1px solid var(--rule2);color:var(--text);b
 <script>
 window.MODEL_DATA = __DATA__;
 (function(){
-var D = window.MODEL_DATA, S = {page:'edge', open:null, totShow:'all', propShow:'official', propMk:'ALL', hist:'all', perfMk:'spread'};
+var D = window.MODEL_DATA, S = {page:'edge', open:null, totShow:'all', propShow:'official', propMk:'ALL', hist:'all', perfMk:'spread', tv:'model', tm:'all', tg:'all', ts:'all', td:'all', tq:'', tn:150, tpre:false, unit:100};
+try { var su = parseFloat(localStorage.getItem('cbb_unit')); if (su > 0) S.unit = su; } catch(e) {}
 try { var sp = localStorage.getItem('cbb_page'); if (sp) S.page = sp; } catch(e) {}
-var PAGES = [['edge','Edge Board'],['totals','Totals'],['props','Player Props'],['tracker','My Tracker'],['perf','Model Performance']];
+var PAGES = [['edge','Edge Board'],['totals','Totals'],['props','Player Props'],['tracker','Tracker'],['perf','Model Performance']];
 var GM = {A:['&#128293;','Bet it'],B:['&#127922;','Degen play, not a bet'],C:['&#128683;','Don&rsquo;t play']};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function sg(x,d){if(x==null||isNaN(x))return '&ndash;';return (x>0?'+':'')+Number(x).toFixed(d==null?1:d);}
@@ -101,9 +110,14 @@ function badge(g){return g?'<span class="gb '+g+'">'+GM[g][0]+' '+g+'</span>':''
 function rec(o){if(!o||!(o.w+o.l))return '0-0';return o.w+'-'+o.l+(o.p?'-'+o.p:'');}
 function gameOf(p){for(var i=0;i<D.games.length;i++){var g=D.games[i];if(g.home===p.home&&g.away===p.away&&g.kickoff===p.kickoff)return i;}return -1;}
 // ---- tracker (this browser only)
-function trk(){try{return JSON.parse(localStorage.getItem('cbb_trk')||'[]');}catch(e){return [];}}
+function trk(){var t;try{t=JSON.parse(localStorage.getItem('cbb_trk')||'[]');}catch(e){return [];}
+  // 12/2026: ids gained the prop stat (two props on one player and side used to share an id). Upgrade old ones once.
+  var ch=false;t.forEach(function(x){if(String(x.id).split('|').length===6){var lb=String(x.label||'').toLowerCase(),hit=null;
+    (D.tracker||[]).concat(D.props||[]).forEach(function(r){var rid=r.id||pid(r),pm=String(r.pm||r.prop_market||'');if(rid.indexOf(x.id+'|')===0&&(!pm||lb.indexOf(pm.toLowerCase())>=0))hit=rid;});
+    x.id=hit||(x.id+'|'+(x.market==='prop'?(['points','rebounds','assists','threes'].filter(function(k){return lb.indexOf(k)>=0;})[0]||'').replace(/^./,function(c){return c.toUpperCase();}):''));ch=true;}});
+  if(ch)trkSave(t);return t;}
 function trkSave(t){try{localStorage.setItem('cbb_trk',JSON.stringify(t));}catch(e){}}
-function pid(p){return [p.market,p.home,p.away,p.kickoff,p.side,p.player||''].join('|');}
+function pid(p){return [p.market,p.home,p.away,p.kickoff,p.side,p.player||'',p.prop_market||''].join('|');}
 function inTrk(p){return trk().some(function(x){return x.id===pid(p);});}
 window.__trk=function(i,list){var p=(list==='props'?D.props:list==='totals'?D.totals:D.spreads)[i];var t=trk();if(!t.some(function(x){return x.id===pid(p);})){t.push({id:pid(p),label:label(p),grade:p.grade,market:p.market,kickoff:p.kickoff,line:p.line,price:p.price||-110,res:null,at:new Date().toISOString()});trkSave(t);}render();};
 window.__res=function(id,r){var t=trk();t.forEach(function(x){if(x.id===id)x.res=x.res===r?null:r;});trkSave(t);render();};
@@ -192,11 +206,112 @@ function pageProps(){var mk=S.propMk,arr=D.props.filter(function(p){return (S.pr
   '<div class="card"><div class="grp"><span class="pill pr">PROPS</span> '+(S.propShow==='official'?'official plays':'every line the model priced')+'<span style="margin-left:auto">'+arr.length+'</span></div>'+
   (arr.length?arr.slice(0,150).map(function(p){return playRow(p,D.props.indexOf(p),'props');}).join(''):'<div class="empty">No props posted yet. Books post college props mostly on bigger games, usually the day before.</div>')+'</div>'+
   '<div class="pn" style="margin-top:10px">Every prop line is saved and graded from the box score. Backtest (Nov 11-17): &#128293; A&rsquo;s 45-22 (+25%), B&rsquo;s and C&rsquo;s lost. One early-season week, so treat props as watch-only until the live record backs it up.</div>';}
-function pageTracker(){var t=trk().slice().sort(function(a,b){return a.kickoff<b.kickoff?1:-1;});var w=0,l=0,u=0;
-  t.forEach(function(x){if(x.res==='W'){w++;var pr=Number(x.price)||-110;u+=pr>0?pr/100:100/Math.abs(pr);}else if(x.res==='L'){l++;u-=1;}});
-  return '<div class="sh"><h2>My Tracker</h2><span class="sub">your bets &middot; saved in this browser</span></div>'+
-  '<div class="kpis"><div class="kpi"><div class="l">Record</div><div class="v">'+w+'-'+l+'</div></div><div class="kpi"><div class="l">Units</div><div class="v '+(u>=0?'g':'')+'">'+sg(u,2)+'</div></div><div class="kpi"><div class="l">Pending</div><div class="v">'+t.filter(function(x){return !x.res;}).length+'</div></div><div class="kpi"><div class="l">ROI</div><div class="v">'+(w+l?sg(u/(w+l)*100)+'%':'&ndash;')+'</div></div></div>'+
-  '<div class="card" style="margin-top:14px">'+(t.length?'<table><tr><th>Play</th><th class="hide-m">When</th><th>Result</th><th></th></tr>'+t.map(function(x){var id=esc(JSON.stringify(x.id));return '<tr><td>'+badge(x.grade)+' '+esc(x.label)+'</td><td class="hide-m note">'+kick(x.kickoff)+'</td><td>'+['W','L','P'].map(function(r){return '<button class="tab'+(x.res===r?' on':'')+'" onclick=\'window.__res('+id+',"'+r+'")\'>'+r+'</button>';}).join(' ')+'</td><td><button class="trk" onclick=\'window.__del('+id+')\'>&times;</button></td></tr>';}).join('')+'</table>':'<div class="empty">Tap +TRK on any play to track it here.</div>')+'</div>';}
+// ---- Tracker (12/2026, Rod: "a tracker of all the spreads, totals, and player props like the CFB model").
+// Two views. Model plays: every official play the model has made, logged and graded by the pipeline
+// (D.tracker, read from the play log), so it is the same on every device. My bets: what you tracked
+// with +TRK (this browser), now graded automatically at YOUR line from the same scores/box scores.
+var TR=D.tracker||[],TRI={};TR.forEach(function(r){TRI[r.id]=r;});
+function trLine(r,ln){if(r.m==='spread'){var v=r.side==='home'?ln:-ln;return (v>0?'+':'')+v;}return ln;}
+function trLabel(r,ln){ln=ln==null?r.l1:ln;
+  if(r.m==='spread')return short(r.side==='home'?r.home:r.away)+' '+trLine(r,ln);
+  if(r.m==='total')return (r.side==='under'?'Under ':'Over ')+ln;
+  return (r.pl||'')+' '+(r.side==='over'?'O':'U')+ln+' '+String(r.pm||'').toLowerCase();}
+function dayKey(iso){try{return new Date(iso).toLocaleDateString('en-CA');}catch(e){return String(iso).slice(0,10);}}
+function dayName(k){var d=new Date(k+'T12:00:00');return d.toLocaleDateString([], {weekday:'short',month:'short',day:'numeric'});}
+function payout(res,price){var pr=Number(price)||-110;return res==='W'?(pr>0?pr/100:100/Math.abs(pr)):res==='L'?-1:0;}
+// grade a bet at its own line from the final score ("away-home") or the player's actual line
+function settleAt(r,line){if(!r)return null;if(r.r==='V')return 'V';line=Number(line);if(isNaN(line))return null;var d;
+  if((r.m==='prop'&&r.act==null)||(r.m!=='prop'&&!r.sc))return r.r&&Number(line)===Number(r.l1)?r.r:null;
+  if(r.m==='prop'){d=(r.act-line)*(r.side==='over'?1:-1);}
+  else{if(!r.sc)return null;var s=String(r.sc).split('-'),ap=Number(s[0]),hp=Number(s[1]);if(isNaN(ap)||isNaN(hp))return null;
+    if(r.m==='spread'){var c=(hp-ap)+line;d=r.side==='home'?c:-c;}else d=(hp+ap-line)*(r.side==='over'?1:-1);}
+  return d>0?'W':d<0?'L':'P';}
+function summ(list){var w=0,l=0,p=0,u=0;list.forEach(function(x){if(x.res==='W')w++;else if(x.res==='L')l++;else if(x.res==='P')p++;else return;u+=x.u||0;});var n=w+l+p;return {w:w,l:l,p:p,u:u,n:n,roi:n?u/n*100:null};}
+function recTxt(o){return o.n?o.w+'-'+o.l+(o.p?'-'+o.p:''):'&ndash;';}
+function uTxt(o,d){return o.n?'<span class="'+(o.u>=0?'pos':'neg')+'">'+sg(o.u,d==null?1:d)+'u</span>':'&ndash;';}
+function resPill(res,st){var t={W:'W',L:'L',P:'PUSH',V:'VOID'}[res]||(st==='dropped'?'DROPPED':'PENDING');
+  var c=res==='W'?'pos':res==='L'?'neg':'';return '<span class="rp '+c+(res?'':' '+(st||'pending'))+'">'+t+'</span>';}
+var MKN={spread:'Spreads',total:'Totals',prop:'Props'};
+var MKP={spread:'<span class="pill sp">SPREAD</span>',total:'<span class="pill tot">TOTAL</span>',prop:'<span class="pill pr">PROP</span>'};
+window.__tset=function(k,v){S[k]=v;S.tn=150;render();};
+window.__tq=function(v){S.tq=v;S.tn=150;render();var e=document.getElementById('tq');if(e){e.focus();try{e.setSelectionRange(v.length,v.length);}catch(x){}}};
+window.__tmore=function(){S.tn=(S.tn||150)+200;render();};
+window.__trkRow=function(id){var r=TRI[id];if(!r)return;var t=trk();if(!t.some(function(x){return x.id===id;})){
+  t.push({id:id,label:trLabel(r),grade:r.g,market:r.m,kickoff:r.ko,line:r.l1,price:r.pr||-110,res:null,at:new Date().toISOString()});trkSave(t);}render();};
+function awaySpread(x){var a=String(x.id).split('|');return a[0]==='spread'&&a[4]==='away';}
+window.__tedit=function(id,k,v){var t=trk();t.forEach(function(x){if(x.id===id){var n=parseFloat(v);if(!isNaN(n)){if(k==='line'&&awaySpread(x))n=-n;x[k]=n;var r=TRI[id];if(r&&k==='line')x.label=trLabel(r,n);}}});trkSave(t);render();};
+window.__unit=function(v){var n=parseFloat(v);if(!isNaN(n)&&n>0){S.unit=n;try{localStorage.setItem('cbb_unit',String(n));}catch(e){}}render();};
+function trFilter(){var q=String(S.tq||'').toLowerCase().trim(),now=Date.now(),days=S.td==='today'?0:S.td==='7'?7:S.td==='30'?30:null,today=dayKey(new Date().toISOString());
+  return TR.filter(function(r){
+    if(r.pre&&!S.tpre)return false;
+    if(days!=null){if(days===0){if(dayKey(r.ko)!==today)return false;}else if(now-Date.parse(r.ko)>days*864e5)return false;}
+    if(q&&(r.home+' '+r.away+' '+(r.pl||'')+' '+short(r.home)+' '+short(r.away)).toLowerCase().indexOf(q)<0)return false;
+    return true;});}
+function pageTracker(){
+  var view=S.tv||'model';
+  var head='<div class="sh"><h2>Tracker</h2><span class="sub">'+(view==='model'?'every official spread, total &amp; prop &middot; graded automatically &middot; same on every device':'your bets &middot; saved in this browser &middot; graded automatically at your line')+'</span></div>'+
+    '<div class="tabs">'+[['model','Model plays'],['mine','My bets ('+trk().length+')']].map(function(v){return '<button class="tab'+(view===v[0]?' on':'')+'" onclick="window.__tset(&quot;tv&quot;,&quot;'+v[0]+'&quot;)">'+v[1]+'</button>';}).join('')+'</div>';
+  return head+(view==='model'?trModel():trMine());}
+function trModel(){
+  var base=trFilter(),mk=S.tm||'all',gr=S.tg||'all',st=S.ts||'all';
+  var F=base.filter(function(r){return (mk==='all'||r.m===mk)&&(gr==='all'||r.g===gr)&&(st==='all'||r.st===st||(st==='graded'&&r.st==='void'));});
+  var res=function(list){return list.filter(function(r){return !r.pre;}).map(function(r){return {res:r.r==='V'?null:r.r,u:r.u,m:r.m,g:r.g};});};
+  var all=summ(res(F)),pend=F.filter(function(r){return r.st==='pending';}).length;
+  var sel=function(k,opts,cur){return '<div class="tabs" style="margin:0">'+opts.map(function(o){return '<button class="tab'+(cur===o[0]?' on':'')+'" onclick="window.__tset(&quot;'+k+'&quot;,&quot;'+o[0]+'&quot;)">'+o[1]+'</button>';}).join('')+'</div>';};
+  var tools='<div class="trk-tools">'+sel('tm',[['all','All'],['spread','Spreads'],['total','Totals'],['prop','Props']],mk)+
+    sel('tg',[['all','All grades'],['A','&#128293; A'],['B','&#127922; B'],['C','&#128683; C']],gr)+
+    sel('ts',[['all','Any status'],['pending','Pending'],['graded','Graded'],['dropped','Dropped']],st)+
+    sel('td',[['all','Season'],['30','30 days'],['7','7 days'],['today','Today']],S.td||'all')+
+    '<input id="tq" class="f" placeholder="Search team or player" value="'+esc(S.tq||'')+'" oninput="window.__tq(this.value)">'+
+    '<label class="note" style="display:flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" '+(S.tpre?'checked':'')+' onchange="window.__tset(&quot;tpre&quot;,this.checked)">pre-launch (Nov 17-19)</label></div>';
+  var kp='<div class="kpis"><div class="kpi"><div class="l">Record</div><div class="v">'+(all.n?recTxt(all):'0-0')+'</div><div class="s">'+(all.n?Math.round(all.w/Math.max(1,all.w+all.l)*100)+'% hit':'')+'</div></div>'+
+    '<div class="kpi"><div class="l">Units</div><div class="v '+(all.u>=0?'g':'')+'" style="'+(all.u<0?'color:var(--red)':'')+'">'+sg(all.u,1)+'</div><div class="s">1 unit a play, at the price</div></div>'+
+    '<div class="kpi"><div class="l">ROI</div><div class="v">'+(all.roi==null?'&ndash;':sg(all.roi)+'%')+'</div></div>'+
+    '<div class="kpi"><div class="l">Pending</div><div class="v">'+pend+'</div><div class="s">'+F.length+' plays shown</div></div></div>';
+  // market x grade, for the date/search filter only (always the full grid)
+  var B=res(base),cell=function(m,g){var o=summ(B.filter(function(x){return (m==='all'||x.m===m)&&(g==='all'||x.g===g);}));
+    return '<td class="num">'+recTxt(o)+'<div class="note">'+uTxt(o)+(o.roi!=null?' &middot; '+sg(o.roi)+'%':'')+'</div></td>';};
+  var grid='<div class="panel" style="margin-top:14px"><h3>By market and grade</h3><div class="pn">Graded at the last line before tip, 1 unit a play. Dropped plays (pulled before tip) and voids don&rsquo;t count'+(S.tpre?'; pre-launch plays never count':'')+'.</div><table><tr><th></th><th class="num">&#128293; A</th><th class="num">&#127922; B</th><th class="num">&#128683; C</th><th class="num">All</th></tr>'+
+    ['spread','total','prop','all'].map(function(m){return '<tr><td><b>'+(m==='all'?'All':MKN[m])+'</b></td>'+['A','B','C','all'].map(function(g){return cell(m,g);}).join('')+'</tr>';}).join('')+'</table></div>';
+  var mine={};trk().forEach(function(x){mine[x.id]=1;});
+  var n=S.tn||150,shown=F.slice(0,n),days=[],by={};
+  shown.forEach(function(r){var k=dayKey(r.ko);if(!by[k]){by[k]=[];days.push(k);}by[k].push(r);});
+  var rows=days.map(function(k){var ds=summ(res(F.filter(function(r){return dayKey(r.ko)===k;})));
+    return '<div class="grp"><b style="color:var(--text)">'+dayName(k)+'</b><span>'+(ds.n?recTxt(ds)+' &middot; '+uTxt(ds,2):by[k].length+' plays')+'</span></div>'+by[k].map(function(r){
+      var moved=r.l0!=null&&r.l0!==r.l1?'flagged at '+trLine(r,r.l0)+' &middot; ':'';
+      var gch=r.g0&&r.g0!==r.g?' <span class="note">(flagged '+r.g0+')</span>':'';
+      var detail=r.m==='prop'?(r.act!=null?'had '+r.act:''):(r.sc?esc(short(r.away))+' '+String(r.sc).split('-')[0]+', '+esc(short(r.home))+' '+String(r.sc).split('-')[1]:'');
+      var edge=r.m==='prop'?sg(r.ed)+'% edge':(r.ed!=null?r.ed+' pt edge':'');
+      var btn=r.st==='pending'?(mine[r.id]?'<span class="trk in">&#10003; TRK</span>':'<button class="trk" onclick="window.__trkRow(&quot;'+esc(r.id).replace(/'/g,'&#39;')+'&quot;)">+TRK</button>'):'';
+      return '<div class="trow '+(r.g||'')+(r.st==='dropped'?' off':'')+'"><div>'+badge(r.g)+'</div>'+
+        '<div><div class="tplay">'+MKP[r.m]+' '+esc(trLabel(r))+(r.pr&&r.m==='prop'?' <span class="note">('+(r.pr>0?'+':'')+r.pr+')</span>':'')+gch+(r.pre?' <span class="tag">pre-launch</span>':'')+'</div>'+
+        '<div class="note">'+esc(short(r.away))+' at '+esc(short(r.home))+' &middot; '+new Date(r.ko).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})+' &middot; '+moved+(r.md!=null?'model '+(r.m==='spread'?trLine(r,Math.round(r.md*10)/10):r.md)+' &middot; ':'')+edge+'</div></div>'+
+        '<div class="tres">'+resPill(r.r,r.st)+'<div class="note">'+detail+'</div></div>'+
+        '<div class="num tu">'+(r.r&&r.r!=='V'&&r.u!=null?'<span class="'+(r.u>=0?'pos':'neg')+'">'+sg(r.u,2)+'</span>':'')+btn+'</div></div>';}).join('');}).join('');
+  var more=F.length>n?'<div style="padding:12px;text-align:center"><button class="tab" onclick="window.__tmore()">Show more ('+(F.length-n)+' left)</button></div>':'';
+  return tools+kp+grid+'<div class="card">'+(rows||'<div class="empty">No plays match.</div>')+more+'</div>';}
+function trMine(){
+  var unit=S.unit||100,t=trk().slice().sort(function(a,b){return a.kickoff<b.kickoff?1:-1;});
+  var L=t.map(function(x){var r=TRI[x.id],auto=settleAt(r,x.line),res=x.res||auto;return {x:x,r:r,auto:auto,res:res==='V'?null:res,void:res==='V',u:payout(res,x.price),m:x.market||(r&&r.m),g:x.grade};});
+  var all=summ(L),pend=L.filter(function(o){return !o.res&&!o.void;}).length;
+  var kp='<div class="kpis"><div class="kpi"><div class="l">Record</div><div class="v">'+(all.n?recTxt(all):'0-0')+'</div></div>'+
+    '<div class="kpi"><div class="l">Units</div><div class="v '+(all.u>=0?'g':'')+'" style="'+(all.u<0?'color:var(--red)':'')+'">'+sg(all.u,2)+'</div><div class="s">'+(all.roi==null?'':sg(all.roi)+'% ROI')+'</div></div>'+
+    '<div class="kpi"><div class="l">Profit</div><div class="v" style="color:'+(all.u>=0?'var(--neon)':'var(--red)')+'">'+(all.u<0?'-':'')+'$'+Math.abs(all.u*unit).toFixed(0)+'</div><div class="s">at $<input class="f" style="width:64px;padding:3px 6px" value="'+unit+'" onchange="window.__unit(this.value)"> a unit</div></div>'+
+    '<div class="kpi"><div class="l">Pending</div><div class="v">'+pend+'</div></div></div>';
+  var grid='<div class="panel" style="margin-top:14px"><h3>By market</h3><table><tr><th></th><th class="num">Record</th><th class="num">Units</th><th class="num">ROI</th></tr>'+
+    ['spread','total','prop'].map(function(m){var o=summ(L.filter(function(z){return z.m===m;}));return '<tr><td><b>'+MKN[m]+'</b></td><td class="num">'+recTxt(o)+'</td><td class="num">'+uTxt(o,2)+'</td><td class="num">'+(o.roi==null?'&ndash;':sg(o.roi)+'%')+'</td></tr>';}).join('')+
+    '<tr><td><b>&#128293; A only</b></td>'+(function(){var o=summ(L.filter(function(z){return z.g==='A';}));return '<td class="num">'+recTxt(o)+'</td><td class="num">'+uTxt(o,2)+'</td><td class="num">'+(o.roi==null?'&ndash;':sg(o.roi)+'%')+'</td>';})()+'</tr></table></div>';
+  var rows=L.map(function(o){var x=o.x,id=esc(JSON.stringify(x.id));
+    return '<div class="trow '+(x.grade||'')+'"><div>'+badge(x.grade)+'</div><div><div class="tplay">'+(MKP[o.m]||'')+' '+esc(x.label)+'</div>'+
+      '<div class="note">'+kick(x.kickoff)+' &middot; line <input class="f sm" value="'+(awaySpread(x)?-x.line:x.line)+'" onchange=\'window.__tedit('+id+',"line",this.value)\'> odds <input class="f sm" value="'+x.price+'" onchange=\'window.__tedit('+id+',"price",this.value)\'>'+
+      (o.r&&o.r.st==='dropped'?' &middot; <span style="color:var(--amber)">model dropped this play before tip</span>':'')+'</div></div>'+
+      '<div class="tres">'+(o.void?resPill('V'):resPill(o.res))+'<div class="note">'+(x.res?'set by you':o.auto?'auto':'')+'</div></div>'+
+      '<div class="num tu">'+(o.res?'<span class="'+(o.u>=0?'pos':'neg')+'">'+sg(o.u,2)+'</span> ':'')+
+      ['W','L','P'].map(function(r){return '<button class="tab sm'+(x.res===r?' on':'')+'" title="Set it yourself (tap again to go back to automatic)" onclick=\'window.__res('+id+',"'+r+'")\'>'+r+'</button>';}).join('')+
+      '<button class="trk" onclick=\'window.__del('+id+')\'>&times;</button></div></div>';}).join('');
+  return kp+grid+'<div class="card">'+(rows||'<div class="empty">Tap +TRK on any play (Edge Board, Totals, Props, or Model plays here) to track it.</div>')+'</div>'+
+    '<div class="pn" style="margin-top:8px">Graded automatically from the final score or box score at the line and odds you entered. W/L/P set it by hand; tap it again to go back to automatic. Saved in this browser only.</div>';}
+
 function pagePerf(){var R=D.record||{},M=(R.markets||{})[S.perfMk]||{},G=M.grades||{};var mk=S.perfMk;
   var grow=function(g){var o=G[g]||{},n=(o.w||0)+(o.l||0);return '<tr><td>'+badge(g)+' '+GM[g][1]+'</td><td class="num">'+rec(o)+'</td><td class="num '+((o.units||0)>=0?'pos':'neg')+'">'+(n?sg(o.units)+'u':'&ndash;')+'</td><td class="num">'+(o.roi==null?'&ndash;':sg(o.roi)+'%')+'</td><td class="num hide-m">'+(n?Math.round(o.w/n*100)+'%':'&ndash;')+'</td></tr>';};
   var hist=(R.history||[]).filter(function(h){return h.market===mk&&(S.hist==='all'||h.final_grade===S.hist);}).slice(0,60);
@@ -239,6 +354,13 @@ render();
 
 def main():
     data = json.load(open(f"{config.DOCS_DATA_DIR}/latest.json"))
+    # Tracker (12/2026): every official play, read straight from the play log so
+    # it is the same on every device and doesn't wait on the export.
+    from src.analysis import play_log
+    lp = f"{config.DOCS_DATA_DIR}/play_log.json"
+    pp = f"{config.DOCS_DATA_DIR}/play_log_provisional_nov17-19.json"
+    if os.path.exists(lp):
+        data["tracker"] = play_log.tracker(play_log.load(lp), play_log.load(pp) if os.path.exists(pp) else None)
     html = TEMPLATE.replace("__DATA__", json.dumps(data, default=str).replace("</", "<\\/"))
     with open("docs/dashboard.html", "w") as f:
         f.write(html)

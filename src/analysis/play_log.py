@@ -194,3 +194,32 @@ def record(log):
                                                      "final_line", "final_grade", "result", "units", "final_score", "actual")}
                              for p in done), key=lambda r: r["kickoff"], reverse=True)
     return out
+
+
+def tracker(log, provisional=None):
+    """Every play the model has made official, for the site's Tracker (12/2026):
+    pending, graded, voided and dropped, newest first, compact keys. `id` matches
+    the dashboard's own play id (market|home|away|kickoff|side|player|prop_market) so a bet
+    tracked with +TRK can be graded from it. Pre-launch plays (Nov 17-19) come
+    along flagged pre=1 and are never in the record."""
+    rows = []
+    for src, pre in ((log, 0), (provisional or {}, 1)):
+        for p in (src.get("plays") or {}).values():
+            h = p.get("h") or []
+            if not h:
+                continue
+            f = _final(p) or h[-1]
+            dropped = bool(p.get("dropped")) or (not p.get("result") and f[5] == 0)
+            r = p.get("result")
+            st = "void" if r == "V" else ("graded" if r in ("W", "L", "P") else ("dropped" if dropped else "pending"))
+            rows.append({
+                "id": "|".join([p["market"], p["home"], p["away"], str(p["kickoff"]), p["side"], p.get("player") or "", p.get("prop_market") or ""]),
+                "m": p["market"], "home": p["home"], "away": p["away"], "ko": p["kickoff"], "side": p["side"],
+                "pl": p.get("player"), "pm": p.get("prop_market"),
+                "l0": h[0][1], "l1": p.get("final_line", f[1]), "g0": h[0][4], "g": p.get("final_grade") or f[4],
+                "md": f[2], "ed": f[3], "pr": f[6] if len(f) > 6 else None,
+                "r": r, "u": p.get("units"), "sc": p.get("final_score"), "act": p.get("actual"),
+                "st": st, "pre": pre, "at": (p.get("first") or {}).get("at"),
+            })
+    rows.sort(key=lambda x: (x["ko"], x["at"] or ""), reverse=True)
+    return rows

@@ -1,15 +1,20 @@
 name: Daily CBB model run
 
 # Fetch -> features -> train -> today's lines -> export -> dashboard -> alerts.
-# Twice a day in season: 15:07 UTC (8am Arizona, overnight lines) and
-# 21:07 UTC (2pm Arizona, props usually post the day of the game).
+#
+# 12/2026: GitHub was starting the fixed 8am / 2pm Arizona runs 4-9 hours late
+# (the "8am" run landed ~3-4pm, the "2pm" one ~7pm-midnight), so the site never
+# updated in the morning. Now the schedule checks every hour, and the "check"
+# job lets a run go ahead only when it's 6am-midnight Arizona time and the site
+# hasn't updated in the last 3 hours. However late GitHub is, the first check
+# after 6am updates the site. Each run costs ~15-100 Odds API credits.
+# A manual run (Actions tab, or start_daily_run.yml) always goes ahead.
 # data/raw is cached between runs (past seasons once; the current season is
 # topped up with only the last few days of box scores each run).
 on:
   workflow_dispatch:
   schedule:
-    - cron: "7 15 * 11,12,1,2,3,4 *"
-    - cron: "7 21 * 11,12,1,2,3,4 *"
+    - cron: "23 * * 11,12,1,2,3,4 *"
 
 permissions:
   contents: write
@@ -19,7 +24,37 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.c.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        name: Run now? (6am-midnight Arizona, last update 3+ hours ago)
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          git fetch -q --depth 1 origin main
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import datetime as dt, json, os, subprocess
+          from zoneinfo import ZoneInfo
+          now = dt.datetime.now(dt.timezone.utc)
+          az = now.astimezone(ZoneInfo("America/Phoenix"))
+          try:
+              meta = json.loads(subprocess.check_output(["git", "show", "origin/main:docs/data/latest.json"]))["meta"]
+              age = (now - dt.datetime.fromisoformat(meta["generated_at"])).total_seconds() / 3600
+          except Exception:
+              age = 99.0
+          go = os.environ["EVENT"] != "schedule" or (6 <= az.hour <= 23 and age >= 3)
+          import sys
+          print(f"Arizona {az:%a %H:%M}, last update {age:.1f}h ago -> {'run' if go else 'skip'}", file=sys.stderr)
+          print(f"go={'true' if go else 'false'}")
+          PY
+
   run:
+    needs: check
+    if: needs.check.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
