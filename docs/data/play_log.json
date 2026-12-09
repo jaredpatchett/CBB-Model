@@ -40231,7 +40231,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 142.5,
+   "final_score": "64-93"
   },
   "total|Arkansas Razorbacks|Oakland Golden Grizzlies|2026-12-09T02:00:00Z|under": {
    "market": "total",
@@ -40393,7 +40398,8 @@
      0,
      null
     ]
-   ]
+   ],
+   "dropped": true
   },
   "total|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under": {
    "market": "total",
@@ -40492,7 +40498,8 @@
      0,
      null
     ]
-   ]
+   ],
+   "dropped": true
   },
   "spread|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|home": {
    "market": "spread",
@@ -40692,7 +40699,13 @@
      -122.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 5.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 4.5,
+   "final_score": "78-84"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|under|Amari Allen|Points": {
    "market": "prop",
@@ -40793,7 +40806,13 @@
     ]
    ],
    "mu": "A",
-   "fav": 1
+   "fav": 1,
+   "actual": 15.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 13.5,
+   "final_score": "78-84"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|over|Mercy Miller|Points": {
    "market": "prop",
@@ -40893,7 +40912,8 @@
      -113
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "dropped": true
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|under|Dedan Thomas Jr.|Points": {
    "market": "prop",
@@ -40993,7 +41013,13 @@
      -120.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 26.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 16.5,
+   "final_score": "78-84"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|under|Aden Holloway|Points": {
    "market": "prop",
@@ -41165,7 +41191,13 @@
      -140.0
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "actual": 20.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 14.5,
+   "final_score": "78-84"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|over|Joseph Tugler|Points": {
    "market": "prop",
@@ -41328,7 +41360,8 @@
      -125
     ]
    ],
-   "mu": "A+"
+   "mu": "A+",
+   "dropped": true
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|over|Tomislav Ivisic|Points": {
    "market": "prop",
@@ -41482,7 +41515,13 @@
      110
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 10.0,
+   "result": "W",
+   "units": 1.1,
+   "final_grade": "C",
+   "final_line": 9.5,
+   "final_score": "91-77"
   },
   "prop|Duke Blue Devils|Georgia Bulldogs|2026-12-09T02:00:00Z|under|John Blackwell|Points": {
    "market": "prop",
@@ -41727,7 +41766,13 @@
      -154.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 2.0,
+   "result": "W",
+   "units": 0.6494,
+   "final_grade": "B",
+   "final_line": 3.5,
+   "final_score": "78-84"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|under|Amari Allen|Threes": {
    "market": "prop",
@@ -41809,7 +41854,13 @@
      -114.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 1.0,
+   "result": "W",
+   "units": 0.8772,
+   "final_grade": "B",
+   "final_line": 1.5,
+   "final_score": "78-84"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|under|Aden Holloway|Threes": {
    "market": "prop",
@@ -41891,7 +41942,13 @@
      -118.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 4.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 2.5,
+   "final_score": "78-84"
   },
   "prop|St. John's Red Storm|Wagner Seahawks|2026-12-08T23:30:00Z|over|Keyshawn Hall|Assists": {
    "market": "prop",
@@ -41973,7 +42030,13 @@
      103
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "actual": 2.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "55-85"
   },
   "prop|St. John's Red Storm|Wagner Seahawks|2026-12-08T23:30:00Z|under|Quinn Ellis|Assists": {
    "market": "prop",
@@ -42055,7 +42118,13 @@
      102.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 8.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 6.5,
+   "final_score": "55-85"
   },
   "prop|St. John's Red Storm|Wagner Seahawks|2026-12-08T23:30:00Z|over|Quinn Ellis|Points": {
    "market": "prop",
@@ -42137,7 +42206,13 @@
      117
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 9.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 9.5,
+   "final_score": "55-85"
   },
   "prop|St. John's Red Storm|Wagner Seahawks|2026-12-08T23:30:00Z|over|Ruben Prey|Threes": {
    "market": "prop",
@@ -42219,7 +42294,13 @@
      127
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 0.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 0.5,
+   "final_score": "55-85"
   },
   "prop|St. John's Red Storm|Wagner Seahawks|2026-12-08T23:30:00Z|over|Ian Jackson|Threes": {
    "market": "prop",
@@ -42301,7 +42382,13 @@
      -157
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 3.0,
+   "result": "W",
+   "units": 0.6369,
+   "final_grade": "C",
+   "final_line": 1.5,
+   "final_score": "55-85"
   },
   "prop|St. John's Red Storm|Wagner Seahawks|2026-12-08T23:30:00Z|over|Quinn Ellis|Threes": {
    "market": "prop",
@@ -42383,7 +42470,13 @@
      118
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 0.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 0.5,
+   "final_score": "55-85"
   },
   "prop|St. John's Red Storm|Wagner Seahawks|2026-12-08T23:30:00Z|over|Quinn Ellis|Rebounds": {
    "market": "prop",
@@ -42465,7 +42558,13 @@
      128
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 5.0,
+   "result": "W",
+   "units": 1.28,
+   "final_grade": "B",
+   "final_line": 4.5,
+   "final_score": "55-85"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|under|Kyan Evans|Assists": {
    "market": "prop",
@@ -42547,7 +42646,13 @@
      -160.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 5.0,
+   "result": "W",
+   "units": 0.625,
+   "final_grade": "B",
+   "final_line": 6.5,
+   "final_score": "91-77"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|over|Isaac Asuma|Rebounds": {
    "market": "prop",
@@ -42629,7 +42734,13 @@
      110
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 4.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 4.5,
+   "final_score": "91-77"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|over|Tomislav Ivisic|Assists": {
    "market": "prop",
@@ -42711,7 +42822,13 @@
      -164
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 4.0,
+   "result": "W",
+   "units": 0.6098,
+   "final_grade": "C",
+   "final_line": 1.5,
+   "final_score": "91-77"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|over|Jaylen Crocker-Johnson|Assists": {
    "market": "prop",
@@ -42793,7 +42910,13 @@
      110
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 2.0,
+   "result": "W",
+   "units": 1.1,
+   "final_grade": "C",
+   "final_line": 1.5,
+   "final_score": "91-77"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|under|Ethan Brown|Assists": {
    "market": "prop",
@@ -42875,7 +42998,13 @@
      104.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 3.0,
+   "result": "W",
+   "units": 1.04,
+   "final_grade": "A",
+   "final_line": 3.5,
+   "final_score": "91-77"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|under|Jaylen Crocker-Johnson|Threes": {
    "market": "prop",
@@ -42958,7 +43087,13 @@
     ]
    ],
    "mu": "A+",
-   "fav": 1
+   "fav": 1,
+   "actual": 2.0,
+   "result": "W",
+   "units": 1.03,
+   "final_grade": "A",
+   "final_line": 2.5,
+   "final_score": "91-77"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|under|Ethan Brown|Threes": {
    "market": "prop",
@@ -43040,7 +43175,13 @@
      -154.0
     ]
    ],
-   "mu": "A"
+   "mu": "A",
+   "actual": 2.0,
+   "result": "W",
+   "units": 0.6494,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "91-77"
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|under|Quentin Coleman|Threes": {
    "market": "prop",
@@ -43122,7 +43263,13 @@
      -208.0
     ]
    ],
-   "mu": "A"
+   "mu": "A",
+   "actual": 0.0,
+   "result": "W",
+   "units": 0.4808,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "91-77"
   },
   "prop|UConn Huskies|Miss Valley St Delta Devils|2026-12-09T00:00:00Z|under|Colben Landrew|Points": {
    "market": "prop",
@@ -44354,7 +44501,8 @@
      100.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "dropped": true
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Braden Frager|Threes": {
    "market": "prop",
@@ -44436,7 +44584,8 @@
      -130.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "dropped": true
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Brant Byers|Threes": {
    "market": "prop",
@@ -45146,7 +45295,8 @@
      -121.0
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "dropped": true
   },
   "prop|Duke Blue Devils|Georgia Bulldogs|2026-12-09T02:00:00Z|under|John Blackwell|Threes": {
    "market": "prop",
@@ -46037,7 +46187,8 @@
      -160.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "dropped": true
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|over|Owen Foxwell|Threes": {
    "market": "prop",
@@ -47229,7 +47380,8 @@
      -105.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "dropped": true
   },
   "prop|Minnesota Golden Gophers|Illinois Fighting Illini|2026-12-09T00:00:00Z|over|Jaylen Crocker-Johnson|Points": {
    "market": "prop",
@@ -47320,7 +47472,13 @@
      -118
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 12.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "C",
+   "final_line": 14.5,
+   "final_score": "91-77"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Owen Foxwell|Assists": {
    "market": "prop",
@@ -47449,6 +47607,15 @@
     ],
     [
      "2026-12-08T22:52:15.048020+00:00",
+     142.5,
+     135.6,
+     6.9,
+     "B",
+     1,
+     null
+    ],
+    [
+     "2026-12-09T03:17:36.229973+00:00",
      142.5,
      135.6,
      6.9,
@@ -47711,8 +47878,95 @@
      1,
      null
     ]
+   ],
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "B",
+   "final_line": 136.5,
+   "final_score": "57-74"
+  },
+  "total|Sacred Heart Pioneers|UMass Lowell River Hawks|2026-12-09T16:00:00Z|under": {
+   "market": "total",
+   "home": "Sacred Heart Pioneers",
+   "away": "UMass Lowell River Hawks",
+   "kickoff": "2026-12-09T16:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Sacred Heart",
+   "away_cbbd": "UMass Lowell",
+   "first": {
+    "at": "2026-12-09T03:17:36.229973+00:00",
+    "line": 150.5
+   },
+   "h": [
+    [
+     "2026-12-09T03:17:36.229973+00:00",
+     150.5,
+     144.8,
+     5.7,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "spread|New Haven Chargers|NJIT Highlanders|2026-12-10T00:00:17Z|home": {
+   "market": "spread",
+   "home": "New Haven Chargers",
+   "away": "NJIT Highlanders",
+   "kickoff": "2026-12-10T00:00:17Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "New Haven",
+   "away_cbbd": "NJIT",
+   "first": {
+    "at": "2026-12-09T03:17:36.229973+00:00",
+    "line": -3.5
+   },
+   "h": [
+    [
+     "2026-12-09T03:17:36.229973+00:00",
+     -3.5,
+     -15.9,
+     12.4,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.908
+  },
+  "total|BYU Cougars|Utah State Aggies|2026-12-10T03:00:00Z|under": {
+   "market": "total",
+   "home": "BYU Cougars",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-10T03:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "BYU",
+   "away_cbbd": "Utah State",
+   "first": {
+    "at": "2026-12-09T03:17:36.229973+00:00",
+    "line": 164.5
+   },
+   "h": [
+    [
+     "2026-12-09T03:17:36.229973+00:00",
+     164.5,
+     158.7,
+     5.8,
+     "B",
+     1,
+     null
+    ]
    ]
   }
  },
- "updated": "2026-12-08T22:52:15.048020+00:00"
+ "updated": "2026-12-09T03:17:36.229973+00:00"
 }
