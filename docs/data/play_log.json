@@ -40335,7 +40335,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 151.5,
+   "final_score": "64-91"
   },
   "total|Montana Grizzlies|South Dakota Coyotes|2026-12-09T02:00:00Z|under": {
    "market": "total",
@@ -40599,7 +40604,12 @@
      null
     ]
    ],
-   "wp": 0.521
+   "wp": 0.521,
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "A",
+   "final_line": 10.5,
+   "final_score": "66-59"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|under|Amari Allen|Assists": {
    "market": "prop",
@@ -41684,7 +41694,13 @@
      -125.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 17.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 14.5,
+   "final_score": "63-74"
   },
   "prop|Houston Cougars|Alabama Crimson Tide|2026-12-08T23:30:00Z|under|Mercy Miller|Assists": {
    "market": "prop",
@@ -43639,7 +43655,13 @@
      -125.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 23.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 16.5,
+   "final_score": "98-69"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Pryce Sandfort|Points": {
    "market": "prop",
@@ -43784,7 +43806,13 @@
      -110.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 12.0,
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "B",
+   "final_line": 18.5,
+   "final_score": "98-69"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Ivan Juric|Rebounds": {
    "market": "prop",
@@ -43929,7 +43957,13 @@
      105.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 4.0,
+   "result": "W",
+   "units": 1.05,
+   "final_grade": "B",
+   "final_line": 11.5,
+   "final_score": "98-69"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Boden Kapke|Points": {
    "market": "prop",
@@ -44128,7 +44162,13 @@
      -128.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 14.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 12.5,
+   "final_score": "98-69"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Roko Prkacin|Assists": {
    "market": "prop",
@@ -44210,7 +44250,13 @@
      -149.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 0.0,
+   "result": "W",
+   "units": 0.6711,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "98-69"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Braden Frager|Assists": {
    "market": "prop",
@@ -44292,7 +44338,13 @@
      118.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 1.0,
+   "result": "W",
+   "units": 1.18,
+   "final_grade": "B",
+   "final_line": 1.5,
+   "final_score": "98-69"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Cale Jacobsen|Assists": {
    "market": "prop",
@@ -44374,7 +44426,13 @@
      100.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 3.0,
+   "result": "W",
+   "units": 1.0,
+   "final_grade": "A",
+   "final_line": 3.5,
+   "final_score": "98-69"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Dasonte Bowen|Assists": {
    "market": "prop",
@@ -44667,7 +44725,13 @@
      -108.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 0.0,
+   "result": "W",
+   "units": 0.9259,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "98-69"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Pryce Sandfort|Assists": {
    "market": "prop",
@@ -44803,7 +44867,13 @@
      -200.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 3.0,
+   "result": "W",
+   "units": 0.5,
+   "final_grade": "B",
+   "final_line": 3.5,
+   "final_score": "98-69"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|over|Dasonte Bowen|Points": {
    "market": "prop",
@@ -44885,7 +44955,13 @@
      -156
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 0.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "C",
+   "final_line": 9.5,
+   "final_score": "98-69"
   },
   "prop|SMU Mustangs|UTSA Roadrunners|2026-12-09T01:00:00Z|over|Jaden Toombs|Assists": {
    "market": "prop",
@@ -44967,7 +45043,13 @@
      136
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 3.0,
+   "result": "W",
+   "units": 1.36,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "46-103"
   },
   "prop|Duke Blue Devils|Georgia Bulldogs|2026-12-09T02:00:00Z|under|Cayden Boozer|Assists": {
    "market": "prop",
@@ -45049,7 +45131,13 @@
      -135.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 2.0,
+   "result": "W",
+   "units": 0.7407,
+   "final_grade": "B",
+   "final_line": 4.5,
+   "final_score": "63-74"
   },
   "prop|Duke Blue Devils|Georgia Bulldogs|2026-12-09T02:00:00Z|over|Kanon Catchings|Assists": {
    "market": "prop",
@@ -45131,7 +45219,13 @@
      109
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 1.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "C",
+   "final_line": 1.5,
+   "final_score": "63-74"
   },
   "prop|Duke Blue Devils|Georgia Bulldogs|2026-12-09T02:00:00Z|over|Blue Cain|Assists": {
    "market": "prop",
@@ -45213,7 +45307,13 @@
      -121
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 1.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "63-74"
   },
   "prop|Duke Blue Devils|Georgia Bulldogs|2026-12-09T02:00:00Z|under|Kanon Catchings|Points": {
    "market": "prop",
@@ -45378,7 +45478,13 @@
      107.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 3.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "63-74"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Antione West Jr|Assists": {
    "market": "prop",
@@ -45460,7 +45566,13 @@
      108.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 2.0,
+   "result": "W",
+   "units": 1.08,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "65-62"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Daniel Jacobsen|Points": {
    "market": "prop",
@@ -45597,7 +45709,13 @@
     ]
    ],
    "mu": "A+",
-   "fav": 1
+   "fav": 1,
+   "actual": 8.0,
+   "result": "W",
+   "units": 0.8197,
+   "final_grade": "A",
+   "final_line": 13.5,
+   "final_score": "65-62"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Luke Ertel|Points": {
    "market": "prop",
@@ -45679,7 +45797,13 @@
      -137.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 24.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 11.5,
+   "final_score": "65-62"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Owen Foxwell|Points": {
    "market": "prop",
@@ -45788,7 +45912,13 @@
      -154.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 12.0,
+   "result": "W",
+   "units": 0.6494,
+   "final_grade": "B",
+   "final_line": 14.5,
+   "final_score": "65-62"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Nolan Winter|Points": {
    "market": "prop",
@@ -45924,7 +46054,13 @@
      -130.0
     ]
    ],
-   "mu": "A"
+   "mu": "A",
+   "actual": 17.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 11.5,
+   "final_score": "65-62"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Antione West Jr|Points": {
    "market": "prop",
@@ -46105,7 +46241,13 @@
      -114.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 10.0,
+   "result": "W",
+   "units": 0.8772,
+   "final_grade": "A",
+   "final_line": 15.5,
+   "final_score": "65-62"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Daniel Jacobsen|Rebounds": {
    "market": "prop",
@@ -46270,7 +46412,13 @@
      -162
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "actual": 0.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "C",
+   "final_line": 0.5,
+   "final_score": "65-62"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Antione West Jr|Threes": {
    "market": "prop",
@@ -46352,7 +46500,13 @@
      -149.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 1.0,
+   "result": "W",
+   "units": 0.6711,
+   "final_grade": "A",
+   "final_line": 2.5,
+   "final_score": "65-62"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|Luke Ertel|Threes": {
    "market": "prop",
@@ -46434,7 +46588,13 @@
      -222.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 4.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "65-62"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|under|Rodney Rice|Assists": {
    "market": "prop",
@@ -46652,7 +46812,13 @@
      132
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 0.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "C",
+   "final_line": 1.5,
+   "final_score": "66-59"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|under|Adonis Ratliff|Rebounds": {
    "market": "prop",
@@ -46734,7 +46900,13 @@
      -125.0
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "actual": 0.0,
+   "result": "W",
+   "units": 0.8,
+   "final_grade": "A",
+   "final_line": 4.5,
+   "final_score": "66-59"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|under|Alijah Arenas|Threes": {
    "market": "prop",
@@ -46816,7 +46988,13 @@
      115.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 3.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 1.5,
+   "final_score": "66-59"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|over|Darius Ratliff|Threes": {
    "market": "prop",
@@ -46898,7 +47076,13 @@
      115
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 0.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "C",
+   "final_line": 0.5,
+   "final_score": "66-59"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|under|Alijah Arenas|Points": {
    "market": "prop",
@@ -47034,7 +47218,13 @@
      -101.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 22.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 19.5,
+   "final_score": "66-59"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|under|Darius Ratliff|Rebounds": {
    "market": "prop",
@@ -47125,7 +47315,13 @@
      105.0
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "actual": 1.0,
+   "result": "W",
+   "units": 1.05,
+   "final_grade": "B",
+   "final_line": 4.5,
+   "final_score": "66-59"
   },
   "prop|San Diego Toreros|USC Trojans|2026-12-09T02:30:00Z|over|Jacob Cofie|Threes": {
    "market": "prop",
@@ -47207,7 +47403,13 @@
      161
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 0.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "C",
+   "final_line": 0.5,
+   "final_score": "66-59"
   },
   "prop|Washington Huskies|Southern Utah Thunderbirds|2026-12-09T03:00:00Z|under|LeJuan Watts|Assists": {
    "market": "prop",
@@ -47289,7 +47491,13 @@
      100.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 0.0,
+   "result": "W",
+   "units": 1.0,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "63-87"
   },
   "prop|Washington Huskies|Southern Utah Thunderbirds|2026-12-09T03:00:00Z|under|LeJuan Watts|Points": {
    "market": "prop",
@@ -47551,7 +47759,13 @@
      -125.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 3.0,
+   "result": "W",
+   "units": 0.8,
+   "final_grade": "A",
+   "final_line": 4.5,
+   "final_score": "65-62"
   },
   "total|Boston College Eagles|Northeastern Huskies|2026-12-10T02:00:00Z|under": {
    "market": "total",
@@ -47616,6 +47830,15 @@
     ],
     [
      "2026-12-09T03:17:36.229973+00:00",
+     142.5,
+     135.6,
+     6.9,
+     "B",
+     1,
+     null
+    ],
+    [
+     "2026-12-09T17:41:36.427495+00:00",
      142.5,
      135.6,
      6.9,
@@ -47687,7 +47910,13 @@
      103
     ]
    ],
-   "mu": "A+"
+   "mu": "A+",
+   "actual": 6.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 11.5,
+   "final_score": "41-83"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|over|Nolan Winter|Rebounds": {
    "market": "prop",
@@ -47742,7 +47971,13 @@
      120
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 12.0,
+   "result": "W",
+   "units": 1.2,
+   "final_grade": "C",
+   "final_line": 6.5,
+   "final_score": "65-62"
   },
   "prop|Wisconsin Badgers|Purdue Boilermakers|2026-12-09T02:00:00Z|under|C.J. Cox|Points": {
    "market": "prop",
@@ -47815,7 +48050,13 @@
      115.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 4.0,
+   "result": "W",
+   "units": 1.15,
+   "final_grade": "B",
+   "final_line": 7.5,
+   "final_score": "65-62"
   },
   "total|SMU Mustangs|UTSA Roadrunners|2026-12-09T01:00:00Z|under": {
    "market": "total",
@@ -47851,7 +48092,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "B",
+   "final_line": 159.5,
+   "final_score": "46-103"
   },
   "total|Delaware St Hornets|Binghamton Bearcats|2026-12-09T00:30:00Z|under": {
    "market": "total",
@@ -47936,6 +48182,15 @@
      "A",
      1,
      null
+    ],
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     -1.5,
+     -15.9,
+     14.4,
+     "B",
+     1,
+     null
     ]
    ],
    "wp": 0.908
@@ -47964,9 +48219,1126 @@
      "B",
      1,
      null
+    ],
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     164.5,
+     158.7,
+     5.8,
+     "B",
+     1,
+     null
     ]
    ]
+  },
+  "total|Baylor Bears|Queens University Royals|2026-12-10T01:00:00Z|under": {
+   "market": "total",
+   "home": "Baylor Bears",
+   "away": "Queens University Royals",
+   "kickoff": "2026-12-10T01:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Baylor",
+   "away_cbbd": "Queens University",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 166.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     166.5,
+     160.6,
+     5.9,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "prop|Pittsburgh Panthers|West Virginia Mountaineers|2026-12-09T23:00:00Z|under|Finley Bizjack|Points": {
+   "market": "prop",
+   "home": "Pittsburgh Panthers",
+   "away": "West Virginia Mountaineers",
+   "kickoff": "2026-12-09T23:00:00Z",
+   "side": "under",
+   "player": "Finley Bizjack",
+   "prop_market": "Points",
+   "athleteId": 1508,
+   "home_cbbd": "Pittsburgh",
+   "away_cbbd": "West Virginia",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 14.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     14.5,
+     11.3,
+     31.5,
+     "A",
+     1,
+     -128.0
+    ],
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     13.5,
+     11.3,
+     25.7,
+     "A",
+     1,
+     -114.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Pittsburgh Panthers|West Virginia Mountaineers|2026-12-09T23:00:00Z|under|Miles Sadler|Points": {
+   "market": "prop",
+   "home": "Pittsburgh Panthers",
+   "away": "West Virginia Mountaineers",
+   "kickoff": "2026-12-09T23:00:00Z",
+   "side": "under",
+   "player": "Miles Sadler",
+   "prop_market": "Points",
+   "athleteId": 233694,
+   "home_cbbd": "Pittsburgh",
+   "away_cbbd": "West Virginia",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 17.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     17.5,
+     14.6,
+     27.9,
+     "A",
+     1,
+     -128.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Pittsburgh Panthers|West Virginia Mountaineers|2026-12-09T23:00:00Z|under|Chase Foster|Points": {
+   "market": "prop",
+   "home": "Pittsburgh Panthers",
+   "away": "West Virginia Mountaineers",
+   "kickoff": "2026-12-09T23:00:00Z",
+   "side": "under",
+   "player": "Chase Foster",
+   "prop_market": "Points",
+   "athleteId": 231806,
+   "home_cbbd": "Pittsburgh",
+   "away_cbbd": "West Virginia",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 13.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     13.5,
+     12.1,
+     14.0,
+     "B",
+     1,
+     -114.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Pittsburgh Panthers|West Virginia Mountaineers|2026-12-09T23:00:00Z|over|Brenen Lorient|Assists": {
+   "market": "prop",
+   "home": "Pittsburgh Panthers",
+   "away": "West Virginia Mountaineers",
+   "kickoff": "2026-12-09T23:00:00Z",
+   "side": "over",
+   "player": "Brenen Lorient",
+   "prop_market": "Assists",
+   "athleteId": 7556,
+   "home_cbbd": "Pittsburgh",
+   "away_cbbd": "West Virginia",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     1.5,
+     2.1,
+     13.2,
+     "C",
+     1,
+     -150
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Pittsburgh Panthers|West Virginia Mountaineers|2026-12-09T23:00:00Z|under|Brenen Lorient|Rebounds": {
+   "market": "prop",
+   "home": "Pittsburgh Panthers",
+   "away": "West Virginia Mountaineers",
+   "kickoff": "2026-12-09T23:00:00Z",
+   "side": "under",
+   "player": "Brenen Lorient",
+   "prop_market": "Rebounds",
+   "athleteId": 7556,
+   "home_cbbd": "Pittsburgh",
+   "away_cbbd": "West Virginia",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 6.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     6.5,
+     5.1,
+     17.3,
+     "B",
+     1,
+     -167.0
+    ]
+   ],
+   "mu": "A"
+  },
+  "prop|Pittsburgh Panthers|West Virginia Mountaineers|2026-12-09T23:00:00Z|over|Jonathan Powell|Threes": {
+   "market": "prop",
+   "home": "Pittsburgh Panthers",
+   "away": "West Virginia Mountaineers",
+   "kickoff": "2026-12-09T23:00:00Z",
+   "side": "over",
+   "player": "Jonathan Powell",
+   "prop_market": "Threes",
+   "athleteId": 3326,
+   "home_cbbd": "Pittsburgh",
+   "away_cbbd": "West Virginia",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     1.5,
+     2.2,
+     24.5,
+     "B",
+     1,
+     -149
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|Rutgers Scarlet Knights|Michigan Wolverines|2026-12-09T23:30:00Z|under|J.P. Estrella|Points": {
+   "market": "prop",
+   "home": "Rutgers Scarlet Knights",
+   "away": "Michigan Wolverines",
+   "kickoff": "2026-12-09T23:30:00Z",
+   "side": "under",
+   "player": "J.P. Estrella",
+   "prop_market": "Points",
+   "athleteId": 307,
+   "home_cbbd": "Rutgers",
+   "away_cbbd": "Michigan",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 16.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     16.5,
+     14.4,
+     18.5,
+     "B",
+     1,
+     -125.0
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|Rutgers Scarlet Knights|Michigan Wolverines|2026-12-09T23:30:00Z|under|Trey McKenney|Points": {
+   "market": "prop",
+   "home": "Rutgers Scarlet Knights",
+   "away": "Michigan Wolverines",
+   "kickoff": "2026-12-09T23:30:00Z",
+   "side": "under",
+   "player": "Trey McKenney",
+   "prop_market": "Points",
+   "athleteId": 200517,
+   "home_cbbd": "Rutgers",
+   "away_cbbd": "Michigan",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 17.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     17.5,
+     14.5,
+     29.3,
+     "B",
+     1,
+     -128.0
+    ],
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     18.5,
+     14.5,
+     45.6,
+     "B",
+     0,
+     -118.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Rutgers Scarlet Knights|Michigan Wolverines|2026-12-09T23:30:00Z|over|Moustapha Thiam|Rebounds": {
+   "market": "prop",
+   "home": "Rutgers Scarlet Knights",
+   "away": "Michigan Wolverines",
+   "kickoff": "2026-12-09T23:30:00Z",
+   "side": "over",
+   "player": "Moustapha Thiam",
+   "prop_market": "Rebounds",
+   "athleteId": 333,
+   "home_cbbd": "Rutgers",
+   "away_cbbd": "Michigan",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 7.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     7.5,
+     8.1,
+     14.3,
+     "B",
+     1,
+     -110
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Rutgers Scarlet Knights|Michigan Wolverines|2026-12-09T23:30:00Z|under|Trey McKenney|Assists": {
+   "market": "prop",
+   "home": "Rutgers Scarlet Knights",
+   "away": "Michigan Wolverines",
+   "kickoff": "2026-12-09T23:30:00Z",
+   "side": "under",
+   "player": "Trey McKenney",
+   "prop_market": "Assists",
+   "athleteId": 200517,
+   "home_cbbd": "Rutgers",
+   "away_cbbd": "Michigan",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 2.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     2.5,
+     2.3,
+     20.4,
+     "B",
+     1,
+     115.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Rutgers Scarlet Knights|Michigan Wolverines|2026-12-09T23:30:00Z|under|Christian Gurdak|Points": {
+   "market": "prop",
+   "home": "Rutgers Scarlet Knights",
+   "away": "Michigan Wolverines",
+   "kickoff": "2026-12-09T23:30:00Z",
+   "side": "under",
+   "player": "Christian Gurdak",
+   "prop_market": "Points",
+   "athleteId": 203208,
+   "home_cbbd": "Rutgers",
+   "away_cbbd": "Michigan",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 16.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     16.5,
+     14.9,
+     10.8,
+     "B",
+     1,
+     -130.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Rutgers Scarlet Knights|Michigan Wolverines|2026-12-09T23:30:00Z|under|Roddy Gayle Jr.|Rebounds": {
+   "market": "prop",
+   "home": "Rutgers Scarlet Knights",
+   "away": "Michigan Wolverines",
+   "kickoff": "2026-12-09T23:30:00Z",
+   "side": "under",
+   "player": "Roddy Gayle Jr.",
+   "prop_market": "Rebounds",
+   "athleteId": 5609,
+   "home_cbbd": "Rutgers",
+   "away_cbbd": "Michigan",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     5.5,
+     4.9,
+     11.8,
+     "B",
+     1,
+     -118.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Rutgers Scarlet Knights|Michigan Wolverines|2026-12-09T23:30:00Z|over|Moustapha Thiam|Assists": {
+   "market": "prop",
+   "home": "Rutgers Scarlet Knights",
+   "away": "Michigan Wolverines",
+   "kickoff": "2026-12-09T23:30:00Z",
+   "side": "over",
+   "player": "Moustapha Thiam",
+   "prop_market": "Assists",
+   "athleteId": 333,
+   "home_cbbd": "Rutgers",
+   "away_cbbd": "Michigan",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     1.5,
+     1.5,
+     37.7,
+     "B",
+     1,
+     178
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Rutgers Scarlet Knights|Michigan Wolverines|2026-12-09T23:30:00Z|under|Roddy Gayle Jr.|Points": {
+   "market": "prop",
+   "home": "Rutgers Scarlet Knights",
+   "away": "Michigan Wolverines",
+   "kickoff": "2026-12-09T23:30:00Z",
+   "side": "under",
+   "player": "Roddy Gayle Jr.",
+   "prop_market": "Points",
+   "athleteId": 5609,
+   "home_cbbd": "Rutgers",
+   "away_cbbd": "Michigan",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 9.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     9.5,
+     9.3,
+     14.4,
+     "B",
+     1,
+     121.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Marquette Golden Eagles|New Hampshire Wildcats|2026-12-10T00:30:00Z|over|Sananda Fru|Assists": {
+   "market": "prop",
+   "home": "Marquette Golden Eagles",
+   "away": "New Hampshire Wildcats",
+   "kickoff": "2026-12-10T00:30:00Z",
+   "side": "over",
+   "player": "Sananda Fru",
+   "prop_market": "Assists",
+   "athleteId": 200186,
+   "home_cbbd": "Marquette",
+   "away_cbbd": "New Hampshire",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     1.5,
+     1.8,
+     16.0,
+     "C",
+     1,
+     -103
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Marquette Golden Eagles|New Hampshire Wildcats|2026-12-10T00:30:00Z|over|Adrien Stevens|Assists": {
+   "market": "prop",
+   "home": "Marquette Golden Eagles",
+   "away": "New Hampshire Wildcats",
+   "kickoff": "2026-12-10T00:30:00Z",
+   "side": "over",
+   "player": "Adrien Stevens",
+   "prop_market": "Assists",
+   "athleteId": 200328,
+   "home_cbbd": "Marquette",
+   "away_cbbd": "New Hampshire",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 2.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     2.5,
+     2.7,
+     10.8,
+     "C",
+     1,
+     -105
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Maryland Terrapins|Michigan St Spartans|2026-12-10T01:30:00Z|under|Coen Carr|Points": {
+   "market": "prop",
+   "home": "Maryland Terrapins",
+   "away": "Michigan St Spartans",
+   "kickoff": "2026-12-10T01:30:00Z",
+   "side": "under",
+   "player": "Coen Carr",
+   "prop_market": "Points",
+   "athleteId": 2477,
+   "home_cbbd": "Maryland",
+   "away_cbbd": "Michigan State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 11.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     11.5,
+     9.5,
+     20.2,
+     "A",
+     1,
+     -120.0
+    ],
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     10.5,
+     9.5,
+     16.0,
+     "B",
+     1,
+     100.0
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|Maryland Terrapins|Michigan St Spartans|2026-12-10T01:30:00Z|under|Pharrel Payne|Points": {
+   "market": "prop",
+   "home": "Maryland Terrapins",
+   "away": "Michigan St Spartans",
+   "kickoff": "2026-12-10T01:30:00Z",
+   "side": "under",
+   "player": "Pharrel Payne",
+   "prop_market": "Points",
+   "athleteId": 317,
+   "home_cbbd": "Maryland",
+   "away_cbbd": "Michigan State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 16.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     16.5,
+     14.8,
+     18.3,
+     "B",
+     1,
+     -115.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Maryland Terrapins|Michigan St Spartans|2026-12-10T01:30:00Z|under|Jordan Scott|Points": {
+   "market": "prop",
+   "home": "Maryland Terrapins",
+   "away": "Michigan St Spartans",
+   "kickoff": "2026-12-10T01:30:00Z",
+   "side": "under",
+   "player": "Jordan Scott",
+   "prop_market": "Points",
+   "athleteId": 200529,
+   "home_cbbd": "Maryland",
+   "away_cbbd": "Michigan State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 11.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     11.5,
+     9.5,
+     18.0,
+     "B",
+     1,
+     -125.0
+    ],
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     9.5,
+     9.5,
+     0.2,
+     "B",
+     0,
+     100.0
+    ],
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     12.5,
+     9.5,
+     NaN,
+     "B",
+     0,
+     NaN
+    ],
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     10.5,
+     9.5,
+     8.8,
+     "B",
+     0,
+     -114.0
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|Maryland Terrapins|Michigan St Spartans|2026-12-10T01:30:00Z|under|Jeremy Fears Jr.|Points": {
+   "market": "prop",
+   "home": "Maryland Terrapins",
+   "away": "Michigan St Spartans",
+   "kickoff": "2026-12-10T01:30:00Z",
+   "side": "under",
+   "player": "Jeremy Fears Jr.",
+   "prop_market": "Points",
+   "athleteId": 2474,
+   "home_cbbd": "Maryland",
+   "away_cbbd": "Michigan State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 17.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     17.5,
+     15.7,
+     24.7,
+     "A",
+     1,
+     -105.0
+    ],
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     16.5,
+     15.7,
+     10.8,
+     "B",
+     1,
+     -103.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Maryland Terrapins|Michigan St Spartans|2026-12-10T01:30:00Z|under|Jordan Scott|Rebounds": {
+   "market": "prop",
+   "home": "Maryland Terrapins",
+   "away": "Michigan St Spartans",
+   "kickoff": "2026-12-10T01:30:00Z",
+   "side": "under",
+   "player": "Jordan Scott",
+   "prop_market": "Rebounds",
+   "athleteId": 200529,
+   "home_cbbd": "Maryland",
+   "away_cbbd": "Michigan State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     5.5,
+     4.7,
+     13.6,
+     "B",
+     1,
+     -130.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Maryland Terrapins|Michigan St Spartans|2026-12-10T01:30:00Z|over|Pharrel Payne|Rebounds": {
+   "market": "prop",
+   "home": "Maryland Terrapins",
+   "away": "Michigan St Spartans",
+   "kickoff": "2026-12-10T01:30:00Z",
+   "side": "over",
+   "player": "Pharrel Payne",
+   "prop_market": "Rebounds",
+   "athleteId": 317,
+   "home_cbbd": "Maryland",
+   "away_cbbd": "Michigan State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 6.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     6.5,
+     7.4,
+     19.0,
+     "C",
+     1,
+     -120
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Maryland Terrapins|Michigan St Spartans|2026-12-10T01:30:00Z|under|Tomislav Buljan|Points": {
+   "market": "prop",
+   "home": "Maryland Terrapins",
+   "away": "Michigan St Spartans",
+   "kickoff": "2026-12-10T01:30:00Z",
+   "side": "under",
+   "player": "Tomislav Buljan",
+   "prop_market": "Points",
+   "athleteId": 200858,
+   "home_cbbd": "Maryland",
+   "away_cbbd": "Michigan State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 7.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     7.5,
+     6.3,
+     20.7,
+     "A",
+     1,
+     104.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Maryland Terrapins|Michigan St Spartans|2026-12-10T01:30:00Z|under|Tomislav Buljan|Rebounds": {
+   "market": "prop",
+   "home": "Maryland Terrapins",
+   "away": "Michigan St Spartans",
+   "kickoff": "2026-12-10T01:30:00Z",
+   "side": "under",
+   "player": "Tomislav Buljan",
+   "prop_market": "Rebounds",
+   "athleteId": 200858,
+   "home_cbbd": "Maryland",
+   "away_cbbd": "Michigan State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 6.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     6.5,
+     6.1,
+     12.7,
+     "B",
+     1,
+     -104.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Maryland Terrapins|Michigan St Spartans|2026-12-10T01:30:00Z|under|Jasiah Jervis|Points": {
+   "market": "prop",
+   "home": "Maryland Terrapins",
+   "away": "Michigan St Spartans",
+   "kickoff": "2026-12-10T01:30:00Z",
+   "side": "under",
+   "player": "Jasiah Jervis",
+   "prop_market": "Points",
+   "athleteId": 225533,
+   "home_cbbd": "Maryland",
+   "away_cbbd": "Michigan State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 9.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     9.5,
+     8.0,
+     27.7,
+     "A",
+     1,
+     108.0
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|BYU Cougars|Utah State Aggies|2026-12-10T03:00:00Z|under|Mason Falslev|Assists": {
+   "market": "prop",
+   "home": "BYU Cougars",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-10T03:00:00Z",
+   "side": "under",
+   "player": "Mason Falslev",
+   "prop_market": "Assists",
+   "athleteId": 8368,
+   "home_cbbd": "BYU",
+   "away_cbbd": "Utah State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 4.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     4.5,
+     3.6,
+     26.7,
+     "A",
+     1,
+     -148.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|BYU Cougars|Utah State Aggies|2026-12-10T03:00:00Z|under|Dallin Hall|Assists": {
+   "market": "prop",
+   "home": "BYU Cougars",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-10T03:00:00Z",
+   "side": "under",
+   "player": "Dallin Hall",
+   "prop_market": "Assists",
+   "athleteId": 7686,
+   "home_cbbd": "BYU",
+   "away_cbbd": "Utah State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     5.5,
+     4.7,
+     23.8,
+     "A",
+     1,
+     -138.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|BYU Cougars|Utah State Aggies|2026-12-10T03:00:00Z|under|Robert Wright III|Assists": {
+   "market": "prop",
+   "home": "BYU Cougars",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-10T03:00:00Z",
+   "side": "under",
+   "player": "Robert Wright III",
+   "prop_market": "Assists",
+   "athleteId": 165,
+   "home_cbbd": "BYU",
+   "away_cbbd": "Utah State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     5.5,
+     4.8,
+     13.7,
+     "B",
+     1,
+     -152.0
+    ]
+   ],
+   "mu": "A"
+  },
+  "prop|BYU Cougars|Utah State Aggies|2026-12-10T03:00:00Z|under|Robert Wright III|Points": {
+   "market": "prop",
+   "home": "BYU Cougars",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-10T03:00:00Z",
+   "side": "under",
+   "player": "Robert Wright III",
+   "prop_market": "Points",
+   "athleteId": 165,
+   "home_cbbd": "BYU",
+   "away_cbbd": "Utah State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 19.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     19.5,
+     18.0,
+     20.1,
+     "A",
+     1,
+     -105.0
+    ]
+   ],
+   "mu": "A",
+   "fav": 1
+  },
+  "prop|BYU Cougars|Utah State Aggies|2026-12-10T03:00:00Z|under|Collin Chandler|Points": {
+   "market": "prop",
+   "home": "BYU Cougars",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-10T03:00:00Z",
+   "side": "under",
+   "player": "Collin Chandler",
+   "prop_market": "Points",
+   "athleteId": 568,
+   "home_cbbd": "BYU",
+   "away_cbbd": "Utah State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 18.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     18.5,
+     17.6,
+     12.1,
+     "B",
+     1,
+     -105.0
+    ],
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     19.5,
+     17.6,
+     15.0,
+     "B",
+     1,
+     -130.0
+    ]
+   ],
+   "mu": "A"
+  },
+  "prop|BYU Cougars|Utah State Aggies|2026-12-10T03:00:00Z|under|Karson Templin|Points": {
+   "market": "prop",
+   "home": "BYU Cougars",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-10T03:00:00Z",
+   "side": "under",
+   "player": "Karson Templin",
+   "prop_market": "Points",
+   "athleteId": 8371,
+   "home_cbbd": "BYU",
+   "away_cbbd": "Utah State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 14.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     14.5,
+     12.7,
+     15.6,
+     "B",
+     1,
+     -125.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|BYU Cougars|Utah State Aggies|2026-12-10T03:00:00Z|over|Collin Chandler|Assists": {
+   "market": "prop",
+   "home": "BYU Cougars",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-10T03:00:00Z",
+   "side": "over",
+   "player": "Collin Chandler",
+   "prop_market": "Assists",
+   "athleteId": 568,
+   "home_cbbd": "BYU",
+   "away_cbbd": "Utah State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 2.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     2.5,
+     2.7,
+     17.2,
+     "C",
+     1,
+     109
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|BYU Cougars|Utah State Aggies|2026-12-10T03:00:00Z|under|Bruce Branch III|Assists": {
+   "market": "prop",
+   "home": "BYU Cougars",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-10T03:00:00Z",
+   "side": "under",
+   "player": "Bruce Branch III",
+   "prop_market": "Assists",
+   "athleteId": 223514,
+   "home_cbbd": "BYU",
+   "away_cbbd": "Utah State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     3.5,
+     2.7,
+     21.6,
+     "B",
+     1,
+     -152.0
+    ]
+   ],
+   "mu": "A"
+  },
+  "prop|BYU Cougars|Utah State Aggies|2026-12-10T03:00:00Z|over|Tyler Betsey|Points": {
+   "market": "prop",
+   "home": "BYU Cougars",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-10T03:00:00Z",
+   "side": "over",
+   "player": "Tyler Betsey",
+   "prop_market": "Points",
+   "athleteId": 471,
+   "home_cbbd": "BYU",
+   "away_cbbd": "Utah State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 9.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     9.5,
+     10.8,
+     18.1,
+     "C",
+     1,
+     -103
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|BYU Cougars|Utah State Aggies|2026-12-10T03:00:00Z|under|Mason Falslev|Points": {
+   "market": "prop",
+   "home": "BYU Cougars",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-10T03:00:00Z",
+   "side": "under",
+   "player": "Mason Falslev",
+   "prop_market": "Points",
+   "athleteId": 8368,
+   "home_cbbd": "BYU",
+   "away_cbbd": "Utah State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 19.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     19.5,
+     17.8,
+     12.5,
+     "B",
+     1,
+     -128.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|BYU Cougars|Utah State Aggies|2026-12-10T03:00:00Z|under|Karson Templin|Rebounds": {
+   "market": "prop",
+   "home": "BYU Cougars",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-10T03:00:00Z",
+   "side": "under",
+   "player": "Karson Templin",
+   "prop_market": "Rebounds",
+   "athleteId": 8371,
+   "home_cbbd": "BYU",
+   "away_cbbd": "Utah State",
+   "first": {
+    "at": "2026-12-09T17:41:36.427495+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-09T17:41:36.427495+00:00",
+     5.5,
+     4.9,
+     20.4,
+     "A",
+     1,
+     100.0
+    ]
+   ],
+   "mu": "B"
   }
  },
- "updated": "2026-12-09T03:17:36.229973+00:00"
+ "updated": "2026-12-09T17:41:36.427495+00:00"
 }
