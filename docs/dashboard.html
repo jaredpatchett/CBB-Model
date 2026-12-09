@@ -996,8 +996,14 @@ window.__trkRow=function(id){var r=TRI[id];if(!r)return;var t=trk();if(!t.some(f
 function awaySpread(x){var a=String(x.id).split('|');return a[0]==='spread'&&a[4]==='away';}
 window.__tedit=function(id,k,v){var t=trk();t.forEach(function(x){if(x.id===id){var n=parseFloat(v);if(!isNaN(n)){if(k==='line'&&awaySpread(x))n=-n;x[k]=n;var r=TRI[id];if(r&&k==='line')x.label=trLabel(r,n);}}});trkSave(t);render();};
 window.__unit=function(v){var n=parseFloat(v);if(!isNaN(n)&&n>0){S.unit=n;try{localStorage.setItem('cbb_unit',String(n));}catch(e){}}render();};
+// 12/2026 (Rod): a W/L/P set by hand in My bets fills in a model play that's still pending
+// (e.g. night games before the next run), so it shows as graded and counts in the records.
+// Tagged "graded by you"; the automatic grade replaces it as soon as a run grades the play.
+function trWithMine(){var man={};trk().forEach(function(x){if(x.res==='W'||x.res==='L'||x.res==='P')man[x.id]=x;});
+  return TR.map(function(r){var x=man[r.id];if(!x||r.st!=='pending')return r;
+    var o={};for(var k in r)o[k]=r[k];o.r=x.res;o.st='graded';o.u=payout(x.res,r.pr||x.price);o.mine=1;return o;});}
 function trFilter(){var q=String(S.tq||'').toLowerCase().trim(),now=Date.now(),days=S.td==='today'?0:S.td==='7'?7:S.td==='30'?30:null,today=dayKey(new Date().toISOString());
-  return TR.filter(function(r){
+  return trWithMine().filter(function(r){
     if(r.pre&&!S.tpre)return false;
     if(days!=null){if(days===0){if(dayKey(r.ko)!==today)return false;}else if(now-Date.parse(r.ko)>days*864e5)return false;}
     if(q&&(r.home+' '+r.away+' '+(r.pl||'')+' '+short(r.home)+' '+short(r.away)).toLowerCase().indexOf(q)<0)return false;
@@ -1039,7 +1045,7 @@ function trModel(){
       var edge=r.m==='prop'?sg(r.ed)+'% edge':(r.ed!=null?r.ed+' pt edge':'');
       var btn=r.st==='pending'?(mine[r.id]?'<span class="trk in">&#10003; TRK</span>':'<button class="trk" onclick="window.__trkRow(&quot;'+esc(r.id).replace(/'/g,'&#39;')+'&quot;)">+TRK</button>'):'';
       return '<div class="trow '+(r.g||'')+(r.st==='dropped'?' off':'')+'"><div>'+badge(r.g)+'</div>'+
-        '<div><div class="tplay">'+MKP[r.m]+' '+(r.m==='spread'?logo(r.side==='home'?r.home:r.away,18):'<span class="tcell">'+logo(r.away,16)+logo(r.home,16)+'</span>')+esc(trLabel(r))+(r.pr&&r.m==='prop'?' <span class="note">('+(r.pr>0?'+':'')+r.pr+')</span>':'')+gch+(r.pre?' <span class="tag">pre-launch</span>':'')+(r.rg?' <span class="tag" title="'+esc(r.rg)+'">regraded</span>':'')+'</div>'+
+        '<div><div class="tplay">'+MKP[r.m]+' '+(r.m==='spread'?logo(r.side==='home'?r.home:r.away,18):'<span class="tcell">'+logo(r.away,16)+logo(r.home,16)+'</span>')+esc(trLabel(r))+(r.pr&&r.m==='prop'?' <span class="note">('+(r.pr>0?'+':'')+r.pr+')</span>':'')+gch+(r.pre?' <span class="tag">pre-launch</span>':'')+(r.rg?' <span class="tag" title="'+esc(r.rg)+'">regraded</span>':'')+(r.mine?' <span class="tag" title="Set by you in My bets; replaced by the automatic grade after the next run">graded by you</span>':'')+'</div>'+
         '<div class="note">'+esc(short(r.away))+' at '+esc(short(r.home))+' &middot; '+new Date(r.ko).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})+' &middot; '+moved+(r.md!=null?'model '+(r.m==='spread'?trLine(r,Math.round(r.md*10)/10):r.md)+' &middot; ':'')+edge+'</div></div>'+
         '<div class="tres">'+resPill(r.r,r.st)+'<div class="note">'+detail+'</div></div>'+
         '<div class="num tu">'+(r.r&&r.r!=='V'&&r.u!=null?'<span class="'+(r.u>=0?'pos':'neg')+'">'+sg(r.u,2)+'</span>':'')+btn+'</div></div>';}).join('');}).join('');
