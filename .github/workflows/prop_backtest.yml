@@ -17,6 +17,12 @@ on:
       max_credits:
         description: "Odds API credit cap for this run"
         default: "8000"
+      every:
+        description: "Use every Nth day (1 = every day)"
+        default: "1"
+      tag:
+        description: "Name for the result files (blank = overwrite prop_backtest.json)"
+        default: ""
       dry_run:
         description: "Only count games and estimate credits"
         type: boolean
@@ -57,6 +63,8 @@ jobs:
           ARGS="--max-credits ${{ inputs.max_credits }}"
           [ -n "${{ inputs.start }}" ] && ARGS="$ARGS --start ${{ inputs.start }}"
           [ -n "${{ inputs.end }}" ] && ARGS="$ARGS --end ${{ inputs.end }}"
+          [ -n "${{ inputs.tag }}" ] && ARGS="$ARGS --tag ${{ inputs.tag }}"
+          ARGS="$ARGS --every ${{ inputs.every || '1' }}"
           [ "${{ inputs.dry_run }}" = "true" ] && ARGS="$ARGS --dry-run"
           python scripts/backtest_props.py $ARGS
       - uses: actions/cache/save@v4
@@ -68,7 +76,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/data/prop_backtest.json logs/prop_backtest_detail*.csv 2>/dev/null || true
+          git add docs/data/prop_backtest*.json logs/prop_backtest_detail*.csv 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Props backtest results [skip ci]"
           git fetch origin main && git merge -X ours --no-edit origin/main -m "Merge [skip ci]" && git push origin main

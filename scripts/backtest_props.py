@@ -46,6 +46,10 @@ from src.models.gbm import GBMModel
 CACHE_DIR = f"{config.DATA_RAW_DIR}/prop_history"
 OUT_JSON = f"{config.DOCS_DATA_DIR}/prop_backtest.json"
 OUT_CSV = "logs/prop_backtest_detail.csv"   # raw odds: kept off the public site
+# 12/2026 (Rod): do the plays where every signal agrees do best? One snapshot per game, so no line-move signal.
+SIGNALS = ["edge20", "matchup", "price_ok", "under", "form"]
+SIGNAL_NAMES = {"edge20": "Edge 20%+", "matchup": "Matchup on our side", "price_ok": "Price better than -150",
+                "under": "Under", "form": "Recent form (3+ of last 5 on our side of the line)"}
 EDGE_TIERS = [(0, 10), (10, 20), (20, 30), (30, 40), (40, 999)]
 
 
@@ -170,6 +174,20 @@ def summ(d):
             "units": round(u, 1), "roi": round(100 * u / len(d), 1)}
 
 
+def signal_tables(df):
+    """Lines with a 10-40% model edge, by how many signals agree, each signal alone, and 'all but one'."""
+    b = df[(df.edge >= 10) & (df.edge < 40)].copy()
+    if b.empty:
+        return {}
+    cols = [f"sig_{k}" for k in SIGNALS]
+    b["agree"] = b[cols].sum(axis=1)
+    n = len(SIGNALS)
+    return {"names": SIGNAL_NAMES, "base": summ(b),
+            "by_agree": [{"agree": k, "of": n, **summ(b[b.agree == k])} for k in range(n, -1, -1)],
+            "alone": {k: {"yes": summ(b[b[f"sig_{k}"]]), "no": summ(b[~b[f"sig_{k}"]])} for k in SIGNALS},
+            "all_but": {k: summ(b[(b.agree == n - 1) & ~b[f"sig_{k}"]]) for k in SIGNALS}}
+
+
 def main():
     ap = argparse.ArgumentParser()
     today = datetime.now(timezone.utc).date()
@@ -178,11 +196,17 @@ def main():
     ap.add_argument("--hours-before", type=float, default=3.0)
     ap.add_argument("--max-credits", type=int, default=8000)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--every", type=int, default=1, help="use every Nth day of the window (to stretch the credits)")
+    ap.add_argument("--tag", default="", help="write prop_backtest_<tag>.json / detail_<tag>.csv instead of the default files")
     a = ap.parse_args()
+    global OUT_JSON, OUT_CSV
+    if a.tag:
+        OUT_JSON = OUT_JSON.replace(".json", f"_{a.tag}.json")
+        OUT_CSV = OUT_CSV.replace(".csv", f"_{a.tag}.csv")
     config.require_keys("ODDS_API_KEY")
     os.makedirs(CACHE_DIR, exist_ok=True)
     budget = Budget(a.max_credits)
-    days = pd.date_range(a.start, a.end, freq="D")
+    days = pd.date_range(a.start, a.end, freq="D")[::max(1, a.every)]
 
     # 1) lines
     events = []
@@ -226,6 +250,9 @@ def main():
     cut_lo, cut_hi = (np.percentile(defs, 33), np.percentile(defs, 67)) if len(defs) else (None, None)
     match = team_matcher(list(p["team"].dropna().unique()))
     R = rules.load()
+    # every player's games in date order, for recent form (only games before the one graded)
+    hist = {aid: g.sort_values("start") for aid, g in p[p["minutes"].fillna(0) > 0].groupby("athleteId")} if "minutes" in p else \
+        {aid: g.sort_values("start") for aid, g in p.groupby("athleteId")}
 
     # 3) grade every line
     out, unmatched, miss = [], 0, []
@@ -260,7 +287,12 @@ def main():
         diff = (actual - float(r["line"])) * (1 if side == "over" else -1)
         res = "P" if diff == 0 else ("W" if diff > 0 else "L")
         price = r["over_price"] if side == "over" else r["under_price"]
-        out.append({**r.to_dict(), "team": row["team"], "games": int(row.get("p_games") or 0), "model": round(mu, 1),
+        h = hist.get(row.get("athleteId"))
+        prev = h[h["start"] < row["start"]][stat].dropna().tail(5) if h is not None else pd.Series(dtype=float)
+        hits = int(((prev - float(r["line"])) * (1 if side == "over" else -1) > 0).sum()) if len(prev) else None
+        sig = {"edge20": evv >= 20, "matchup": mu_grade > 0, "under": side == "under",
+               "price_ok": pd.notna(price) and float(price) > -150, "form": hits is not None and len(prev) >= 3 and hits >= 3}
+        out.append({**{f"sig_{k}": bool(v) for k, v in sig.items()}, "form_hits": hits, "form_n": int(len(prev)),**r.to_dict(), "team": row["team"], "games": int(row.get("p_games") or 0), "model": round(mu, 1),
                     "p_over": round(p_over, 3), "side": side, "edge": round(evv, 1), "official": ev["official"],
                     "why_not": ev["why_not"], "matchup": "soft D" if soft else ("tough D" if tough else "average D"),
                     "grade": g, "price": price, "actual": actual, "result": res, "units": units(res, price)})
@@ -291,11 +323,12 @@ def main():
            "by_side": {k: summ(v) for k, v in df.groupby("side")},
            "official_by_side": {k: summ(v) for k, v in off.groupby("side")},
            "official_by_stat": {k: summ(v) for k, v in off.groupby("prop_market")},
-           "official_by_matchup": {k: summ(v) for k, v in off.groupby("matchup")}}
+           "official_by_matchup": {k: summ(v) for k, v in off.groupby("matchup")},
+           "signals": signal_tables(df)}
     os.makedirs(config.DOCS_DATA_DIR, exist_ok=True)
     json.dump(res, open(OUT_JSON, "w"), indent=1, default=str)
     df.to_csv(OUT_CSV, index=False)
-    print(json.dumps({k: res[k] for k in ("official", "by_grade", "by_edge", "official_by_side", "official_by_stat")}, indent=1))
+    print(json.dumps({k: res[k] for k in ("official", "by_grade", "by_edge", "official_by_side", "official_by_stat", "signals")}, indent=1, default=str))
 
 
 if __name__ == "__main__":
