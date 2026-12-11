@@ -286,13 +286,14 @@ def main():
         soft = d is not None and cut_hi is not None and d >= cut_hi
         tough = d is not None and cut_lo is not None and d <= cut_lo
         mu_grade = 1 if ((side == "over" and soft) or (side == "under" and tough)) else (-1 if ((side == "over" and tough) or (side == "under" and soft)) else 0)
-        ev = rules.evaluate_prop(p["market_name"], p["line"], evv, side, int(st.get("p_games") or 0), R["prop"])
+        ev = rules.evaluate_prop(p["market_name"], p["line"], evv, side, int(st.get("p_games") or 0), R["prop"],
+                                 price=p["over_price"] if side == "over" else p["under_price"])
         base = {"market": "prop", "home": p["home_team"], "away": p["away_team"], "home_cbbd": hs, "away_cbbd": as_,
                 "kickoff": p["start_time"], "side": side, "line": float(p["line"]), "player": p["player_name"],
                 "prop_market": p["market_name"], "athleteId": st.get("athleteId"), "model": round(mu, 1),
                 "price": p["over_price"] if side == "over" else p["under_price"]}
         mv = rules.line_move(side, float(p["line"]), play_log.first_line(log, base))
-        g, cap = rules.cap_prop_grade(rules.grade(ev["tier_pts"], mv, extra=max(mu_grade, 0) - (1 if mu_grade < 0 else 0)),
+        g, cap = rules.cap_prop_grade(rules.grade(ev["tier_pts"], mv, extra=rules.prop_matchup_pts(mu_grade, R["prop"])),
                                       p["market_name"], base["price"], R["prop"])
         ev.update({"grade": g, "cap": cap, "move": mv,
                    "matchup": "soft D" if soft else ("tough D" if tough else "average D"), "mu_pts": mu_grade})

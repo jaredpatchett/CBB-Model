@@ -84,14 +84,35 @@ def evaluate_total(pred, line, R=None):
     return {"side": side, "edge": round(abs(e), 1), "tier": tier, "tier_pts": pts or 0, "official": official, "why_not": why}
 
 
-def evaluate_prop(market, line, ev_pct, side, games, R=None):
+def evaluate_prop(market, line, ev_pct, side, games, R=None, price=None):
+    """12/11/2026 (Rod's OK), from the Jan-Feb 2026 props backtest: only unders, no Assists, nothing priced
+    -150 or worse can be official (`sides`, `no_official_markets`, `official_worst_price` in rules.json)."""
     R = R or load()["prop"]
     pts, tier = tier_points(ev_pct, R["tiers"])
     min_line = R["min_line"].get(market, 0)
-    ok = (ev_pct >= R["min_ev"] and ev_pct < R["max_ev"] and games >= R["min_games"] and float(line) >= min_line)
-    why = "" if ok else ("edge too small" if ev_pct < R["min_ev"] else "edge 40%+ (usually a data problem)" if ev_pct >= R["max_ev"]
-                         else "too few games" if games < R["min_games"] else "line too small")
+    try:
+        p = float(price)
+    except (TypeError, ValueError):
+        p = None
+    worst = R.get("official_worst_price")
+    checks = [(ev_pct >= R["min_ev"], "edge too small"),
+              (ev_pct < R["max_ev"], "edge 40%+ (usually a data problem)"),
+              (games >= R["min_games"], "too few games"),
+              (float(line) >= min_line, "line too small"),
+              (side in R.get("sides", ["over", "under"]), f"{side}s never official (backtest)"),
+              (market not in R.get("no_official_markets", []), f"{market} props never official (backtest)"),
+              (worst is None or p is None or p >= 0 or p >= worst, f"price {p:+.0f}: -150 or worse never official" if p is not None else "")]
+    why = next((w for ok_, w in checks if not ok_), "")
+    ok = all(ok_ for ok_, _ in checks)
     return {"side": side, "edge": round(ev_pct, 1), "tier": tier, "tier_pts": pts or 0, "official": ok, "why_not": why}
+
+
+def prop_matchup_pts(mu_grade, R=None):
+    """Matchup points in the prop grade. Off from 12/11/2026 (`use_matchup`: false): it added nothing in the backtest."""
+    R = R or load()["prop"]
+    if not R.get("use_matchup", True):
+        return 0
+    return max(mu_grade, 0) - (1 if mu_grade < 0 else 0)
 
 
 def cap_prop_grade(g, market, price, R=None):
