@@ -48599,7 +48599,12 @@
      -110
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "result": "V",
+   "units": 0.0,
+   "final_grade": "B",
+   "final_line": 7.5,
+   "final_score": "73-83"
   },
   "prop|Rutgers Scarlet Knights|Michigan Wolverines|2026-12-09T23:30:00Z|under|Trey McKenney|Assists": {
    "market": "prop",
@@ -48661,7 +48666,12 @@
      -130.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "result": "V",
+   "units": 0.0,
+   "final_grade": "B",
+   "final_line": 16.5,
+   "final_score": "73-83"
   },
   "prop|Rutgers Scarlet Knights|Michigan Wolverines|2026-12-09T23:30:00Z|under|Roddy Gayle Jr.|Rebounds": {
    "market": "prop",
@@ -48723,7 +48733,12 @@
      178
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "result": "V",
+   "units": 0.0,
+   "final_grade": "B",
+   "final_line": 1.5,
+   "final_score": "73-83"
   },
   "prop|Rutgers Scarlet Knights|Michigan Wolverines|2026-12-09T23:30:00Z|under|Roddy Gayle Jr.|Points": {
    "market": "prop",
@@ -49345,7 +49360,12 @@
      -130.0
     ]
    ],
-   "mu": "A"
+   "mu": "A",
+   "result": "V",
+   "units": 0.0,
+   "final_grade": "B",
+   "final_line": 19.5,
+   "final_score": "95-82"
   },
   "prop|BYU Cougars|Utah State Aggies|2026-12-10T03:00:00Z|under|Karson Templin|Points": {
    "market": "prop",
@@ -49407,7 +49427,12 @@
      109
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "result": "V",
+   "units": 0.0,
+   "final_grade": "C",
+   "final_line": 2.5,
+   "final_score": "95-82"
   },
   "prop|BYU Cougars|Utah State Aggies|2026-12-10T03:00:00Z|under|Bruce Branch III|Assists": {
    "market": "prop",
@@ -49628,7 +49653,296 @@
     ]
    ],
    "mu": "C"
+  },
+  "spread|Kansas St Wildcats|Wichita St Shockers|2026-12-12T01:30:00Z|home": {
+   "market": "spread",
+   "home": "Kansas St Wildcats",
+   "away": "Wichita St Shockers",
+   "kickoff": "2026-12-12T01:30:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Kansas State",
+   "away_cbbd": "Wichita State",
+   "first": {
+    "at": "2026-12-11T01:00:58.111312+00:00",
+    "line": 7.5
+   },
+   "h": [
+    [
+     "2026-12-11T01:00:58.111312+00:00",
+     7.5,
+     -4.7,
+     12.2,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.653
+  },
+  "total|Kentucky Wildcats|Louisville Cardinals|2026-12-12T21:00:00Z|under": {
+   "market": "total",
+   "home": "Kentucky Wildcats",
+   "away": "Louisville Cardinals",
+   "kickoff": "2026-12-12T21:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Kentucky",
+   "away_cbbd": "Louisville",
+   "first": {
+    "at": "2026-12-11T01:00:58.111312+00:00",
+    "line": 154.5
+   },
+   "h": [
+    [
+     "2026-12-11T01:00:58.111312+00:00",
+     154.5,
+     147.1,
+     7.4,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "spread|UConn Huskies|Kansas Jayhawks|2026-12-13T01:00:00Z|home": {
+   "market": "spread",
+   "home": "UConn Huskies",
+   "away": "Kansas Jayhawks",
+   "kickoff": "2026-12-13T01:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "UConn",
+   "away_cbbd": "Kansas",
+   "first": {
+    "at": "2026-12-11T01:00:58.111312+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-11T01:00:58.111312+00:00",
+     1.5,
+     -10.4,
+     11.9,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.808
+  },
+  "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|under|Terrence Hill Jr.|Assists": {
+   "market": "prop",
+   "home": "Purdue Boilermakers",
+   "away": "Tennessee Volunteers",
+   "kickoff": "2026-12-12T01:00:00Z",
+   "side": "under",
+   "player": "Terrence Hill Jr.",
+   "prop_market": "Assists",
+   "athleteId": 3488,
+   "home_cbbd": "Purdue",
+   "away_cbbd": "Tennessee",
+   "first": {
+    "at": "2026-12-11T01:00:58.111312+00:00",
+    "line": 4.5
+   },
+   "h": [
+    [
+     "2026-12-11T01:00:58.111312+00:00",
+     4.5,
+     4.0,
+     34.7,
+     "A",
+     1,
+     110
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|under|Jalen Haralson|Points": {
+   "market": "prop",
+   "home": "Purdue Boilermakers",
+   "away": "Tennessee Volunteers",
+   "kickoff": "2026-12-12T01:00:00Z",
+   "side": "under",
+   "player": "Jalen Haralson",
+   "prop_market": "Points",
+   "athleteId": 201200,
+   "home_cbbd": "Purdue",
+   "away_cbbd": "Tennessee",
+   "first": {
+    "at": "2026-12-11T01:00:58.111312+00:00",
+    "line": 12.5
+   },
+   "h": [
+    [
+     "2026-12-11T01:00:58.111312+00:00",
+     12.5,
+     10.5,
+     21.3,
+     "A",
+     1,
+     -118
+    ]
+   ],
+   "mu": "A",
+   "fav": 1
+  },
+  "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|under|Dai Dai Ames|Points": {
+   "market": "prop",
+   "home": "Purdue Boilermakers",
+   "away": "Tennessee Volunteers",
+   "kickoff": "2026-12-12T01:00:00Z",
+   "side": "under",
+   "player": "Dai Dai Ames",
+   "prop_market": "Points",
+   "athleteId": 8196,
+   "home_cbbd": "Purdue",
+   "away_cbbd": "Tennessee",
+   "first": {
+    "at": "2026-12-11T01:00:58.111312+00:00",
+    "line": 11.5
+   },
+   "h": [
+    [
+     "2026-12-11T01:00:58.111312+00:00",
+     11.5,
+     9.4,
+     16.7,
+     "B",
+     1,
+     -132
+    ],
+    [
+     "2026-12-11T01:00:58.111312+00:00",
+     10.5,
+     9.4,
+     8.3,
+     "B",
+     0,
+     -119
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|under|Terrence Hill Jr.|Points": {
+   "market": "prop",
+   "home": "Purdue Boilermakers",
+   "away": "Tennessee Volunteers",
+   "kickoff": "2026-12-12T01:00:00Z",
+   "side": "under",
+   "player": "Terrence Hill Jr.",
+   "prop_market": "Points",
+   "athleteId": 3488,
+   "home_cbbd": "Purdue",
+   "away_cbbd": "Tennessee",
+   "first": {
+    "at": "2026-12-11T01:00:58.111312+00:00",
+    "line": 14.5
+   },
+   "h": [
+    [
+     "2026-12-11T01:00:58.111312+00:00",
+     14.5,
+     12.9,
+     16.8,
+     "B",
+     1,
+     -114
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|under|Daniel Jacobsen|Points": {
+   "market": "prop",
+   "home": "Purdue Boilermakers",
+   "away": "Tennessee Volunteers",
+   "kickoff": "2026-12-12T01:00:00Z",
+   "side": "under",
+   "player": "Daniel Jacobsen",
+   "prop_market": "Points",
+   "athleteId": 367,
+   "home_cbbd": "Purdue",
+   "away_cbbd": "Tennessee",
+   "first": {
+    "at": "2026-12-11T01:00:58.111312+00:00",
+    "line": 12.5
+   },
+   "h": [
+    [
+     "2026-12-11T01:00:58.111312+00:00",
+     12.5,
+     10.7,
+     12.8,
+     "B",
+     1,
+     -132
+    ]
+   ],
+   "mu": "A"
+  },
+  "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|under|DeWayne Brown II|Rebounds": {
+   "market": "prop",
+   "home": "Purdue Boilermakers",
+   "away": "Tennessee Volunteers",
+   "kickoff": "2026-12-12T01:00:00Z",
+   "side": "under",
+   "player": "DeWayne Brown II",
+   "prop_market": "Rebounds",
+   "athleteId": 202447,
+   "home_cbbd": "Purdue",
+   "away_cbbd": "Tennessee",
+   "first": {
+    "at": "2026-12-11T01:00:58.111312+00:00",
+    "line": 9.5
+   },
+   "h": [
+    [
+     "2026-12-11T01:00:58.111312+00:00",
+     9.5,
+     8.7,
+     16.5,
+     "B",
+     1,
+     -122
+    ]
+   ],
+   "mu": "A+"
+  },
+  "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|over|Juke Harris|Points": {
+   "market": "prop",
+   "home": "Purdue Boilermakers",
+   "away": "Tennessee Volunteers",
+   "kickoff": "2026-12-12T01:00:00Z",
+   "side": "over",
+   "player": "Juke Harris",
+   "prop_market": "Points",
+   "athleteId": 5773,
+   "home_cbbd": "Purdue",
+   "away_cbbd": "Tennessee",
+   "first": {
+    "at": "2026-12-11T01:00:58.111312+00:00",
+    "line": 8.5
+   },
+   "h": [
+    [
+     "2026-12-11T01:00:58.111312+00:00",
+     8.5,
+     10.1,
+     18.3,
+     "C",
+     1,
+     -112
+    ]
+   ],
+   "mu": "B"
   }
  },
- "updated": "2026-12-10T07:37:57.126953+00:00"
+ "updated": "2026-12-11T01:00:58.111312+00:00"
 }
