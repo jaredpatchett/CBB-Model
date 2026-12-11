@@ -1,0 +1,88 @@
+event_id,kickoff,snapshot,home_team,away_team,player,prop_market,line,over_price,book,under_price,home_cbbd,away_cbbd,why
+29fbb1c5193b6ce304c91630d50913cf,2026-01-08T00:00:00Z,2026-01-07T20:55:37Z,Kentucky Wildcats,Missouri Tigers,Mouhamed Dioubate,Points,11.5,102,fanduel,-132.0,Kentucky,Missouri,player not in box score
+29fbb1c5193b6ce304c91630d50913cf,2026-01-08T00:00:00Z,2026-01-07T20:55:37Z,Kentucky Wildcats,Missouri Tigers,Mouhamed Dioubate,Rebounds,6.5,-110,fanduel,-120.0,Kentucky,Missouri,player not in box score
+29fbb1c5193b6ce304c91630d50913cf,2026-01-08T00:00:00Z,2026-01-07T20:55:37Z,Kentucky Wildcats,Missouri Tigers,Mouhamed Dioubate,Rebounds,5.5,-140,betmgm,105.0,Kentucky,Missouri,player not in box score
+dfba84fc8f1232048a44473fc4d55d18,2026-01-08T00:00:00Z,2026-01-07T20:55:37Z,Virginia Tech Hokies,Stanford Cardinal,Neoklis Avdalas,Assists,5.5,120,betmgm,-160.0,Virginia Tech,Stanford,player not in box score
+dfba84fc8f1232048a44473fc4d55d18,2026-01-08T00:00:00Z,2026-01-07T20:55:37Z,Virginia Tech Hokies,Stanford Cardinal,Neoklis Avdalas,Points,13.5,-105,betmgm,-125.0,Virginia Tech,Stanford,player not in box score
+dfba84fc8f1232048a44473fc4d55d18,2026-01-08T00:00:00Z,2026-01-07T20:55:37Z,Virginia Tech Hokies,Stanford Cardinal,Neoklis Avdalas,Rebounds,3.5,100,betmgm,-135.0,Virginia Tech,Stanford,player not in box score
+dfba84fc8f1232048a44473fc4d55d18,2026-01-08T00:00:00Z,2026-01-07T20:55:37Z,Virginia Tech Hokies,Stanford Cardinal,Neoklis Avdalas,Threes,1.5,-120,betmgm,-110.0,Virginia Tech,Stanford,player not in box score
+b9aaa1daf9021fcd5edd1e005e1124c7,2026-01-08T02:00:00Z,2026-01-07T22:55:37Z,BYU Cougars,Arizona St Sun Devils,Mor Massamba Diop,Points,13.5,-118,fanduel,-110.0,BYU,Arizona State,player not in box score
+b9aaa1daf9021fcd5edd1e005e1124c7,2026-01-08T02:00:00Z,2026-01-07T22:55:37Z,BYU Cougars,Arizona St Sun Devils,Mor Massamba Diop,Rebounds,5.5,105,fanduel,-140.0,BYU,Arizona State,player not in box score
+b9aaa1daf9021fcd5edd1e005e1124c7,2026-01-08T02:00:00Z,2026-01-07T22:55:37Z,BYU Cougars,Arizona St Sun Devils,Mor Massamba Diop,Assists,0.5,-175,betmgm,130.0,BYU,Arizona State,player not in box score
+b9aaa1daf9021fcd5edd1e005e1124c7,2026-01-08T02:00:00Z,2026-01-07T22:55:37Z,BYU Cougars,Arizona St Sun Devils,Bryce Ford,Assists,0.5,110,betmgm,-140.0,BYU,Arizona State,player not in box score
+b9aaa1daf9021fcd5edd1e005e1124c7,2026-01-08T02:00:00Z,2026-01-07T22:55:37Z,BYU Cougars,Arizona St Sun Devils,Mor Massamba Diop,Points,14.5,105,betmgm,-140.0,BYU,Arizona State,player not in box score
+b9aaa1daf9021fcd5edd1e005e1124c7,2026-01-08T02:00:00Z,2026-01-07T22:55:37Z,BYU Cougars,Arizona St Sun Devils,Bryce Ford,Points,6.5,-105,betmgm,-125.0,BYU,Arizona State,player not in box score
+b9aaa1daf9021fcd5edd1e005e1124c7,2026-01-08T02:00:00Z,2026-01-07T22:55:37Z,BYU Cougars,Arizona St Sun Devils,Bryce Ford,Rebounds,2.5,-118,betmgm,-110.0,BYU,Arizona State,player not in box score
+b9aaa1daf9021fcd5edd1e005e1124c7,2026-01-08T02:00:00Z,2026-01-07T22:55:37Z,BYU Cougars,Arizona St Sun Devils,Bryce Ford,Threes,1.5,120,betmgm,-155.0,BYU,Arizona State,player not in box score
+1ad334a72c235691ca96d4076836e0b2,2026-01-10T17:00:00Z,2026-01-10T13:55:38Z,Louisville Cardinals,Boston College Eagles,Ryan Conwell,Points,21.5,-120,fanduel,-108.0,Louisville,Boston College,player not in box score
+1ad334a72c235691ca96d4076836e0b2,2026-01-10T17:00:00Z,2026-01-10T13:55:38Z,Louisville Cardinals,Boston College Eagles,Ryan Conwell,Assists,2.5,105,betmgm,-140.0,Louisville,Boston College,player not in box score
+1ad334a72c235691ca96d4076836e0b2,2026-01-10T17:00:00Z,2026-01-10T13:55:38Z,Louisville Cardinals,Boston College Eagles,Ryan Conwell,Rebounds,5.5,120,betmgm,-160.0,Louisville,Boston College,player not in box score
+1ad334a72c235691ca96d4076836e0b2,2026-01-10T17:00:00Z,2026-01-10T13:55:38Z,Louisville Cardinals,Boston College Eagles,Ryan Conwell,Threes,3.5,120,betmgm,-160.0,Louisville,Boston College,player not in box score
+9dcde24a860c9e0d4c86df7c96623804,2026-01-10T19:00:31Z,2026-01-10T15:55:37Z,Duke Blue Devils,SMU Mustangs,Boopie Miller,Points,17.5,-110,fanduel,-118.0,Duke,SMU,player not in box score
+083a488be4c6e1d2826c7747f7b6e7f7,2026-01-11T01:00:00Z,2026-01-10T21:55:37Z,Alabama Crimson Tide,Texas Longhorns,Latrell Wrightsell,Points,10.5,-120,fanduel,-108.0,Alabama,Texas,player not in box score
+35ee9f80be3be987aea3664c0501d605,2026-01-11T01:30:35Z,2026-01-10T22:25:38Z,Kentucky Wildcats,Mississippi St Bulldogs,Mouhamed Dioubate,Points,11.5,-108,fanduel,-120.0,Kentucky,Mississippi State,player not in box score
+35ee9f80be3be987aea3664c0501d605,2026-01-11T01:30:35Z,2026-01-10T22:25:38Z,Kentucky Wildcats,Mississippi St Bulldogs,Mouhamed Dioubate,Rebounds,6.5,110,fanduel,-145.0,Kentucky,Mississippi State,player not in box score
+d6e62a9efda67fe04fec2b71e95c1c42,2026-01-13T23:30:00Z,2026-01-13T20:25:37Z,Providence Friars,Villanova Wildcats,Jason Edwards,Points,15.5,-110,fanduel,-118.0,Providence,Villanova,player not in box score
+d6e62a9efda67fe04fec2b71e95c1c42,2026-01-13T23:30:00Z,2026-01-13T20:25:37Z,Providence Friars,Villanova Wildcats,Jason Edwards,Assists,2.5,-160,betmgm,125.0,Providence,Villanova,player not in box score
+d6e62a9efda67fe04fec2b71e95c1c42,2026-01-13T23:30:00Z,2026-01-13T20:25:37Z,Providence Friars,Villanova Wildcats,Jason Edwards,Threes,2.5,120,betmgm,-160.0,Providence,Villanova,player not in box score
+817b4e3a2c60239c0b07aece9deb8a8f,2026-01-14T00:00:00Z,2026-01-13T20:55:38Z,Tennessee Volunteers,Texas A&M Aggies,Rubén Dominguez,Points,12.5,100,betmgm,-130.0,Tennessee,Texas A&M,player not in box score
+817b4e3a2c60239c0b07aece9deb8a8f,2026-01-14T00:00:00Z,2026-01-13T20:55:38Z,Tennessee Volunteers,Texas A&M Aggies,Rubén Dominguez,Rebounds,2.5,130,betmgm,-165.0,Tennessee,Texas A&M,player not in box score
+817b4e3a2c60239c0b07aece9deb8a8f,2026-01-14T00:00:00Z,2026-01-13T20:55:38Z,Tennessee Volunteers,Texas A&M Aggies,Rubén Dominguez,Threes,2.5,-110,betmgm,-115.0,Tennessee,Texas A&M,player not in box score
+817b4e3a2c60239c0b07aece9deb8a8f,2026-01-14T00:00:00Z,2026-01-13T20:55:38Z,Tennessee Volunteers,Texas A&M Aggies,Rubén Dominguez,Points,11.5,-124,williamhill_us,-107.0,Tennessee,Texas A&M,player not in box score
+429ad40832a5164b306705f7d976fc23,2026-01-31T17:00:00Z,2026-01-31T13:55:37Z,Virginia Tech Hokies,Duke Blue Devils,Neoklis Avdalas,Assists,3.5,-150,betmgm,115.0,Virginia Tech,Duke,player not in box score
+429ad40832a5164b306705f7d976fc23,2026-01-31T17:00:00Z,2026-01-31T13:55:37Z,Virginia Tech Hokies,Duke Blue Devils,Neoklis Avdalas,Points,9.5,-110,betmgm,-118.0,Virginia Tech,Duke,player not in box score
+429ad40832a5164b306705f7d976fc23,2026-01-31T17:00:00Z,2026-01-31T13:55:37Z,Virginia Tech Hokies,Duke Blue Devils,Neoklis Avdalas,Rebounds,2.5,-125,betmgm,-105.0,Virginia Tech,Duke,player not in box score
+429ad40832a5164b306705f7d976fc23,2026-01-31T17:00:00Z,2026-01-31T13:55:37Z,Virginia Tech Hokies,Duke Blue Devils,Neoklis Avdalas,Threes,1.5,125,betmgm,-160.0,Virginia Tech,Duke,player not in box score
+3a5403a984d823554d0e43eab90a409e,2026-01-31T18:00:44Z,2026-01-31T15:00:38Z,Georgia Bulldogs,Texas A&M Aggies,Rubén Dominguez,Assists,0.5,-225,betmgm,170.0,Georgia,Texas A&M,player not in box score
+3a5403a984d823554d0e43eab90a409e,2026-01-31T18:00:44Z,2026-01-31T15:00:38Z,Georgia Bulldogs,Texas A&M Aggies,Rubén Dominguez,Points,10.5,-130,betmgm,100.0,Georgia,Texas A&M,player not in box score
+3a5403a984d823554d0e43eab90a409e,2026-01-31T18:00:44Z,2026-01-31T15:00:38Z,Georgia Bulldogs,Texas A&M Aggies,Rubén Dominguez,Rebounds,3.5,115,betmgm,-150.0,Georgia,Texas A&M,player not in box score
+3a5403a984d823554d0e43eab90a409e,2026-01-31T18:00:44Z,2026-01-31T15:00:38Z,Georgia Bulldogs,Texas A&M Aggies,Rubén Dominguez,Threes,2.5,125,betmgm,-165.0,Georgia,Texas A&M,player not in box score
+bb0bc784eef19f1cd3ae370307033c4b,2026-01-31T19:00:00Z,2026-01-31T15:55:38Z,Arizona St Sun Devils,Arizona Wildcats,Mor Massamba Diop,Assists,0.5,-210,betmgm,160.0,Arizona State,Arizona,player not in box score
+bb0bc784eef19f1cd3ae370307033c4b,2026-01-31T19:00:00Z,2026-01-31T15:55:38Z,Arizona St Sun Devils,Arizona Wildcats,Mor Massamba Diop,Points,13.5,-110,betmgm,-120.0,Arizona State,Arizona,player not in box score
+bb0bc784eef19f1cd3ae370307033c4b,2026-01-31T19:00:00Z,2026-01-31T15:55:38Z,Arizona St Sun Devils,Arizona Wildcats,Mor Massamba Diop,Rebounds,6.5,105,betmgm,-135.0,Arizona State,Arizona,player not in box score
+bb0bc784eef19f1cd3ae370307033c4b,2026-01-31T19:00:00Z,2026-01-31T15:55:38Z,Arizona St Sun Devils,Arizona Wildcats,Andrija Grbović,Rebounds,2.5,110,betmgm,-140.0,Arizona State,Arizona,player not in box score
+bb0bc784eef19f1cd3ae370307033c4b,2026-01-31T19:00:00Z,2026-01-31T15:55:38Z,Arizona St Sun Devils,Arizona Wildcats,Andrija Grbović,Threes,1.5,175,betmgm,-235.0,Arizona State,Arizona,player not in box score
+75fd30918a78d76cf6e1948205940352,2026-01-31T19:00:00Z,2026-01-31T15:55:38Z,Oklahoma Sooners,Texas Longhorns,Tramon Mark,Points,12.5,-125,betrivers,,Oklahoma,Texas,one-sided line
+dd2355b008260f1d45f8029313ec28cb,2026-01-31T21:00:30Z,2026-01-31T17:55:37Z,West Virginia Mountaineers,Baylor Bears,Honor Huff,Points,14.5,-121,betrivers,,West Virginia,Baylor,one-sided line
+6c4e9c5c600f2d2b48d167e9cb4643e7,2026-02-01T01:30:15Z,2026-01-31T22:25:37Z,Tennessee Volunteers,Auburn Tigers,Felix Okpara,Rebounds,6.5,-140,betmgm,105.0,Tennessee,Auburn,player not in box score
+a5f71eb62cde60fd40149fd861ec284f,2026-02-04T00:00:00Z,2026-02-03T20:55:37Z,Texas Longhorns,South Carolina Gamecocks,Dailyn Swain,Assists,3.5,-152,betrivers,,Texas,South Carolina,one-sided line
+a5f71eb62cde60fd40149fd861ec284f,2026-02-04T00:00:00Z,2026-02-03T20:55:37Z,Texas Longhorns,South Carolina Gamecocks,Meechie Johnson,Rebounds,4.5,108,betrivers,,Texas,South Carolina,one-sided line
+d5d6478c98b6fa3de6099e200b62031c,2026-02-04T01:00:00Z,2026-02-03T21:55:37Z,DePaul Blue Demons,St. John's Red Storm,Layden Blocker,Threes,1.5,270,betrivers,,DePaul,St. John's,one-sided line
+52102a1529fdec6b41d6defcc3a8a208,2026-02-04T02:00:00Z,2026-02-03T22:55:37Z,SMU Mustangs,NC State Wolfpack,B.J. Edwards,Points,12.5,-134,betrivers,,SMU,NC State,one-sided line
+52102a1529fdec6b41d6defcc3a8a208,2026-02-04T02:00:00Z,2026-02-03T22:55:37Z,SMU Mustangs,NC State Wolfpack,Paul McNeil Jr.,Threes,2.5,-190,betrivers,,SMU,NC State,one-sided line
+ff5279040f75cf10c5c59c4cf1307667,2026-02-04T03:00:00Z,2026-02-03T23:55:37Z,USC Trojans,Indiana Hoosiers,Lamar Wilkerson,Points,20.5,-114,betrivers,,USC,Indiana,one-sided line
+5d17e60236b71d564241ca0944a82f0c,2026-02-10T01:30:00Z,2026-02-09T22:25:37Z,Indiana Hoosiers,Oregon Ducks,Kwame Evans Jr.,Points,12.5,-106,betrivers,,Indiana,Oregon,one-sided line
+5d17e60236b71d564241ca0944a82f0c,2026-02-10T01:30:00Z,2026-02-09T22:25:37Z,Indiana Hoosiers,Oregon Ducks,Lamar Wilkerson,Points,22.5,-109,betrivers,,Indiana,Oregon,one-sided line
+5d17e60236b71d564241ca0944a82f0c,2026-02-10T01:30:00Z,2026-02-09T22:25:37Z,Indiana Hoosiers,Oregon Ducks,Takai Simpkins,Points,11.5,-127,betrivers,,Indiana,Oregon,one-sided line
+7030f28cdeb54fbd95dfc13725bb710f,2026-02-10T02:00:00Z,2026-02-09T22:55:37Z,Kansas Jayhawks,Arizona Wildcats,Darryn Peterson,Points,21.5,100,fanduel,-130.0,Kansas,Arizona,player not in box score
+7030f28cdeb54fbd95dfc13725bb710f,2026-02-10T02:00:00Z,2026-02-09T22:55:37Z,Kansas Jayhawks,Arizona Wildcats,Darryn Peterson,Assists,1.5,-105,betmgm,-125.0,Kansas,Arizona,player not in box score
+7030f28cdeb54fbd95dfc13725bb710f,2026-02-10T02:00:00Z,2026-02-09T22:55:37Z,Kansas Jayhawks,Arizona Wildcats,Darryn Peterson,Rebounds,3.5,-145,betmgm,110.0,Kansas,Arizona,player not in box score
+7030f28cdeb54fbd95dfc13725bb710f,2026-02-10T02:00:00Z,2026-02-09T22:55:37Z,Kansas Jayhawks,Arizona Wildcats,Darryn Peterson,Threes,2.5,-130,betmgm,100.0,Kansas,Arizona,player not in box score
+7030f28cdeb54fbd95dfc13725bb710f,2026-02-10T02:00:00Z,2026-02-09T22:55:37Z,Kansas Jayhawks,Arizona Wildcats,Darryn Peterson,Rebounds,4.5,152,betonlineag,-200.0,Kansas,Arizona,player not in box score
+a85e9a0efd3d63d613008158a6c99642,2026-02-13T02:00:00Z,2026-02-12T22:55:39Z,North Texas Mean Green,Memphis Tigers,Aaron Bradshaw,Assists,1.5,280,betrivers,,North Texas,Memphis,one-sided line
+aac318624cfc35ccd9c5266e5a9a1f79,2026-02-15T23:00:00Z,2026-02-15T19:55:37Z,Butler Bulldogs,Seton Hall Pirates,Finley Bizjack,Points,16.5,-129,williamhill_us,-104.0,Butler,Seton Hall,player not in box score
+aac318624cfc35ccd9c5266e5a9a1f79,2026-02-15T23:00:00Z,2026-02-15T19:55:37Z,Butler Bulldogs,Seton Hall Pirates,Adam Clark,Points,13.5,-137,betrivers,,Butler,Seton Hall,one-sided line
+aac318624cfc35ccd9c5266e5a9a1f79,2026-02-15T23:00:00Z,2026-02-15T19:55:37Z,Butler Bulldogs,Seton Hall Pirates,AJ Staton-McCray,Points,11.5,-130,betrivers,,Butler,Seton Hall,one-sided line
+aac318624cfc35ccd9c5266e5a9a1f79,2026-02-15T23:00:00Z,2026-02-15T19:55:37Z,Butler Bulldogs,Seton Hall Pirates,Finley Bizjack,Points,17.5,100,betonlineag,-130.0,Butler,Seton Hall,player not in box score
+e936e34ac1812f7eebb763392c5d19a6,2026-02-19T00:00:06Z,2026-02-18T20:55:37Z,Tennessee Volunteers,Oklahoma Sooners,Tae Davis,Points,10.5,-136,betrivers,,Tennessee,Oklahoma,one-sided line
+e936e34ac1812f7eebb763392c5d19a6,2026-02-19T00:00:06Z,2026-02-18T20:55:37Z,Tennessee Volunteers,Oklahoma Sooners,Ja'Kobi Gillespie,Threes,3.5,102,betrivers,,Tennessee,Oklahoma,one-sided line
+490204db375ef02865e8d222334fabca,2026-02-19T01:00:00Z,2026-02-18T21:55:38Z,Northwestern Wildcats,Maryland Terrapins,Darius Adams,Rebounds,4.5,102,betrivers,,Northwestern,Maryland,one-sided line
+490204db375ef02865e8d222334fabca,2026-02-19T01:00:00Z,2026-02-18T21:55:38Z,Northwestern Wildcats,Maryland Terrapins,Nick Martinelli,Threes,2.5,145,betrivers,,Northwestern,Maryland,one-sided line
+0c44878b4bf36faebe4582701adfa8ec,2026-02-19T02:00:07Z,2026-02-18T22:55:38Z,Mississippi St Bulldogs,Auburn Tigers,Keyshawn Hall,Points,19.5,-120,betrivers,,Mississippi State,Auburn,one-sided line
+9352976338e210f049415faab8666755,2026-02-22T01:30:05Z,2026-02-21T22:25:38Z,Auburn Tigers,Kentucky Wildcats,Tahaad Pettiford,Threes,1.5,-215,betrivers,,Auburn,Kentucky,one-sided line
+e504b00ebf641efbcdd923b7a646c24e,2026-02-22T01:30:43Z,2026-02-21T22:30:37Z,Oklahoma Sooners,Texas A&M Aggies,Xzayvier Brown,Threes,2.5,120,betrivers,,Oklahoma,Texas A&M,one-sided line
+e504b00ebf641efbcdd923b7a646c24e,2026-02-22T01:30:43Z,2026-02-21T22:30:37Z,Oklahoma Sooners,Texas A&M Aggies,Nijel Pack,Threes,3.5,130,betrivers,,Oklahoma,Texas A&M,one-sided line
+21e7fc1da391c5a6da12aa9ecc2c2067,2026-02-25T00:00:00Z,2026-02-24T20:55:37Z,Georgetown Hoyas,Marquette Golden Eagles,Royce Parham,Assists,0.5,-190,betmgm,145.0,Georgetown,Marquette,player not in box score
+21e7fc1da391c5a6da12aa9ecc2c2067,2026-02-25T00:00:00Z,2026-02-24T20:55:37Z,Georgetown Hoyas,Marquette Golden Eagles,Royce Parham,Points,14.5,100,betmgm,-130.0,Georgetown,Marquette,player not in box score
+21e7fc1da391c5a6da12aa9ecc2c2067,2026-02-25T00:00:00Z,2026-02-24T20:55:37Z,Georgetown Hoyas,Marquette Golden Eagles,Royce Parham,Rebounds,6.5,-110,betmgm,-118.0,Georgetown,Marquette,player not in box score
+21e7fc1da391c5a6da12aa9ecc2c2067,2026-02-25T00:00:00Z,2026-02-24T20:55:37Z,Georgetown Hoyas,Marquette Golden Eagles,Royce Parham,Threes,1.5,120,betmgm,-160.0,Georgetown,Marquette,player not in box score
+8c8519e90b6d829aae3167011d5ff34e,2026-02-25T00:00:00Z,2026-02-24T20:55:37Z,Indiana Hoosiers,Northwestern Wildcats,Nick Martinelli,Points,21.5,-117,betrivers,,Indiana,Northwestern,one-sided line
+8c8519e90b6d829aae3167011d5ff34e,2026-02-25T00:00:00Z,2026-02-24T20:55:37Z,Indiana Hoosiers,Northwestern Wildcats,Tucker DeVries,Points,11.5,-124,betrivers,,Indiana,Northwestern,one-sided line
+98558fdb0980a6262a34e1145f8e0180,2026-02-25T02:00:00Z,2026-02-24T22:55:38Z,TCU Horned Frogs,Arizona St Sun Devils,Mor Massamba Diop,Assists,1.5,180,betmgm,-235.0,TCU,Arizona State,player not in box score
+98558fdb0980a6262a34e1145f8e0180,2026-02-25T02:00:00Z,2026-02-24T22:55:38Z,TCU Horned Frogs,Arizona St Sun Devils,Mor Massamba Diop,Points,13.5,-135,betmgm,105.0,TCU,Arizona State,player not in box score
+98558fdb0980a6262a34e1145f8e0180,2026-02-25T02:00:00Z,2026-02-24T22:55:38Z,TCU Horned Frogs,Arizona St Sun Devils,Mor Massamba Diop,Rebounds,6.5,-150,betmgm,115.0,TCU,Arizona State,player not in box score
+98558fdb0980a6262a34e1145f8e0180,2026-02-25T02:00:00Z,2026-02-24T22:55:38Z,TCU Horned Frogs,Arizona St Sun Devils,Andrija Grbović,Rebounds,3.5,-110,betmgm,-115.0,TCU,Arizona State,player not in box score
+98558fdb0980a6262a34e1145f8e0180,2026-02-25T02:00:00Z,2026-02-24T22:55:38Z,TCU Horned Frogs,Arizona St Sun Devils,Mor Massamba Diop,Threes,0.5,400,betmgm,-650.0,TCU,Arizona State,player not in box score
+98558fdb0980a6262a34e1145f8e0180,2026-02-25T02:00:00Z,2026-02-24T22:55:38Z,TCU Horned Frogs,Arizona St Sun Devils,Andrija Grbović,Threes,1.5,130,betmgm,-165.0,TCU,Arizona State,player not in box score
+2dacfe177d0fc6ad8a6976693b046ace,2026-02-25T02:00:00Z,2026-02-24T22:55:38Z,Oklahoma Sooners,Auburn Tigers,Tae Davis,Points,11.5,-137,betrivers,,Oklahoma,Auburn,one-sided line
+37a2a5e99a1257971b8852db16a1d900,2026-02-25T04:00:00Z,2026-02-25T00:55:37Z,UCLA Bruins,USC Trojans,Ezra Ausar,Rebounds,8.5,107,betrivers,,UCLA,USC,one-sided line
