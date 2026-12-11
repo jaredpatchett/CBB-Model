@@ -242,6 +242,15 @@ def main():
     _teams_df = read_csv_safe(f"{config.DATA_RAW_DIR}/teams_{cur}.csv")
     d1_set = set(_teams_df.loc[_teams_df["conference"].notna(), "school"]) if len(_teams_df) and "conference" in _teams_df else None
     dvp = prop_context.dvp(pl_cur, d1=d1_set)
+    # 12/11/2026 fix: the soft/tough D thirds were cut across every team with games, non-D1 schools included,
+    # so ~83% of D1 opponents came out "tough D" (unders got the matchup point almost always, overs never).
+    # Cut across D1 teams only, so soft / average / tough are real thirds.
+    if d1_set and len(d1_set) > 200:
+        _d1defs = [v["r_adj_def"] for t, v in states.items() if t in d1_set and v.get("r_adj_def") is not None]
+        if len(_d1defs) > 200:
+            cut_lo, cut_hi = np.percentile(_d1defs, 33), np.percentile(_d1defs, 67)
+            print(f"matchup thirds (D1 only, {len(_d1defs)} teams): tough <= {cut_lo:.1f}, soft >= {cut_hi:.1f} "
+                  f"(all teams: {np.percentile(defs, 33):.1f} / {np.percentile(defs, 67):.1f})")
     pos_of = {}
     if len(pl_cur) and "position" in pl_cur:
         _pp = pl_cur.sort_values("startDate").dropna(subset=["athleteId"])
