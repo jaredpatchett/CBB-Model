@@ -49715,7 +49715,12 @@
      null
     ]
    ],
-   "wp": 0.653
+   "wp": 0.653,
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "A",
+   "final_line": 6.5,
+   "final_score": "69-75"
   },
   "total|Kentucky Wildcats|Louisville Cardinals|2026-12-12T21:00:00Z|under": {
    "market": "total",
@@ -49756,6 +49761,15 @@
      153.5,
      147.1,
      6.4,
+     "B",
+     1,
+     null
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     152.5,
+     147.1,
+     5.4,
      "B",
      1,
      null
@@ -49801,6 +49815,15 @@
      -2.5,
      -10.4,
      7.9,
+     "B",
+     0,
+     null
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     -4.5,
+     -10.4,
+     5.9,
      "B",
      0,
      null
@@ -49852,7 +49875,8 @@
      -122.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "dropped": true
   },
   "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|under|Jalen Haralson|Points": {
    "market": "prop",
@@ -49908,7 +49932,13 @@
     ]
    ],
    "mu": "A",
-   "fav": 1
+   "fav": 1,
+   "actual": 4.0,
+   "result": "W",
+   "units": 0.8,
+   "final_grade": "A",
+   "final_line": 12.5,
+   "final_score": "63-90"
   },
   "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|under|Dai Dai Ames|Points": {
    "market": "prop",
@@ -49990,7 +50020,13 @@
      -130.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 3.0,
+   "result": "W",
+   "units": 0.7692,
+   "final_grade": "A",
+   "final_line": 11.5,
+   "final_score": "63-90"
   },
   "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|under|Terrence Hill Jr.|Points": {
    "market": "prop",
@@ -50045,7 +50081,13 @@
      -125.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 10.0,
+   "result": "W",
+   "units": 0.8,
+   "final_grade": "B",
+   "final_line": 14.5,
+   "final_score": "63-90"
   },
   "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|under|Daniel Jacobsen|Points": {
    "market": "prop",
@@ -50109,7 +50151,13 @@
      -130.0
     ]
    ],
-   "mu": "A"
+   "mu": "A",
+   "actual": 17.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 12.5,
+   "final_score": "63-90"
   },
   "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|under|DeWayne Brown II|Rebounds": {
    "market": "prop",
@@ -50156,7 +50204,13 @@
     ]
    ],
    "mu": "A+",
-   "fav": 1
+   "fav": 1,
+   "actual": 3.0,
+   "result": "W",
+   "units": 0.8333,
+   "final_grade": "A",
+   "final_line": 9.5,
+   "final_score": "63-90"
   },
   "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|over|Juke Harris|Points": {
    "market": "prop",
@@ -50202,7 +50256,8 @@
      -120
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "dropped": true
   },
   "spread|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|home": {
    "market": "spread",
@@ -50239,7 +50294,12 @@
      null
     ]
    ],
-   "wp": 0.745
+   "wp": 0.745,
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "B",
+   "final_line": 3.5,
+   "final_score": "63-90"
   },
   "prop|NC State Wolfpack|UNC Greensboro Spartans|2026-12-12T00:00:00Z|over|Paul McNeil Jr.|Assists": {
    "market": "prop",
@@ -50267,7 +50327,13 @@
      -182
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "actual": 4.0,
+   "result": "W",
+   "units": 0.5495,
+   "final_grade": "B",
+   "final_line": 1.5,
+   "final_score": "49-80"
   },
   "prop|NC State Wolfpack|UNC Greensboro Spartans|2026-12-12T00:00:00Z|over|Paul McNeil Jr.|Points": {
    "market": "prop",
@@ -50295,7 +50361,13 @@
      -120
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 22.0,
+   "result": "W",
+   "units": 0.8333,
+   "final_grade": "B",
+   "final_line": 16.5,
+   "final_score": "49-80"
   },
   "prop|NC State Wolfpack|UNC Greensboro Spartans|2026-12-12T00:00:00Z|over|Preston Edmead|Points": {
    "market": "prop",
@@ -50323,7 +50395,13 @@
      -117
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 10.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 12.5,
+   "final_score": "49-80"
   },
   "prop|NC State Wolfpack|UNC Greensboro Spartans|2026-12-12T00:00:00Z|over|Paul McNeil Jr.|Threes": {
    "market": "prop",
@@ -50351,7 +50429,13 @@
      -170
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 5.0,
+   "result": "W",
+   "units": 0.5882,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "49-80"
   },
   "prop|NC State Wolfpack|UNC Greensboro Spartans|2026-12-12T00:00:00Z|over|Ven-Allen Lubin|Threes": {
    "market": "prop",
@@ -50379,7 +50463,13 @@
      178
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "actual": 0.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 0.5,
+   "final_score": "49-80"
   },
   "prop|Memphis Tigers|Grand Canyon Antelopes|2026-12-12T01:00:00Z|over|Jaden Henley|Assists": {
    "market": "prop",
@@ -50416,7 +50506,8 @@
      -121
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "dropped": true
   },
   "prop|Memphis Tigers|Grand Canyon Antelopes|2026-12-12T01:00:00Z|over|Dylan Darling|Rebounds": {
    "market": "prop",
@@ -50453,7 +50544,8 @@
      117
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "dropped": true
   },
   "prop|Memphis Tigers|Grand Canyon Antelopes|2026-12-12T01:00:00Z|under|Jaden Henley|Rebounds": {
    "market": "prop",
@@ -50499,7 +50591,8 @@
      130.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "dropped": true
   },
   "prop|Memphis Tigers|Grand Canyon Antelopes|2026-12-12T01:00:00Z|under|Efe Demirel|Rebounds": {
    "market": "prop",
@@ -50537,7 +50630,13 @@
     ]
    ],
    "mu": "A+",
-   "fav": 1
+   "fav": 1,
+   "actual": 13.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 5.5,
+   "final_score": "84-78"
   },
   "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|under|Caden Pierce|Assists": {
    "market": "prop",
@@ -50574,7 +50673,8 @@
      -128.0
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "dropped": true
   },
   "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|under|Antione West Jr|Threes": {
    "market": "prop",
@@ -50611,7 +50711,8 @@
      -175.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "dropped": true
   },
   "prop|Purdue Boilermakers|Tennessee Volunteers|2026-12-12T01:00:00Z|under|Luke Ertel|Points": {
    "market": "prop",
@@ -50648,7 +50749,13 @@
      -120.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 19.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 12.5,
+   "final_score": "63-90"
   },
   "prop|Kansas St Wildcats|Wichita St Shockers|2026-12-12T01:30:00Z|over|Jaden Schutt|Assists": {
    "market": "prop",
@@ -50685,7 +50792,8 @@
      -121
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "dropped": true
   },
   "prop|Kansas St Wildcats|Wichita St Shockers|2026-12-12T01:30:00Z|over|Brandon Rechsteiner|Assists": {
    "market": "prop",
@@ -50722,7 +50830,8 @@
      114
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "dropped": true
   },
   "prop|Kansas St Wildcats|Wichita St Shockers|2026-12-12T01:30:00Z|over|Montana Wheeler|Assists": {
    "market": "prop",
@@ -50759,7 +50868,8 @@
      131
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "dropped": true
   },
   "prop|Kansas St Wildcats|Wichita St Shockers|2026-12-12T01:30:00Z|over|Brock Vice|Threes": {
    "market": "prop",
@@ -50796,7 +50906,8 @@
      -154
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "dropped": true
   },
   "prop|Kansas St Wildcats|Wichita St Shockers|2026-12-12T01:30:00Z|over|Isaiah Abraham|Threes": {
    "market": "prop",
@@ -50833,7 +50944,8 @@
      -118
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "dropped": true
   },
   "prop|Kansas St Wildcats|Wichita St Shockers|2026-12-12T01:30:00Z|over|Timo Malovec|Threes": {
    "market": "prop",
@@ -50870,7 +50982,8 @@
      199
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "dropped": true
   },
   "total|Oregon St Beavers|Lamar Cardinals|2026-12-12T02:30:00Z|under": {
    "market": "total",
@@ -50897,7 +51010,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 169.5,
+   "final_score": "90-117"
   },
   "total|Indiana Hoosiers|UCF Knights|2026-12-12T17:00:00Z|under": {
    "market": "total",
@@ -50920,6 +51038,15 @@
      156.5,
      150.9,
      5.6,
+     "B",
+     1,
+     null
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     157.5,
+     150.9,
+     6.6,
      "B",
      1,
      null
@@ -50950,6 +51077,15 @@
      "A",
      1,
      null
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     2.5,
+     -4.7,
+     7.2,
+     "B",
+     0,
+     null
     ]
    ],
    "wp": 0.734
@@ -50975,6 +51111,15 @@
      171.5,
      163.8,
      7.7,
+     "B",
+     1,
+     null
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     174.5,
+     163.8,
+     10.7,
      "B",
      1,
      null
@@ -51005,6 +51150,15 @@
      "A",
      1,
      null
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     6.5,
+     3.4,
+     3.1,
+     "B",
+     0,
+     null
     ]
    ],
    "wp": 0.728
@@ -51033,6 +51187,15 @@
      "B",
      1,
      null
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     143.5,
+     139.9,
+     3.6,
+     "B",
+     0,
+     null
     ]
    ]
   },
@@ -51057,6 +51220,15 @@
      152.5,
      147.2,
      5.3,
+     "B",
+     1,
+     null
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     153.5,
+     147.2,
+     6.3,
      "B",
      1,
      null
@@ -51115,6 +51287,15 @@
      "B",
      1,
      null
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     156.5,
+     152.1,
+     4.4,
+     "B",
+     0,
+     null
     ]
    ]
   },
@@ -51142,6 +51323,24 @@
      "B",
      1,
      -110.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     10.5,
+     10.2,
+     -1.9,
+     "B",
+     0,
+     -114.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     11.5,
+     10.2,
+     8.1,
+     "B",
+     0,
+     -125.0
     ]
    ],
    "mu": "D"
@@ -51170,6 +51369,24 @@
      "B",
      1,
      -130.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     13.5,
+     11.6,
+     14.1,
+     "B",
+     1,
+     -130.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     12.5,
+     11.6,
+     6.3,
+     "B",
+     0,
+     -115.0
     ]
    ],
    "mu": "C"
@@ -51207,6 +51424,24 @@
      "B",
      0,
      120.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     14.5,
+     14.1,
+     0.1,
+     "B",
+     0,
+     -114.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     15.5,
+     14.1,
+     10.0,
+     "B",
+     1,
+     -125.0
     ]
    ],
    "mu": "A+"
@@ -51244,6 +51479,24 @@
      "A",
      1,
      -125.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     18.5,
+     17.2,
+     13.1,
+     "B",
+     1,
+     -113.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     17.5,
+     17.2,
+     -3.5,
+     "B",
+     0,
+     -118.0
     ]
    ],
    "mu": "B"
@@ -51272,6 +51525,15 @@
      "A",
      1,
      -147.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     2.5,
+     1.9,
+     18.7,
+     "B",
+     0,
+     -156.0
     ]
    ],
    "mu": "C"
@@ -51300,6 +51562,24 @@
      "A",
      1,
      -120.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     15.5,
+     13.3,
+     NaN,
+     "B",
+     0,
+     NaN
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     14.5,
+     13.3,
+     11.0,
+     "B",
+     1,
+     -116.0
     ]
    ],
    "mu": "D"
@@ -51328,6 +51608,24 @@
      "B",
      1,
      -108.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     16.5,
+     14.5,
+     NaN,
+     "C",
+     0,
+     NaN
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     15.5,
+     14.5,
+     8.9,
+     "B",
+     0,
+     -114.0
     ]
    ],
    "mu": "B"
@@ -51356,6 +51654,24 @@
      "A",
      1,
      -149.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     7.5,
+     6.2,
+     NaN,
+     "B",
+     0,
+     NaN
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     6.5,
+     6.2,
+     39.6,
+     "A",
+     1,
+     151.0
     ]
    ],
    "mu": "C"
@@ -51378,6 +51694,15 @@
    "h": [
     [
      "2026-12-12T00:10:56.147150+00:00",
+     8.5,
+     8.1,
+     12.5,
+     "B",
+     1,
+     -102.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
      8.5,
      8.1,
      12.5,
@@ -51412,6 +51737,24 @@
      "A",
      1,
      -108.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     11.5,
+     9.9,
+     NaN,
+     "C",
+     0,
+     NaN
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     10.5,
+     9.9,
+     13.8,
+     "B",
+     1,
+     -114.0
     ]
    ],
    "mu": "D"
@@ -51440,6 +51783,15 @@
      "A",
      1,
      -122.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     10.5,
+     9.3,
+     28.3,
+     "A",
+     1,
+     -120.0
     ]
    ],
    "mu": "B"
@@ -51462,6 +51814,15 @@
    "h": [
     [
      "2026-12-12T00:10:56.147150+00:00",
+     19.5,
+     18.2,
+     12.9,
+     "B",
+     1,
+     -114.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
      19.5,
      18.2,
      12.9,
@@ -51496,6 +51857,24 @@
      "B",
      1,
      -125.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     15.5,
+     13.1,
+     28.5,
+     "B",
+     1,
+     -114.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     14.5,
+     13.1,
+     8.1,
+     "B",
+     0,
+     -130.0
     ]
    ],
    "mu": "C"
@@ -51518,6 +51897,15 @@
    "h": [
     [
      "2026-12-12T00:10:56.147150+00:00",
+     19.5,
+     17.2,
+     19.9,
+     "A",
+     1,
+     -130.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
      19.5,
      17.2,
      19.9,
@@ -51552,6 +51940,15 @@
      "A",
      1,
      -118.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     14.5,
+     12.7,
+     17.6,
+     "A",
+     1,
+     -118.0
     ]
    ],
    "mu": "D"
@@ -51580,6 +51977,24 @@
      "A",
      1,
      114.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     6.5,
+     6.2,
+     17.2,
+     "A",
+     1,
+     110.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     7.5,
+     6.2,
+     18.8,
+     "B",
+     0,
+     -155.0
     ]
    ],
    "mu": "D"
@@ -51608,6 +52023,15 @@
      "A",
      1,
      106.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     6.5,
+     6.1,
+     14.0,
+     "B",
+     1,
+     100.0
     ]
    ],
    "mu": "D"
@@ -51630,6 +52054,15 @@
    "h": [
     [
      "2026-12-12T00:10:56.147150+00:00",
+     12.5,
+     11.1,
+     11.2,
+     "B",
+     1,
+     -122.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
      12.5,
      11.1,
      11.2,
@@ -51673,6 +52106,24 @@
      "A",
      1,
      -108.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     14.5,
+     11.0,
+     33.9,
+     "A",
+     1,
+     -130.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     13.5,
+     11.0,
+     38.2,
+     "A",
+     1,
+     100.0
     ]
    ],
    "mu": "B"
@@ -51701,6 +52152,15 @@
      "B",
      1,
      -104.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     10.5,
+     9.4,
+     3.6,
+     "B",
+     0,
+     -130.0
     ]
    ],
    "mu": "D"
@@ -51729,9 +52189,18 @@
      "A",
      1,
      106.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     6.5,
+     6.0,
+     14.4,
+     "B",
+     1,
+     -104.0
     ]
    ],
-   "mu": "A",
+   "mu": "A+",
    "fav": 1
   },
   "prop|Texas Longhorns|Miami Hurricanes|2026-12-12T22:30:00Z|under|Malik Reneau|Rebounds": {
@@ -51758,9 +52227,18 @@
      "A",
      1,
      -114.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     5.5,
+     4.8,
+     16.0,
+     "A",
+     1,
+     -118.0
     ]
    ],
-   "mu": "A",
+   "mu": "A+",
    "fav": 1
   },
   "prop|UConn Huskies|Kansas Jayhawks|2026-12-13T01:00:00Z|under|Braylon Mullins|Points": {
@@ -51787,6 +52265,15 @@
      "A",
      1,
      -114.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     18.5,
+     15.7,
+     32.4,
+     "A",
+     1,
+     -115.0
     ]
    ],
    "mu": "A+",
@@ -51810,6 +52297,15 @@
    "h": [
     [
      "2026-12-12T00:10:56.147150+00:00",
+     17.5,
+     14.2,
+     35.8,
+     "A",
+     1,
+     -120.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
      17.5,
      14.2,
      35.8,
@@ -51845,6 +52341,15 @@
      "A",
      1,
      -114.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     16.5,
+     13.6,
+     34.7,
+     "A",
+     1,
+     -115.0
     ]
    ],
    "mu": "A+",
@@ -51902,6 +52407,15 @@
      "A",
      1,
      -139.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     3.5,
+     2.7,
+     37.2,
+     "A",
+     1,
+     -137.0
     ]
    ],
    "mu": "A",
@@ -51931,6 +52445,24 @@
      "A",
      1,
      -118.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     15.5,
+     13.6,
+     19.3,
+     "A",
+     1,
+     -120.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     14.5,
+     13.6,
+     12.2,
+     "B",
+     1,
+     -105.0
     ]
    ],
    "mu": "B"
@@ -51959,6 +52491,15 @@
      "A",
      1,
      -127.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     1.5,
+     1.0,
+     22.5,
+     "A",
+     1,
+     -133.0
     ]
    ],
    "mu": "C"
@@ -51987,10 +52528,690 @@
      "A",
      1,
      -118.0
+    ],
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     3.5,
+     3.0,
+     30.5,
+     "A",
+     1,
+     -110.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "total|Florida Gators|Georgia Tech Yellow Jackets|2026-12-12T17:00:59Z|under": {
+   "market": "total",
+   "home": "Florida Gators",
+   "away": "Georgia Tech Yellow Jackets",
+   "kickoff": "2026-12-12T17:00:59Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Florida",
+   "away_cbbd": "Georgia Tech",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 156.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     156.5,
+     150.8,
+     5.7,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "spread|High Point Panthers|Miami (OH) RedHawks|2026-12-12T18:00:00Z|home": {
+   "market": "spread",
+   "home": "High Point Panthers",
+   "away": "Miami (OH) RedHawks",
+   "kickoff": "2026-12-12T18:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "High Point",
+   "away_cbbd": "Miami (OH)",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": -8.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     -8.5,
+     -19.6,
+     11.1,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.95
+  },
+  "total|Illinois Fighting Illini|Penn State Nittany Lions|2026-12-12T19:00:00Z|under": {
+   "market": "total",
+   "home": "Illinois Fighting Illini",
+   "away": "Penn State Nittany Lions",
+   "kickoff": "2026-12-12T19:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "Penn State",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 177.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     177.5,
+     170.7,
+     6.8,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "spread|Eastern Illinois Panthers|Arkansas-Pine Bluff Golden Lions|2026-12-12T20:00:00Z|home": {
+   "market": "spread",
+   "home": "Eastern Illinois Panthers",
+   "away": "Arkansas-Pine Bluff Golden Lions",
+   "kickoff": "2026-12-12T20:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Eastern Illinois",
+   "away_cbbd": "Arkansas-Pine Bluff",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": -13.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     -13.5,
+     -29.8,
+     16.3,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.994
+  },
+  "spread|Georgia St Panthers|Texas Southern Tigers|2026-12-12T20:00:00Z|home": {
+   "market": "spread",
+   "home": "Georgia St Panthers",
+   "away": "Texas Southern Tigers",
+   "kickoff": "2026-12-12T20:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Georgia State",
+   "away_cbbd": "Texas Southern",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": -13.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     -13.5,
+     -24.1,
+     10.6,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.978
+  },
+  "total|Alabama Crimson Tide|St. John's Red Storm|2026-12-12T20:30:00Z|under": {
+   "market": "total",
+   "home": "Alabama Crimson Tide",
+   "away": "St. John's Red Storm",
+   "kickoff": "2026-12-12T20:30:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Alabama",
+   "away_cbbd": "St. John's",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 175.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     175.5,
+     169.6,
+     5.9,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "spread|Santa Clara Broncos|Murray St Racers|2026-12-13T04:59:00Z|home": {
+   "market": "spread",
+   "home": "Santa Clara Broncos",
+   "away": "Murray St Racers",
+   "kickoff": "2026-12-13T04:59:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Santa Clara",
+   "away_cbbd": "Murray State",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 4.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     4.5,
+     -6.8,
+     11.3,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.716
+  },
+  "prop|Indiana Hoosiers|UCF Knights|2026-12-12T17:00:00Z|under|Dior Johnson|Points": {
+   "market": "prop",
+   "home": "Indiana Hoosiers",
+   "away": "UCF Knights",
+   "kickoff": "2026-12-12T17:00:00Z",
+   "side": "under",
+   "player": "Dior Johnson",
+   "prop_market": "Points",
+   "athleteId": 342,
+   "home_cbbd": "Indiana",
+   "away_cbbd": "UCF",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 21.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     21.5,
+     18.8,
+     31.9,
+     "A",
+     1,
+     -114.0
+    ]
+   ],
+   "mu": "A+",
+   "fav": 1
+  },
+  "prop|Georgetown Hoyas|North Carolina Tar Heels|2026-12-12T17:00:43Z|under|Jaland Lowe|Points": {
+   "market": "prop",
+   "home": "Georgetown Hoyas",
+   "away": "North Carolina Tar Heels",
+   "kickoff": "2026-12-12T17:00:43Z",
+   "side": "under",
+   "player": "Jaland Lowe",
+   "prop_market": "Points",
+   "athleteId": 3044,
+   "home_cbbd": "Georgetown",
+   "away_cbbd": "North Carolina",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 18.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     18.5,
+     16.9,
+     10.2,
+     "B",
+     1,
+     -130.0
+    ]
+   ],
+   "mu": "A+"
+  },
+  "prop|Providence Friars|Butler Bulldogs|2026-12-12T19:00:00Z|under|Malik Mack|Points": {
+   "market": "prop",
+   "home": "Providence Friars",
+   "away": "Butler Bulldogs",
+   "kickoff": "2026-12-12T19:00:00Z",
+   "side": "under",
+   "player": "Malik Mack",
+   "prop_market": "Points",
+   "athleteId": 8174,
+   "home_cbbd": "Providence",
+   "away_cbbd": "Butler",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 13.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     13.5,
+     12.3,
+     10.6,
+     "B",
+     1,
+     -115.0
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|Illinois Fighting Illini|Penn State Nittany Lions|2026-12-12T19:00:00Z|under|Ethan Brown|Threes": {
+   "market": "prop",
+   "home": "Illinois Fighting Illini",
+   "away": "Penn State Nittany Lions",
+   "kickoff": "2026-12-12T19:00:00Z",
+   "side": "under",
+   "player": "Ethan Brown",
+   "prop_market": "Threes",
+   "athleteId": 224737,
+   "home_cbbd": "Illinois",
+   "away_cbbd": "Penn State",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 2.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     2.5,
+     2.0,
+     16.6,
+     "A",
+     1,
+     -139.0
+    ]
+   ],
+   "mu": "A",
+   "fav": 1
+  },
+  "prop|Michigan St Spartans|Merrimack Warriors|2026-12-12T19:00:00Z|under|Coen Carr|Points": {
+   "market": "prop",
+   "home": "Michigan St Spartans",
+   "away": "Merrimack Warriors",
+   "kickoff": "2026-12-12T19:00:00Z",
+   "side": "under",
+   "player": "Coen Carr",
+   "prop_market": "Points",
+   "athleteId": 2477,
+   "home_cbbd": "Michigan State",
+   "away_cbbd": "Merrimack",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 10.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     10.5,
+     8.5,
+     16.4,
+     "A",
+     1,
+     -128.0
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|Michigan St Spartans|Merrimack Warriors|2026-12-12T19:00:00Z|under|Coen Carr|Rebounds": {
+   "market": "prop",
+   "home": "Michigan St Spartans",
+   "away": "Merrimack Warriors",
+   "kickoff": "2026-12-12T19:00:00Z",
+   "side": "under",
+   "player": "Coen Carr",
+   "prop_market": "Rebounds",
+   "athleteId": 2477,
+   "home_cbbd": "Michigan State",
+   "away_cbbd": "Merrimack",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     5.5,
+     4.8,
+     17.0,
+     "A",
+     1,
+     -111.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Michigan St Spartans|Merrimack Warriors|2026-12-12T19:00:00Z|under|Jordan Scott|Rebounds": {
+   "market": "prop",
+   "home": "Michigan St Spartans",
+   "away": "Merrimack Warriors",
+   "kickoff": "2026-12-12T19:00:00Z",
+   "side": "under",
+   "player": "Jordan Scott",
+   "prop_market": "Rebounds",
+   "athleteId": 200529,
+   "home_cbbd": "Michigan State",
+   "away_cbbd": "Merrimack",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 5.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     5.5,
+     5.2,
+     13.1,
+     "B",
+     1,
+     105.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Notre Dame Fighting Irish|Ohio State Buckeyes|2026-12-12T19:30:00Z|under|Andrija Jelavic|Points": {
+   "market": "prop",
+   "home": "Notre Dame Fighting Irish",
+   "away": "Ohio State Buckeyes",
+   "kickoff": "2026-12-12T19:30:00Z",
+   "side": "under",
+   "player": "Andrija Jelavic",
+   "prop_market": "Points",
+   "athleteId": 199960,
+   "home_cbbd": "Notre Dame",
+   "away_cbbd": "Ohio State",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 9.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     9.5,
+     9.0,
+     16.8,
+     "A",
+     1,
+     115.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Oklahoma Sooners|Oklahoma St Cowboys|2026-12-12T19:30:18Z|under|B.J. Edwards|Points": {
+   "market": "prop",
+   "home": "Oklahoma Sooners",
+   "away": "Oklahoma St Cowboys",
+   "kickoff": "2026-12-12T19:30:18Z",
+   "side": "under",
+   "player": "B.J. Edwards",
+   "prop_market": "Points",
+   "athleteId": 6148,
+   "home_cbbd": "Oklahoma",
+   "away_cbbd": "Oklahoma State",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 13.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     13.5,
+     12.1,
+     13.0,
+     "B",
+     1,
+     -118.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Texas A&M Aggies|Florida St Seminoles|2026-12-12T20:00:00Z|under|Sebastian Rancik|Points": {
+   "market": "prop",
+   "home": "Texas A&M Aggies",
+   "away": "Florida St Seminoles",
+   "kickoff": "2026-12-12T20:00:00Z",
+   "side": "under",
+   "player": "Sebastian Rancik",
+   "prop_market": "Points",
+   "athleteId": 6706,
+   "home_cbbd": "Texas A&M",
+   "away_cbbd": "Florida State",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 19.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     19.5,
+     16.9,
+     25.9,
+     "A",
+     1,
+     -123.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Texas A&M Aggies|Florida St Seminoles|2026-12-12T20:00:00Z|under|Sebastian Rancik|Rebounds": {
+   "market": "prop",
+   "home": "Texas A&M Aggies",
+   "away": "Florida St Seminoles",
+   "kickoff": "2026-12-12T20:00:00Z",
+   "side": "under",
+   "player": "Sebastian Rancik",
+   "prop_market": "Rebounds",
+   "athleteId": 6706,
+   "home_cbbd": "Texas A&M",
+   "away_cbbd": "Florida State",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 6.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     6.5,
+     5.8,
+     25.5,
+     "A",
+     1,
+     102.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Alabama Crimson Tide|St. John's Red Storm|2026-12-12T20:30:00Z|under|Brandon Garrison|Rebounds": {
+   "market": "prop",
+   "home": "Alabama Crimson Tide",
+   "away": "St. John's Red Storm",
+   "kickoff": "2026-12-12T20:30:00Z",
+   "side": "under",
+   "player": "Brandon Garrison",
+   "prop_market": "Rebounds",
+   "athleteId": 567,
+   "home_cbbd": "Alabama",
+   "away_cbbd": "St. John's",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 4.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     4.5,
+     4.4,
+     16.3,
+     "A",
+     1,
+     121.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Alabama Crimson Tide|St. John's Red Storm|2026-12-12T20:30:00Z|under|Brandon Garrison|Points": {
+   "market": "prop",
+   "home": "Alabama Crimson Tide",
+   "away": "St. John's Red Storm",
+   "kickoff": "2026-12-12T20:30:00Z",
+   "side": "under",
+   "player": "Brandon Garrison",
+   "prop_market": "Points",
+   "athleteId": 567,
+   "home_cbbd": "Alabama",
+   "away_cbbd": "St. John's",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 9.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     9.5,
+     8.7,
+     26.7,
+     "A",
+     1,
+     125.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Kentucky Wildcats|Louisville Cardinals|2026-12-12T21:00:00Z|under|Flory Bidunga|Rebounds": {
+   "market": "prop",
+   "home": "Kentucky Wildcats",
+   "away": "Louisville Cardinals",
+   "kickoff": "2026-12-12T21:00:00Z",
+   "side": "under",
+   "player": "Flory Bidunga",
+   "prop_market": "Rebounds",
+   "athleteId": 53,
+   "home_cbbd": "Kentucky",
+   "away_cbbd": "Louisville",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 7.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     7.5,
+     7.2,
+     10.4,
+     "B",
+     1,
+     100.0
+    ]
+   ],
+   "mu": "A"
+  },
+  "prop|TCU Horned Frogs|Clemson Tigers|2026-12-12T21:30:00Z|under|Xavier Edmonds|Points": {
+   "market": "prop",
+   "home": "TCU Horned Frogs",
+   "away": "Clemson Tigers",
+   "kickoff": "2026-12-12T21:30:00Z",
+   "side": "under",
+   "player": "Xavier Edmonds",
+   "prop_market": "Points",
+   "athleteId": 202414,
+   "home_cbbd": "TCU",
+   "away_cbbd": "Clemson",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 15.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     15.5,
+     13.8,
+     14.5,
+     "B",
+     1,
+     -122.0
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|Michigan Wolverines|Northwestern Wildcats|2026-12-12T21:30:00Z|under|Jake West|Points": {
+   "market": "prop",
+   "home": "Michigan Wolverines",
+   "away": "Northwestern Wildcats",
+   "kickoff": "2026-12-12T21:30:00Z",
+   "side": "under",
+   "player": "Jake West",
+   "prop_market": "Points",
+   "athleteId": 201179,
+   "home_cbbd": "Michigan",
+   "away_cbbd": "Northwestern",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 18.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     18.5,
+     16.6,
+     16.1,
+     "A",
+     1,
+     -125.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Creighton Bluejays|Gonzaga Bulldogs|2026-12-13T03:00:00Z|under|Braden Huff|Points": {
+   "market": "prop",
+   "home": "Creighton Bluejays",
+   "away": "Gonzaga Bulldogs",
+   "kickoff": "2026-12-13T03:00:00Z",
+   "side": "under",
+   "player": "Braden Huff",
+   "prop_market": "Points",
+   "athleteId": 177,
+   "home_cbbd": "Creighton",
+   "away_cbbd": "Gonzaga",
+   "first": {
+    "at": "2026-12-12T15:32:29.640183+00:00",
+    "line": 16.5
+   },
+   "h": [
+    [
+     "2026-12-12T15:32:29.640183+00:00",
+     16.5,
+     14.6,
+     14.9,
+     "B",
+     1,
+     -129.0
     ]
    ],
    "mu": "D"
   }
  },
- "updated": "2026-12-12T00:10:56.147150+00:00"
+ "updated": "2026-12-12T15:32:29.640183+00:00"
 }
