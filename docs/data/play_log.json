@@ -51285,7 +51285,12 @@
      null
     ]
    ],
-   "wp": 0.716
+   "wp": 0.716,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 3.5,
+   "final_score": "83-65"
   },
   "total|Western Kentucky Hilltoppers|UAB Blazers|2026-12-13T00:00:00Z|under": {
    "market": "total",
@@ -51617,7 +51622,13 @@
      -116.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 18.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 14.5,
+   "final_score": "77-92"
   },
   "prop|Florida Gators|Georgia Tech Yellow Jackets|2026-12-12T17:00:59Z|under|Thomas Haugh|Points": {
    "market": "prop",
@@ -51710,7 +51721,13 @@
      151.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 8.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 6.5,
+   "final_score": "77-92"
   },
   "prop|Florida Gators|Georgia Tech Yellow Jackets|2026-12-12T17:00:59Z|under|Alex Condon|Rebounds": {
    "market": "prop",
@@ -51747,7 +51764,13 @@
      -102.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 2.0,
+   "result": "W",
+   "units": 0.9804,
+   "final_grade": "B",
+   "final_line": 8.5,
+   "final_score": "77-92"
   },
   "prop|Florida Gators|Georgia Tech Yellow Jackets|2026-12-12T17:00:59Z|under|Rueben Chinyelu|Rebounds": {
    "market": "prop",
@@ -51793,7 +51816,13 @@
      -114.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 12.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 10.5,
+   "final_score": "77-92"
   },
   "prop|Illinois Fighting Illini|Penn State Nittany Lions|2026-12-12T19:00:00Z|under|Ivan Juric|Rebounds": {
    "market": "prop",
@@ -52200,7 +52229,13 @@
      100.0
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "actual": 12.0,
+   "result": "W",
+   "units": 1.0,
+   "final_grade": "A",
+   "final_line": 13.5,
+   "final_score": "80-85"
   },
   "prop|Texas Longhorns|Miami Hurricanes|2026-12-12T22:30:00Z|under|Marcus Spears Jr.|Points": {
    "market": "prop",
@@ -52276,7 +52311,13 @@
     ]
    ],
    "mu": "A+",
-   "fav": 1
+   "fav": 1,
+   "actual": 3.0,
+   "result": "W",
+   "units": 0.9615,
+   "final_grade": "B",
+   "final_line": 6.5,
+   "final_score": "80-85"
   },
   "prop|Texas Longhorns|Miami Hurricanes|2026-12-12T22:30:00Z|under|Malik Reneau|Rebounds": {
    "market": "prop",
@@ -52314,7 +52355,13 @@
     ]
    ],
    "mu": "A+",
-   "fav": 1
+   "fav": 1,
+   "actual": 2.0,
+   "result": "W",
+   "units": 0.8475,
+   "final_grade": "A",
+   "final_line": 5.5,
+   "final_score": "80-85"
   },
   "prop|UConn Huskies|Kansas Jayhawks|2026-12-13T01:00:00Z|under|Braylon Mullins|Points": {
    "market": "prop",
@@ -52352,7 +52399,13 @@
     ]
    ],
    "mu": "A+",
-   "fav": 1
+   "fav": 1,
+   "actual": 14.0,
+   "result": "W",
+   "units": 0.8696,
+   "final_grade": "A",
+   "final_line": 18.5,
+   "final_score": "77-84"
   },
   "prop|UConn Huskies|Kansas Jayhawks|2026-12-13T01:00:00Z|under|Tyran Stokes|Points": {
    "market": "prop",
@@ -52390,7 +52443,13 @@
     ]
    ],
    "mu": "A+",
-   "fav": 1
+   "fav": 1,
+   "actual": 15.0,
+   "result": "W",
+   "units": 0.8333,
+   "final_grade": "A",
+   "final_line": 17.5,
+   "final_score": "77-84"
   },
   "prop|UConn Huskies|Kansas Jayhawks|2026-12-13T01:00:00Z|under|Tre White|Points": {
    "market": "prop",
@@ -52428,7 +52487,13 @@
     ]
    ],
    "mu": "A+",
-   "fav": 1
+   "fav": 1,
+   "actual": 13.0,
+   "result": "W",
+   "units": 0.8696,
+   "final_grade": "A",
+   "final_line": 16.5,
+   "final_score": "77-84"
   },
   "prop|UConn Huskies|Kansas Jayhawks|2026-12-13T01:00:00Z|under|Tre White|Rebounds": {
    "market": "prop",
@@ -52456,7 +52521,13 @@
      -106.0
     ]
    ],
-   "mu": "A+"
+   "mu": "A+",
+   "actual": 2.0,
+   "result": "W",
+   "units": 0.9434,
+   "final_grade": "B",
+   "final_line": 4.5,
+   "final_score": "77-84"
   },
   "prop|UConn Huskies|Kansas Jayhawks|2026-12-13T01:00:00Z|under|Braylon Mullins|Threes": {
    "market": "prop",
@@ -52494,7 +52565,13 @@
     ]
    ],
    "mu": "A",
-   "fav": 1
+   "fav": 1,
+   "actual": 1.0,
+   "result": "W",
+   "units": 0.7299,
+   "final_grade": "A",
+   "final_line": 3.5,
+   "final_score": "77-84"
   },
   "prop|Creighton Bluejays|Gonzaga Bulldogs|2026-12-13T03:00:00Z|under|Davis Fogle|Points": {
    "market": "prop",
@@ -52558,7 +52635,13 @@
      -105.0
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "actual": 17.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 14.5,
+   "final_score": "69-73"
   },
   "prop|Creighton Bluejays|Gonzaga Bulldogs|2026-12-13T03:00:00Z|under|Xaivian Lee|Threes": {
    "market": "prop",
@@ -52604,7 +52687,13 @@
      -133.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 0.0,
+   "result": "W",
+   "units": 0.7519,
+   "final_grade": "A",
+   "final_line": 1.5,
+   "final_score": "69-73"
   },
   "prop|Creighton Bluejays|Gonzaga Bulldogs|2026-12-13T03:00:00Z|under|Wes Enis|Threes": {
    "market": "prop",
@@ -52650,7 +52739,13 @@
      -110.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 4.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 3.5,
+   "final_score": "69-73"
   },
   "total|Florida Gators|Georgia Tech Yellow Jackets|2026-12-12T17:00:59Z|under": {
    "market": "total",
@@ -52882,7 +52977,12 @@
      null
     ]
    ],
-   "wp": 0.716
+   "wp": 0.716,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 4.5,
+   "final_score": "83-65"
   },
   "prop|Indiana Hoosiers|UCF Knights|2026-12-12T17:00:00Z|under|Dior Johnson|Points": {
    "market": "prop",
@@ -53474,7 +53574,13 @@
      -129.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 13.0,
+   "result": "W",
+   "units": 0.7752,
+   "final_grade": "B",
+   "final_line": 16.5,
+   "final_score": "69-73"
   },
   "spread|Washington Huskies|UCLA Bruins|2026-12-14T01:00:00Z|home": {
    "market": "spread",
@@ -53494,6 +53600,15 @@
    "h": [
     [
      "2026-12-13T01:45:16.421926+00:00",
+     9.5,
+     -1.2,
+     10.7,
+     "A",
+     1,
+     null
+    ],
+    [
+     "2026-12-13T15:01:16.709699+00:00",
      9.5,
      -1.2,
      10.7,
@@ -53531,7 +53646,13 @@
     ]
    ],
    "mu": "A+",
-   "fav": 1
+   "fav": 1,
+   "actual": 19.0,
+   "result": "W",
+   "units": 0.7299,
+   "final_grade": "A",
+   "final_line": 19.5,
+   "final_score": "71-82"
   },
   "prop|Creighton Bluejays|Gonzaga Bulldogs|2026-12-13T03:00:00Z|under|Wes Enis|Points": {
    "market": "prop",
@@ -53577,7 +53698,13 @@
      -125.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 16.0,
+   "result": "W",
+   "units": 0.8,
+   "final_grade": "B",
+   "final_line": 19.5,
+   "final_score": "69-73"
   },
   "prop|Utah State Aggies|Winthrop Eagles|2026-12-13T03:00:00Z|under|Solomon Callaghan|Threes": {
    "market": "prop",
@@ -53606,7 +53733,119 @@
     ]
    ],
    "mu": "A+"
+  },
+  "prop|Texas Tech Red Raiders|USC Trojans|2026-12-13T19:00:00Z|under|Adonis Ratliff|Points": {
+   "market": "prop",
+   "home": "Texas Tech Red Raiders",
+   "away": "USC Trojans",
+   "kickoff": "2026-12-13T19:00:00Z",
+   "side": "under",
+   "player": "Adonis Ratliff",
+   "prop_market": "Points",
+   "athleteId": 233259,
+   "home_cbbd": "Texas Tech",
+   "away_cbbd": "USC",
+   "first": {
+    "at": "2026-12-13T15:01:16.709699+00:00",
+    "line": 7.5
+   },
+   "h": [
+    [
+     "2026-12-13T15:01:16.709699+00:00",
+     7.5,
+     5.6,
+     15.4,
+     "A",
+     1,
+     -128.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Texas Tech Red Raiders|USC Trojans|2026-12-13T19:00:00Z|under|Adonis Ratliff|Rebounds": {
+   "market": "prop",
+   "home": "Texas Tech Red Raiders",
+   "away": "USC Trojans",
+   "kickoff": "2026-12-13T19:00:00Z",
+   "side": "under",
+   "player": "Adonis Ratliff",
+   "prop_market": "Rebounds",
+   "athleteId": 233259,
+   "home_cbbd": "Texas Tech",
+   "away_cbbd": "USC",
+   "first": {
+    "at": "2026-12-13T15:01:16.709699+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-13T15:01:16.709699+00:00",
+     3.5,
+     2.8,
+     27.5,
+     "A",
+     1,
+     107.0
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|West Virginia Mountaineers|Coppin St Eagles|2026-12-13T20:00:00Z|under|Seydou Traore|Rebounds": {
+   "market": "prop",
+   "home": "West Virginia Mountaineers",
+   "away": "Coppin St Eagles",
+   "kickoff": "2026-12-13T20:00:00Z",
+   "side": "under",
+   "player": "Seydou Traore",
+   "prop_market": "Rebounds",
+   "athleteId": 5491,
+   "home_cbbd": "West Virginia",
+   "away_cbbd": "Coppin State",
+   "first": {
+    "at": "2026-12-13T15:01:16.709699+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-13T15:01:16.709699+00:00",
+     3.5,
+     2.6,
+     26.4,
+     "A",
+     1,
+     -108.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Houston Cougars|LSU Tigers|2026-12-13T20:30:00Z|under|Mercy Miller|Points": {
+   "market": "prop",
+   "home": "Houston Cougars",
+   "away": "LSU Tigers",
+   "kickoff": "2026-12-13T20:30:00Z",
+   "side": "under",
+   "player": "Mercy Miller",
+   "prop_market": "Points",
+   "athleteId": 120,
+   "home_cbbd": "Houston",
+   "away_cbbd": "LSU",
+   "first": {
+    "at": "2026-12-13T15:01:16.709699+00:00",
+    "line": 17.5
+   },
+   "h": [
+    [
+     "2026-12-13T15:01:16.709699+00:00",
+     17.5,
+     16.0,
+     13.1,
+     "B",
+     1,
+     -120.0
+    ]
+   ],
+   "mu": "B"
   }
  },
- "updated": "2026-12-13T01:45:16.421926+00:00"
+ "updated": "2026-12-13T15:01:16.709699+00:00"
 }
