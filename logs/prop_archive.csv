@@ -6705,65 +6705,71 @@ run_at,kickoff,home,away,home_cbbd,away_cbbd,player,athleteId,prop_market,line,o
 2026-12-13T01:45:16.421926+00:00,2026-12-13T03:00:00Z,Utah State Aggies,Winthrop Eagles,Utah State,Winthrop,Mason Falslev,8368,Points,21.5,-108,-120.0,betonlineag,20.3,0.408,under,8.5,10,soft D,0,B,39.0,L
 2026-12-13T01:45:16.421926+00:00,2026-12-13T03:00:00Z,Utah State Aggies,Winthrop Eagles,Utah State,Winthrop,Solomon Callaghan,555,Points,12.5,103,-133.0,betonlineag,11.6,0.426,under,0.5,10,soft D,0,B,,
 2026-12-13T01:45:16.421926+00:00,2026-12-13T03:00:00Z,Utah State Aggies,Winthrop Eagles,Utah State,Winthrop,Solomon Callaghan,555,Threes,2.5,-156,120.0,betonlineag,2.5,0.5,under,10.0,10,soft D,1,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Rodney Rice,3300,Assists,3.5,-110,-118.0,betonlineag,4.3,0.726,over,38.7,10,tough D,0,A,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Jacob Cofie,8194,Assists,1.5,103,-133.0,betonlineag,1.5,0.489,over,-0.6,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Alijah Arenas,202954,Assists,1.5,-179,137.0,betonlineag,2.2,0.692,over,7.8,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Jacob Cofie,8194,Points,5.5,-127,-102.0,betonlineag,5.5,0.5,under,-1.0,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Rodney Rice,3300,Points,15.5,-118,-110.0,betonlineag,15.4,0.489,under,-2.4,10,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Alijah Arenas,202954,Points,19.5,-112,-115.0,betonlineag,18.8,0.442,under,4.3,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Adonis Ratliff,233259,Points,7.5,-101,-128.0,betonlineag,5.6,0.352,under,15.4,11,tough D,1,A,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Rodney Rice,3300,Rebounds,3.5,107,-139.0,betonlineag,3.0,0.413,under,0.9,10,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Jacob Cofie,8194,Rebounds,5.5,115,-149.0,betonlineag,4.9,0.401,under,0.1,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Adonis Ratliff,233259,Rebounds,3.5,-139,107.0,betonlineag,2.8,0.384,under,27.5,11,tough D,1,A,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Alijah Arenas,202954,Rebounds,3.5,-108,-120.0,betonlineag,3.4,0.491,over,-5.5,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Jacob Cofie,8194,Threes,0.5,171,-227.0,betonlineag,0.3,0.439,over,19.0,11,tough D,0,A,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Rodney Rice,3300,Threes,1.5,-169,130.0,betonlineag,2.4,0.815,over,29.7,10,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Alijah Arenas,202954,Threes,1.5,-130,100.0,betonlineag,1.5,0.519,under,-3.7,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Adonis Ratliff,233259,Threes,0.5,-154,118.0,betonlineag,0.7,0.568,under,-5.9,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Brenen Lorient,7556,Assists,2.5,134,-175.0,betonlineag,2.4,0.478,over,11.8,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Miles Sadler,233694,Assists,5.5,110,-143.0,betonlineag,4.8,0.314,under,16.6,10,average D,0,A,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Mouhamed Sylla,199432,Points,8.5,-112,-115.0,betonlineag,9.3,0.56,over,6.0,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Brenen Lorient,7556,Points,7.5,-112,-115.0,betonlineag,7.3,0.485,under,-3.6,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Miles Sadler,233694,Points,17.5,-103,-125.0,betonlineag,16.6,0.428,under,3.0,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Seydou Traore,5491,Points,7.5,107,-139.0,betonlineag,6.4,0.413,under,1.0,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Mouhamed Sylla,199432,Rebounds,5.5,-110,-118.0,betonlineag,5.5,0.505,over,-3.6,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Brenen Lorient,7556,Rebounds,5.5,-132,102.0,betonlineag,5.5,0.501,under,0.8,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Miles Sadler,233694,Rebounds,2.5,118,-154.0,betonlineag,2.8,0.552,over,20.3,10,average D,0,A,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Seydou Traore,5491,Rebounds,3.5,-120,-108.0,betonlineag,2.6,0.344,under,26.4,10,average D,1,A,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Brenen Lorient,7556,Threes,0.5,110,-143.0,betonlineag,0.5,0.509,over,7.0,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Seydou Traore,5491,Threes,0.5,-110,-118.0,betonlineag,0.4,0.472,under,-2.4,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Miles Sadler,233694,Threes,1.5,-139,107.0,betonlineag,2.0,0.698,over,20.1,10,average D,0,A,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mercy Miller,120,Assists,2.5,-129,,williamhill_us,2.3,0.451,under,,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Joseph Tugler,112,Assists,1.5,-129,-111.0,betonlineag,2.3,0.722,over,28.2,11,tough D,0,A,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mo Dioubate,88,Points,10.5,-121,,williamhill_us,11.8,0.605,under,,10,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mercy Miller,120,Points,17.5,-122,-120.0,betonlineag,16.0,0.383,under,13.1,11,tough D,1,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Joseph Tugler,112,Points,10.5,-104,,williamhill_us,10.4,0.488,under,,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Donovan Dent,6436,Points,13.5,-115,-128.0,betonlineag,15.0,0.614,over,14.7,10,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Joseph Tugler,112,Rebounds,6.5,-134,-108.0,betonlineag,6.4,0.485,under,-0.8,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Dedan Thomas Jr.,7355,Rebounds,2.5,-134,-112.0,betonlineag,2.8,0.557,over,-2.7,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mercy Miller,120,Rebounds,4.5,-145,110.0,betonlineag,5.0,0.586,over,-0.9,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mo Dioubate,88,Rebounds,5.5,-112,,williamhill_us,6.1,0.609,under,,10,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Donovan Dent,6436,Rebounds,2.5,-127,101.0,betonlineag,2.7,0.527,under,-5.0,10,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mercy Miller,120,Threes,1.5,-124,-119.0,betonlineag,1.9,0.64,over,15.6,11,tough D,0,A,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Dedan Thomas Jr.,7355,Threes,0.5,-134,-108.0,betonlineag,0.7,0.588,over,2.7,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mo Dioubate,88,Points,9.5,-149,115.0,betonlineag,11.8,0.679,over,13.4,10,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Joseph Tugler,112,Points,9.5,-135,105.0,betonlineag,10.4,0.567,over,-1.3,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Dedan Thomas Jr.,7355,Points,15.5,-114,-114.0,betonlineag,15.2,0.476,under,-1.6,11,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mo Dioubate,88,Rebounds,6.5,141,-185.0,betonlineag,6.1,0.434,over,4.6,10,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Chase McCarty,123,Rebounds,2.5,-208,157.0,betonlineag,3.9,0.733,over,8.6,9,tough D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Chase McCarty,123,Threes,1.5,152,-200.0,betonlineag,1.4,0.468,over,18.0,9,tough D,0,A,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Eric Dailey Jr.,530,Assists,1.5,-175,135.0,betonlineag,2.4,0.747,over,17.4,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Jaylen Petty,202578,Assists,1.5,-172,132.0,betonlineag,2.2,0.685,over,8.3,9,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Nikola Kusturica,233062,Assists,2.5,-139,107.0,betonlineag,2.7,0.551,over,-5.2,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Eric Dailey Jr.,530,Points,11.5,-116,-111.0,betonlineag,11.1,0.467,under,1.3,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Xavier Booker,2472,Points,11.5,-112,-115.0,betonlineag,11.4,0.493,under,-5.3,7,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Jaylen Petty,202578,Points,12.5,-101,-128.0,betonlineag,12.2,0.474,over,-5.7,9,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Nikola Kusturica,233062,Points,11.5,-110,-118.0,betonlineag,10.6,0.429,under,5.5,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Xavier Booker,2472,Rebounds,5.5,-123,-105.0,betonlineag,5.2,0.451,under,7.2,7,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Eric Dailey Jr.,530,Rebounds,5.5,-139,107.0,betonlineag,5.8,0.549,over,-5.6,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Jaylen Petty,202578,Rebounds,3.5,-127,-102.0,betonlineag,4.0,0.587,over,4.9,9,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Nikola Kusturica,233062,Rebounds,4.5,107,-139.0,betonlineag,4.4,0.479,over,-0.8,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Eric Dailey Jr.,530,Threes,0.5,-108,-120.0,betonlineag,0.7,0.571,over,9.9,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Xavier Booker,2472,Threes,1.5,161,-213.0,betonlineag,1.1,0.33,under,-1.6,7,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Nikola Kusturica,233062,Threes,0.5,-213,160.0,betonlineag,1.2,0.751,over,10.4,10,average D,0,B,,
-2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Jaylen Petty,202578,Threes,1.5,-139,107.0,betonlineag,2.0,0.683,over,17.4,9,average D,0,A,,
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Rodney Rice,3300,Assists,3.5,-110,-118.0,betonlineag,4.3,0.726,over,38.7,10,tough D,0,A,5.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Jacob Cofie,8194,Assists,1.5,103,-133.0,betonlineag,1.5,0.489,over,-0.6,11,tough D,0,B,1.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Alijah Arenas,202954,Assists,1.5,-179,137.0,betonlineag,2.2,0.692,over,7.8,11,tough D,0,B,2.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Jacob Cofie,8194,Points,5.5,-127,-102.0,betonlineag,5.5,0.5,under,-1.0,11,tough D,0,B,0.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Rodney Rice,3300,Points,15.5,-118,-110.0,betonlineag,15.4,0.489,under,-2.4,10,tough D,0,B,20.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Alijah Arenas,202954,Points,19.5,-112,-115.0,betonlineag,18.8,0.442,under,4.3,11,tough D,0,B,6.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Adonis Ratliff,233259,Points,7.5,-101,-128.0,betonlineag,5.6,0.352,under,15.4,11,tough D,1,A,13.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Rodney Rice,3300,Rebounds,3.5,107,-139.0,betonlineag,3.0,0.413,under,0.9,10,tough D,0,B,4.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Jacob Cofie,8194,Rebounds,5.5,115,-149.0,betonlineag,4.9,0.401,under,0.1,11,tough D,0,B,1.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Adonis Ratliff,233259,Rebounds,3.5,-139,107.0,betonlineag,2.8,0.384,under,27.5,11,tough D,1,A,4.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Alijah Arenas,202954,Rebounds,3.5,-108,-120.0,betonlineag,3.4,0.491,over,-5.5,11,tough D,0,B,2.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Jacob Cofie,8194,Threes,0.5,171,-227.0,betonlineag,0.3,0.439,over,19.0,11,tough D,0,A,0.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Rodney Rice,3300,Threes,1.5,-169,130.0,betonlineag,2.4,0.815,over,29.7,10,tough D,0,B,4.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Alijah Arenas,202954,Threes,1.5,-130,100.0,betonlineag,1.5,0.519,under,-3.7,11,tough D,0,B,1.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T19:00:00Z,Texas Tech Red Raiders,USC Trojans,Texas Tech,USC,Adonis Ratliff,233259,Threes,0.5,-154,118.0,betonlineag,0.7,0.568,under,-5.9,11,tough D,0,B,3.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Brenen Lorient,7556,Assists,2.5,134,-175.0,betonlineag,2.4,0.478,over,11.8,10,average D,0,B,6.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Miles Sadler,233694,Assists,5.5,110,-143.0,betonlineag,4.8,0.314,under,16.6,10,average D,0,A,4.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Mouhamed Sylla,199432,Points,8.5,-112,-115.0,betonlineag,9.3,0.56,over,6.0,10,average D,0,B,10.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Brenen Lorient,7556,Points,7.5,-112,-115.0,betonlineag,7.3,0.485,under,-3.6,10,average D,0,B,10.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Miles Sadler,233694,Points,17.5,-103,-125.0,betonlineag,16.6,0.428,under,3.0,10,average D,0,B,9.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Seydou Traore,5491,Points,7.5,107,-139.0,betonlineag,6.4,0.413,under,1.0,10,average D,0,B,12.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Mouhamed Sylla,199432,Rebounds,5.5,-110,-118.0,betonlineag,5.5,0.505,over,-3.6,10,average D,0,B,5.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Brenen Lorient,7556,Rebounds,5.5,-132,102.0,betonlineag,5.5,0.501,under,0.8,10,average D,0,B,6.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Miles Sadler,233694,Rebounds,2.5,118,-154.0,betonlineag,2.8,0.552,over,20.3,10,average D,0,A,4.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Seydou Traore,5491,Rebounds,3.5,-120,-108.0,betonlineag,2.6,0.344,under,26.4,10,average D,1,A,5.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Brenen Lorient,7556,Threes,0.5,110,-143.0,betonlineag,0.5,0.509,over,7.0,10,average D,0,B,0.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Seydou Traore,5491,Threes,0.5,-110,-118.0,betonlineag,0.4,0.472,under,-2.4,10,average D,0,B,0.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:00:00Z,West Virginia Mountaineers,Coppin St Eagles,West Virginia,Coppin State,Miles Sadler,233694,Threes,1.5,-139,107.0,betonlineag,2.0,0.698,over,20.1,10,average D,0,A,1.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mercy Miller,120,Assists,2.5,-129,,williamhill_us,2.3,0.451,under,,11,tough D,0,B,1.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Joseph Tugler,112,Assists,1.5,-129,-111.0,betonlineag,2.3,0.722,over,28.2,11,tough D,0,A,1.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mo Dioubate,88,Points,10.5,-121,,williamhill_us,11.8,0.605,under,,10,tough D,0,B,16.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mercy Miller,120,Points,17.5,-122,-120.0,betonlineag,16.0,0.383,under,13.1,11,tough D,1,B,15.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Joseph Tugler,112,Points,10.5,-104,,williamhill_us,10.4,0.488,under,,11,tough D,0,B,12.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Donovan Dent,6436,Points,13.5,-115,-128.0,betonlineag,15.0,0.614,over,14.7,10,tough D,0,B,13.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Joseph Tugler,112,Rebounds,6.5,-134,-108.0,betonlineag,6.4,0.485,under,-0.8,11,tough D,0,B,5.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Dedan Thomas Jr.,7355,Rebounds,2.5,-134,-112.0,betonlineag,2.8,0.557,over,-2.7,11,tough D,0,B,3.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mercy Miller,120,Rebounds,4.5,-145,110.0,betonlineag,5.0,0.586,over,-0.9,11,tough D,0,B,3.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mo Dioubate,88,Rebounds,5.5,-112,,williamhill_us,6.1,0.609,under,,10,tough D,0,B,5.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Donovan Dent,6436,Rebounds,2.5,-127,101.0,betonlineag,2.7,0.527,under,-5.0,10,tough D,0,B,4.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mercy Miller,120,Threes,1.5,-124,-119.0,betonlineag,1.9,0.64,over,15.6,11,tough D,0,A,0.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Dedan Thomas Jr.,7355,Threes,0.5,-134,-108.0,betonlineag,0.7,0.588,over,2.7,11,tough D,0,B,0.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mo Dioubate,88,Points,9.5,-149,115.0,betonlineag,11.8,0.679,over,13.4,10,tough D,0,B,16.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Joseph Tugler,112,Points,9.5,-135,105.0,betonlineag,10.4,0.567,over,-1.3,11,tough D,0,B,12.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Dedan Thomas Jr.,7355,Points,15.5,-114,-114.0,betonlineag,15.2,0.476,under,-1.6,11,tough D,0,B,10.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Mo Dioubate,88,Rebounds,6.5,141,-185.0,betonlineag,6.1,0.434,over,4.6,10,tough D,0,B,5.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Chase McCarty,123,Rebounds,2.5,-208,157.0,betonlineag,3.9,0.733,over,8.6,9,tough D,0,B,3.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-13T20:30:00Z,Houston Cougars,LSU Tigers,Houston,LSU,Chase McCarty,123,Threes,1.5,152,-200.0,betonlineag,1.4,0.468,over,18.0,9,tough D,0,A,1.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Eric Dailey Jr.,530,Assists,1.5,-175,135.0,betonlineag,2.4,0.747,over,17.4,10,average D,0,B,0.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Jaylen Petty,202578,Assists,1.5,-172,132.0,betonlineag,2.2,0.685,over,8.3,9,average D,0,B,4.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Nikola Kusturica,233062,Assists,2.5,-139,107.0,betonlineag,2.7,0.551,over,-5.2,10,average D,0,B,2.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Eric Dailey Jr.,530,Points,11.5,-116,-111.0,betonlineag,11.1,0.467,under,1.3,10,average D,0,B,9.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Xavier Booker,2472,Points,11.5,-112,-115.0,betonlineag,11.4,0.493,under,-5.3,7,average D,0,B,13.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Jaylen Petty,202578,Points,12.5,-101,-128.0,betonlineag,12.2,0.474,over,-5.7,9,average D,0,B,19.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Nikola Kusturica,233062,Points,11.5,-110,-118.0,betonlineag,10.6,0.429,under,5.5,10,average D,0,B,0.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Xavier Booker,2472,Rebounds,5.5,-123,-105.0,betonlineag,5.2,0.451,under,7.2,7,average D,0,B,4.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Eric Dailey Jr.,530,Rebounds,5.5,-139,107.0,betonlineag,5.8,0.549,over,-5.6,10,average D,0,B,3.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Jaylen Petty,202578,Rebounds,3.5,-127,-102.0,betonlineag,4.0,0.587,over,4.9,9,average D,0,B,4.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Nikola Kusturica,233062,Rebounds,4.5,107,-139.0,betonlineag,4.4,0.479,over,-0.8,10,average D,0,B,6.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Eric Dailey Jr.,530,Threes,0.5,-108,-120.0,betonlineag,0.7,0.571,over,9.9,10,average D,0,B,0.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Xavier Booker,2472,Threes,1.5,161,-213.0,betonlineag,1.1,0.33,under,-1.6,7,average D,0,B,0.0,W
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Nikola Kusturica,233062,Threes,0.5,-213,160.0,betonlineag,1.2,0.751,over,10.4,10,average D,0,B,0.0,L
+2026-12-13T15:01:16.709699+00:00,2026-12-14T01:00:00Z,Washington Huskies,UCLA Bruins,Washington,UCLA,Jaylen Petty,202578,Threes,1.5,-139,107.0,betonlineag,2.0,0.683,over,17.4,9,average D,0,A,3.0,W
+2026-12-14T06:17:33.670004+00:00,2026-12-15T03:00:00Z,Oregon St Beavers,Arizona St Sun Devils,Oregon State,Arizona State,Paulius Murauskas,6885,Points,22.5,-108,-120.0,fanduel,20.8,0.366,under,16.2,10,average D,1,A,,
+2026-12-14T06:17:33.670004+00:00,2026-12-15T03:00:00Z,Oregon St Beavers,Arizona St Sun Devils,Oregon State,Arizona State,Joel Foxwell,201472,Points,14.5,-104,-125.0,fanduel,13.2,0.395,under,9.0,10,average D,0,B,,
+2026-12-14T06:17:33.670004+00:00,2026-12-15T03:00:00Z,Oregon St Beavers,Arizona St Sun Devils,Oregon State,Arizona State,Ben Defty,3986,Points,6.5,-118,-110.0,fanduel,7.4,0.573,over,5.8,10,average D,0,B,,
+2026-12-14T06:17:33.670004+00:00,2026-12-15T03:00:00Z,Oregon St Beavers,Arizona St Sun Devils,Oregon State,Arizona State,Ben Defty,3986,Rebounds,3.5,-152,114.0,fanduel,4.6,0.695,over,15.2,10,average D,0,B,,
+2026-12-14T06:17:33.670004+00:00,2026-12-15T03:00:00Z,Oregon St Beavers,Arizona St Sun Devils,Oregon State,Arizona State,Paulius Murauskas,6885,Rebounds,8.5,-138,104.0,fanduel,9.1,0.613,over,5.8,10,average D,0,B,,
+2026-12-14T06:17:33.670004+00:00,2026-12-15T03:00:00Z,Oregon St Beavers,Arizona St Sun Devils,Oregon State,Arizona State,Joel Foxwell,201472,Rebounds,3.5,-114,-114.0,fanduel,3.8,0.558,over,4.7,10,average D,0,B,,

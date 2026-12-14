@@ -53617,7 +53617,12 @@
      null
     ]
    ],
-   "wp": 0.541
+   "wp": 0.541,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 9.5,
+   "final_score": "91-78"
   },
   "prop|San Jos\u00e9 St Spartans|Southern Utah Thunderbirds|2026-12-13T02:00:00Z|under|Mekhi Mason|Points": {
    "market": "prop",
@@ -53732,7 +53737,12 @@
      120.0
     ]
    ],
-   "mu": "A+"
+   "mu": "A+",
+   "result": "V",
+   "units": 0.0,
+   "final_grade": "B",
+   "final_line": 2.5,
+   "final_score": "72-127"
   },
   "prop|Texas Tech Red Raiders|USC Trojans|2026-12-13T19:00:00Z|under|Adonis Ratliff|Points": {
    "market": "prop",
@@ -53760,7 +53770,13 @@
      -128.0
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "actual": 13.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 7.5,
+   "final_score": "69-63"
   },
   "prop|Texas Tech Red Raiders|USC Trojans|2026-12-13T19:00:00Z|under|Adonis Ratliff|Rebounds": {
    "market": "prop",
@@ -53788,7 +53804,13 @@
      107.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 4.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 3.5,
+   "final_score": "69-63"
   },
   "prop|West Virginia Mountaineers|Coppin St Eagles|2026-12-13T20:00:00Z|under|Seydou Traore|Rebounds": {
    "market": "prop",
@@ -53816,7 +53838,13 @@
      -108.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 5.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 3.5,
+   "final_score": "47-89"
   },
   "prop|Houston Cougars|LSU Tigers|2026-12-13T20:30:00Z|under|Mercy Miller|Points": {
    "market": "prop",
@@ -53844,8 +53872,70 @@
      -120.0
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "actual": 15.0,
+   "result": "W",
+   "units": 0.8333,
+   "final_grade": "B",
+   "final_line": 17.5,
+   "final_score": "76-63"
+  },
+  "total|Sacred Heart Pioneers|Queens University Royals|2026-12-14T16:00:00Z|under": {
+   "market": "total",
+   "home": "Sacred Heart Pioneers",
+   "away": "Queens University Royals",
+   "kickoff": "2026-12-14T16:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Sacred Heart",
+   "away_cbbd": "Queens University",
+   "first": {
+    "at": "2026-12-14T06:17:33.670004+00:00",
+    "line": 166.5
+   },
+   "h": [
+    [
+     "2026-12-14T06:17:33.670004+00:00",
+     166.5,
+     157.3,
+     9.2,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "prop|Oregon St Beavers|Arizona St Sun Devils|2026-12-15T03:00:00Z|under|Paulius Murauskas|Points": {
+   "market": "prop",
+   "home": "Oregon St Beavers",
+   "away": "Arizona St Sun Devils",
+   "kickoff": "2026-12-15T03:00:00Z",
+   "side": "under",
+   "player": "Paulius Murauskas",
+   "prop_market": "Points",
+   "athleteId": 6885,
+   "home_cbbd": "Oregon State",
+   "away_cbbd": "Arizona State",
+   "first": {
+    "at": "2026-12-14T06:17:33.670004+00:00",
+    "line": 22.5
+   },
+   "h": [
+    [
+     "2026-12-14T06:17:33.670004+00:00",
+     22.5,
+     20.8,
+     16.2,
+     "A",
+     1,
+     -120
+    ]
+   ],
+   "mu": "A",
+   "fav": 1
   }
  },
- "updated": "2026-12-13T15:01:16.709699+00:00"
+ "updated": "2026-12-14T06:17:33.670004+00:00"
 }
