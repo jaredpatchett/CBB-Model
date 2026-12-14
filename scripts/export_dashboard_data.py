@@ -295,7 +295,8 @@ def main():
         mv = rules.line_move(side, float(p["line"]), play_log.first_line(log, base))
         g, cap = rules.cap_prop_grade(rules.grade(ev["tier_pts"], mv, extra=rules.prop_matchup_pts(mu_grade, R["prop"])),
                                       p["market_name"], base["price"], R["prop"])
-        ev.update({"grade": g, "cap": cap, "move": mv,
+        top = bool(ev["official"] and g == "A" and R["prop"].get("top_play_edge") is not None and evv >= R["prop"]["top_play_edge"])
+        ev.update({"grade": g, "cap": cap, "move": mv, "top": top,
                    "matchup": "soft D" if soft else ("tough D" if tough else "average D"), "mu_pts": mu_grade})
         aid = st.get("athleteId")
         pos = (pos_of.get(int(aid)) or pos_guess.get(int(aid))) if aid is not None and not pd.isna(aid) else None
