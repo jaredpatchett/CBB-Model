@@ -7751,7 +7751,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "V",
+   "units": 0.0,
+   "final_grade": "A",
+   "final_line": -1.0,
+   "void_why": "game not found in CBBD (never played or listed under another date)"
   },
   "prop|Saint Mary's Gaels|Saint Louis Billikens|2026-11-21T04:00:00Z|over|Trey Green|Points": {
    "market": "prop",
@@ -16445,7 +16450,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "V",
+   "units": 0.0,
+   "final_grade": "B",
+   "final_line": 156.5,
+   "void_why": "game not found in CBBD (never played or listed under another date)"
   },
   "total|Florida Int'l Golden Panthers|Arkansas St Red Wolves|2026-11-25T20:30:00Z|under": {
    "market": "total",
@@ -43297,7 +43307,7 @@
    "prop_market": "Points",
    "athleteId": 227611,
    "home_cbbd": "UConn",
-   "away_cbbd": null,
+   "away_cbbd": "Mississippi Valley State",
    "first": {
     "at": "2026-12-08T17:02:32.245782+00:00",
     "line": 13.5
@@ -43366,7 +43376,13 @@
      1,
      -137.0
     ]
-   ]
+   ],
+   "actual": 15.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 13.5,
+   "final_score": "50-86"
   },
   "prop|UConn Huskies|Miss Valley St Delta Devils|2026-12-09T00:00:00Z|under|Colben Landrew|Rebounds": {
    "market": "prop",
@@ -43378,7 +43394,7 @@
    "prop_market": "Rebounds",
    "athleteId": 227611,
    "home_cbbd": "UConn",
-   "away_cbbd": null,
+   "away_cbbd": "Mississippi Valley State",
    "first": {
     "at": "2026-12-08T17:02:32.245782+00:00",
     "line": 8.5
@@ -43447,7 +43463,13 @@
      1,
      -161.0
     ]
-   ]
+   ],
+   "actual": 12.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 8.5,
+   "final_score": "50-86"
   },
   "prop|UConn Huskies|Miss Valley St Delta Devils|2026-12-09T00:00:00Z|under|Braylon Mullins|Points": {
    "market": "prop",
@@ -43459,7 +43481,7 @@
    "prop_market": "Points",
    "athleteId": 202778,
    "home_cbbd": "UConn",
-   "away_cbbd": null,
+   "away_cbbd": "Mississippi Valley State",
    "first": {
     "at": "2026-12-08T17:02:32.245782+00:00",
     "line": 17.5
@@ -43573,7 +43595,13 @@
      1,
      -108.0
     ]
-   ]
+   ],
+   "actual": 19.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 17.5,
+   "final_score": "50-86"
   },
   "prop|Penn State Nittany Lions|Nebraska Cornhuskers|2026-12-09T01:00:00Z|under|Braden Frager|Points": {
    "market": "prop",
@@ -54102,6 +54130,15 @@
      "B",
      1,
      null
+    ],
+    [
+     "2026-12-15T15:24:38.566611+00:00",
+     157.5,
+     150.1,
+     7.4,
+     "B",
+     1,
+     null
     ]
    ]
   },
@@ -54126,6 +54163,15 @@
      168.5,
      162.7,
      5.8,
+     "B",
+     1,
+     null
+    ],
+    [
+     "2026-12-15T15:24:38.566611+00:00",
+     169.5,
+     162.7,
+     6.8,
      "B",
      1,
      null
@@ -54165,10 +54211,28 @@
      "A",
      1,
      -107.0
+    ],
+    [
+     "2026-12-15T15:24:38.566611+00:00",
+     17.5,
+     15.9,
+     19.2,
+     "B",
+     1,
+     -110.0
+    ],
+    [
+     "2026-12-15T15:24:38.566611+00:00",
+     18.5,
+     15.9,
+     25.5,
+     "A",
+     1,
+     -125.0
     ]
    ],
    "mu": "C"
   }
  },
- "updated": "2026-12-15T14:24:08.271417+00:00"
+ "updated": "2026-12-15T15:24:38.566611+00:00"
 }
