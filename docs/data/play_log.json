@@ -53923,7 +53923,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 164.5,
+   "final_score": "89-85"
   },
   "prop|Oregon St Beavers|Arizona St Sun Devils|2026-12-15T03:00:00Z|under|Paulius Murauskas|Points": {
    "market": "prop",
@@ -54003,11 +54008,83 @@
      "C",
      0,
      NaN
+    ],
+    [
+     "2026-12-15T02:46:20.240158+00:00",
+     24.5,
+     20.8,
+     52.6,
+     "B",
+     0,
+     -102.0
+    ],
+    [
+     "2026-12-15T02:46:20.240158+00:00",
+     23.5,
+     20.8,
+     37.8,
+     "B",
+     1,
+     -105.0
     ]
    ],
    "mu": "A",
    "fav": 1
+  },
+  "total|Oregon St Beavers|Arizona St Sun Devils|2026-12-15T03:00:00Z|under": {
+   "market": "total",
+   "home": "Oregon St Beavers",
+   "away": "Arizona St Sun Devils",
+   "kickoff": "2026-12-15T03:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Oregon State",
+   "away_cbbd": "Arizona State",
+   "first": {
+    "at": "2026-12-15T02:46:20.240158+00:00",
+    "line": 157.5
+   },
+   "h": [
+    [
+     "2026-12-15T02:46:20.240158+00:00",
+     157.5,
+     151.5,
+     6.0,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "total|Colorado Buffaloes|Cal Poly Mustangs|2026-12-16T02:00:00Z|under": {
+   "market": "total",
+   "home": "Colorado Buffaloes",
+   "away": "Cal Poly Mustangs",
+   "kickoff": "2026-12-16T02:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Colorado",
+   "away_cbbd": "Cal Poly",
+   "first": {
+    "at": "2026-12-15T02:46:20.240158+00:00",
+    "line": 156.5
+   },
+   "h": [
+    [
+     "2026-12-15T02:46:20.240158+00:00",
+     156.5,
+     150.1,
+     6.4,
+     "B",
+     1,
+     null
+    ]
+   ]
   }
  },
- "updated": "2026-12-14T15:55:34.557311+00:00"
+ "updated": "2026-12-15T02:46:20.240158+00:00"
 }
