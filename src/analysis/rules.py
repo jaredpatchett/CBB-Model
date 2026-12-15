@@ -79,8 +79,12 @@ def evaluate_total(pred, line, R=None):
     pts, tier = tier_points(abs(e), R["tiers"])
     sides = R.get("sides", ["over", "under"])
     big = abs(e) >= R["min_edge"]
-    official = big and side in sides
-    why = "" if official else (f"edge {abs(e):.1f} (needs {R['min_edge']:g}+)" if not big else f"{side}s never official (backtest)")
+    mx = R.get("max_line")             # 12/15/2026 (Rod's OK): unders on totals of 155+ never official
+    low = mx is None or float(line) < mx
+    official = big and side in sides and low
+    why = "" if official else (f"edge {abs(e):.1f} (needs {R['min_edge']:g}+)" if not big else
+                               f"{side}s never official (backtest)" if side not in sides else
+                               f"total {float(line):g}: {mx:g}+ never official (backtest)")
     return {"side": side, "edge": round(abs(e), 1), "tier": tier, "tier_pts": pts or 0, "official": official, "why_not": why}
 
 
