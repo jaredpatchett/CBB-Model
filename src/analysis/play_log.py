@@ -98,6 +98,7 @@ def _units(result, price):
 
 
 VOID_AFTER = pd.Timedelta(hours=18)   # a player missing from a final box this long after tip = did not play
+NO_GAME_AFTER = pd.Timedelta(days=3)  # 12/15: a listed game CBBD never shows (that day's schedule is in) = never played
 
 
 def _find_game(g, p, k):
@@ -146,6 +147,13 @@ def grade_results(log, games: pd.DataFrame, players: pd.DataFrame = None, now=No
             continue
         game, flipped = _find_game(g, p, k)
         if game is None:
+            # One book listed a game that never happened (a placeholder bracket game, a wrong date):
+            # if CBBD has finished games that day and this one isn't among them 3+ days later, void it.
+            if now - k > NO_GAME_AFTER and ((g._start - k).abs() < pd.Timedelta(hours=12)).sum() >= 5:
+                p["result"], p["units"] = "V", 0.0
+                p["final_grade"], p["final_line"] = f[4], float(f[1])
+                p["void_why"] = "game not found in CBBD (never played or listed under another date)"
+                n += 1
             continue                             # not final yet, or not in the schedule pull
         hp, ap = float(game.homePoints), float(game.awayPoints)
         if flipped:

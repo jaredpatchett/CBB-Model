@@ -60,6 +60,8 @@ ODDS_ALIASES = {
     "texas aandm corpus christi": "Texas A&M-Corpus Christi",
     "texas aandmcommerce": "East Texas A&M",
     "appalachian state": "App State",
+    "miss valley state": "Mississippi Valley State",     # 12/15: "Miss Valley St Delta Devils" never matched
+    "mississippi valley state": "Mississippi Valley State",
 }
 
 
@@ -330,6 +332,13 @@ def main():
         archive_rows.append({**row, "over_price": p["over_price"], "under_price": p["under_price"], "p_over": round(p_over, 3)})
 
     play_log.record_run(log, plays, now_iso)
+    # fill CBBD names that failed to match when a play was logged (new aliases), so it can be graded
+    for _p in log.get("plays", {}).values():
+        for _s in ("home", "away"):
+            if not _p.get(f"{_s}_cbbd") and _p.get(_s):
+                _m = match(_p[_s])
+                if _m:
+                    _p[f"{_s}_cbbd"] = _m
     n = play_log.grade_results(log, games_cur, pl_cur)
     play_log.save(log)
     # every game line each run, with the model's numbers: shows line movement and
