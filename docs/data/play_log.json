@@ -54139,6 +54139,15 @@
      "B",
      0,
      null
+    ],
+    [
+     "2026-12-15T22:18:07.755400+00:00",
+     157.5,
+     150.1,
+     7.4,
+     "B",
+     0,
+     null
     ]
    ]
   },
@@ -54176,7 +54185,8 @@
      0,
      null
     ]
-   ]
+   ],
+   "dropped": true
   },
   "prop|UConn Huskies|Delaware St Hornets|2026-12-16T00:00:00Z|under|Braylon Mullins|Points": {
    "market": "prop",
@@ -54229,10 +54239,130 @@
      "A",
      1,
      -125.0
+    ],
+    [
+     "2026-12-15T22:18:07.755400+00:00",
+     17.5,
+     15.9,
+     20.3,
+     "A",
+     1,
+     -108.0
     ]
    ],
    "mu": "C"
+  },
+  "total|Oklahoma St Cowboys|Oral Roberts Golden Eagles|2026-12-17T01:00:00Z|under": {
+   "market": "total",
+   "home": "Oklahoma St Cowboys",
+   "away": "Oral Roberts Golden Eagles",
+   "kickoff": "2026-12-17T01:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Oklahoma State",
+   "away_cbbd": "Oral Roberts",
+   "first": {
+    "at": "2026-12-15T22:18:07.755400+00:00",
+    "line": 154.5
+   },
+   "h": [
+    [
+     "2026-12-15T22:18:07.755400+00:00",
+     154.5,
+     149.1,
+     5.4,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "prop|Ohio State Buckeyes|Stony Brook Seawolves|2026-12-15T23:00:00Z|under|John Mobley Jr.|Threes": {
+   "market": "prop",
+   "home": "Ohio State Buckeyes",
+   "away": "Stony Brook Seawolves",
+   "kickoff": "2026-12-15T23:00:00Z",
+   "side": "under",
+   "player": "John Mobley Jr.",
+   "prop_market": "Threes",
+   "athleteId": 425,
+   "home_cbbd": "Ohio State",
+   "away_cbbd": "Stony Brook",
+   "first": {
+    "at": "2026-12-15T22:18:07.755400+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-15T22:18:07.755400+00:00",
+     3.5,
+     2.7,
+     33.1,
+     "A",
+     1,
+     -143.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|NC State Wolfpack|North Carolina Tar Heels|2026-12-16T00:00:00Z|under|Paul McNeil Jr.|Threes": {
+   "market": "prop",
+   "home": "NC State Wolfpack",
+   "away": "North Carolina Tar Heels",
+   "kickoff": "2026-12-16T00:00:00Z",
+   "side": "under",
+   "player": "Paul McNeil Jr.",
+   "prop_market": "Threes",
+   "athleteId": 2862,
+   "home_cbbd": "NC State",
+   "away_cbbd": "North Carolina",
+   "first": {
+    "at": "2026-12-15T22:18:07.755400+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-15T22:18:07.755400+00:00",
+     3.5,
+     3.0,
+     33.5,
+     "A",
+     1,
+     -110.0
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|South Florida Bulls|Alabama Crimson Tide|2026-12-17T00:00:00Z|under|Amari Allen|Points": {
+   "market": "prop",
+   "home": "South Florida Bulls",
+   "away": "Alabama Crimson Tide",
+   "kickoff": "2026-12-17T00:00:00Z",
+   "side": "under",
+   "player": "Amari Allen",
+   "prop_market": "Points",
+   "athleteId": 197881,
+   "home_cbbd": "South Florida",
+   "away_cbbd": "Alabama",
+   "first": {
+    "at": "2026-12-15T22:18:07.755400+00:00",
+    "line": 16.5
+   },
+   "h": [
+    [
+     "2026-12-15T22:18:07.755400+00:00",
+     16.5,
+     14.5,
+     22.3,
+     "A",
+     1,
+     -114.0
+    ]
+   ],
+   "mu": "D"
   }
  },
- "updated": "2026-12-15T16:04:38.899629+00:00"
+ "updated": "2026-12-15T22:18:07.755400+00:00"
 }
