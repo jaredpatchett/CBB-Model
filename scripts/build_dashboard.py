@@ -312,6 +312,19 @@ function trModel(){
     return '<td class="num">'+recTxt(o)+'<div class="note">'+uTxt(o)+(o.roi!=null?' &middot; '+sg(o.roi)+'%':'')+'</div></td>';};
   var grid='<div class="panel" style="margin-top:14px"><h3>By market and grade</h3><div class="pn">Graded at the last line before tip, 1 unit a play. Dropped plays (pulled before tip) and voids don&rsquo;t count'+(S.tpre?'; pre-launch plays never count':'')+'.</div><table><tr><th></th><th class="num">&#128293; A</th><th class="num">&#127922; B</th><th class="num">&#128683; C</th><th class="num">All</th></tr>'+
     ['spread','total','prop','all'].map(function(m){return '<tr><td><b>'+(m==='all'?'All':MKN[m])+'</b></td>'+['A','B','C','all'].map(function(g){return cell(m,g);}).join('')+'</tr>';}).join('')+'</table></div>';
+  // Totals under-155 rule (12/16, Rod): its own record. Live = official total unders, last line before tip under 155
+  // (date/search filter applies; plays before the 12/15 rule count when they fit it). Backtest = lab_detail, 4 seasons vs opener.
+  var U=base.filter(function(r){return !r.pre&&r.m==='total'&&r.side==='under'&&r.l1!=null;}),u155=U.filter(function(r){return r.l1<155;});
+  var urow=function(lab,list){var o=summ(list.map(function(r){return {res:r.r==='V'?null:r.r,u:r.u};}));
+    return '<tr><td><b>'+lab+'</b></td><td class="num">'+recTxt(o)+'</td><td class="num"><span class="'+(o.u>=0?'pos':'neg')+'">'+(o.n?sg(o.u,1):'&ndash;')+'</span></td><td class="num">'+(o.roi==null?'&ndash;':sg(o.roi)+'%')+'</td><td class="num">'+(o.n?Math.round(o.w/Math.max(1,o.w+o.l)*100)+'%':'&ndash;')+'</td></tr>';};
+  var since=function(list){return list.filter(function(r){return String(r.ko)>='2026-12-15';});};
+  var ut='<table><tr><th>Live (official plays)</th><th class="num">Record</th><th class="num">Units</th><th class="num">ROI</th><th class="num">Hit</th></tr>'+
+    urow('&#128293; A &middot; 10+ pt edge',u155.filter(function(r){return r.g==='A';}))+urow('&#127922; B &middot; 5-10 pt edge',u155.filter(function(r){return r.g==='B';}))+
+    urow('All under 155',u155)+urow('Since the rule (12/15)',since(u155))+
+    '<tr><td class="note">For comparison: unders at 155+ (no longer official)</td>'+(function(){var o=summ(U.filter(function(r){return r.l1>=155;}).map(function(r){return {res:r.r==='V'?null:r.r,u:r.u};}));return '<td class="num note">'+recTxt(o)+'</td><td class="num note">'+(o.n?sg(o.u,1):'&ndash;')+'</td><td class="num note">'+(o.roi==null?'&ndash;':sg(o.roi)+'%')+'</td><td></td>';})()+'</tr></table>';
+  var bt=[['13+ pt edge (best spots)','58-31','+21.7','+24.4%','3 of 4'],['&#128293; A &middot; 10+ pt edge','151-104','+33.3','+13.0%','4 of 4'],['&#127922; B &middot; 5-10 pt edge','637-530','+49.1','+4.2%','3 of 4'],['All 5+ under 155','788-634','+82.4','+5.8%','&ndash;']];
+  var bth='<table style="margin-top:12px"><tr><th>Backtest (4 seasons, vs opener)</th><th class="num">Record</th><th class="num">Units</th><th class="num">ROI</th><th class="num">Seasons up</th></tr>'+bt.map(function(b){return '<tr><td>'+b[0]+'</td><td class="num">'+b[1]+'</td><td class="num"><span class="pos">'+b[2]+'</span></td><td class="num">'+b[3]+'</td><td class="num">'+b[4]+'</td></tr>';}).join('')+'</table>';
+  var u155p='<div class="panel" style="margin-top:14px"><h3>Totals: unders under 155</h3><div class="pn">The totals rule since 12/15: unders only, total under 155, 10+ pt edge = A, 5-10 = B. Live counts every official under whose last line before tip was under 155 (earlier plays that fit the rule count too), 1 unit a play. Follows the date and search filters above.</div>'+ut+bth+'<div class="note" style="margin-top:8px">Backtest: 2023-24 to 2026-27 (through 12/3), every game the model priced, graded at the opening line at -110; the 155 cut uses the closing total. Bet at the opener: against the close only the 10+ unders still made money.</div></div>';
   var mine={};trk().forEach(function(x){mine[x.id]=1;});
   var n=S.tn||150,shown=F.slice(0,n),days=[],by={};
   shown.forEach(function(r){var k=dayKey(r.ko);if(!by[k]){by[k]=[];days.push(k);}by[k].push(r);});
@@ -328,7 +341,7 @@ function trModel(){
         '<div class="tres">'+resPill(r.r,r.st)+'<div class="note">'+detail+'</div></div>'+
         '<div class="num tu">'+(r.r&&r.r!=='V'&&r.u!=null?'<span class="'+(r.u>=0?'pos':'neg')+'">'+sg(r.u,2)+'</span>':'')+btn+'</div></div>';}).join('');}).join('');
   var more=F.length>n?'<div style="padding:12px;text-align:center"><button class="tab" onclick="window.__tmore()">Show more ('+(F.length-n)+' left)</button></div>':'';
-  return tools+kp+grid+'<div class="card">'+(rows||'<div class="empty">No plays match.</div>')+more+'</div>';}
+  return tools+kp+grid+u155p+'<div class="card">'+(rows||'<div class="empty">No plays match.</div>')+more+'</div>';}
 function trMine(){
   var unit=S.unit||100,t=trk().slice().sort(function(a,b){return a.kickoff<b.kickoff?1:-1;});
   if(S.ttag)t=t.filter(function(x){return (x.tags||[]).indexOf(S.ttag)>=0;});
