@@ -54149,7 +54149,8 @@
      0,
      null
     ]
-   ]
+   ],
+   "dropped": true
   },
   "total|Monmouth Hawks|Siena Saints|2026-12-15T22:00:00Z|under": {
    "market": "total",
@@ -54250,7 +54251,13 @@
      -108.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 23.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 17.5,
+   "final_score": "54-97"
   },
   "total|Oklahoma St Cowboys|Oral Roberts Golden Eagles|2026-12-17T01:00:00Z|under": {
    "market": "total",
@@ -54275,6 +54282,15 @@
      5.4,
      "B",
      1,
+     null
+    ],
+    [
+     "2026-12-16T20:24:22.271923+00:00",
+     157.5,
+     149.1,
+     8.4,
+     "B",
+     0,
      null
     ]
    ]
@@ -54305,7 +54321,13 @@
      -143.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 3.0,
+   "result": "W",
+   "units": 0.6993,
+   "final_grade": "A",
+   "final_line": 3.5,
+   "final_score": "76-99"
   },
   "prop|NC State Wolfpack|North Carolina Tar Heels|2026-12-16T00:00:00Z|under|Paul McNeil Jr.|Threes": {
    "market": "prop",
@@ -54333,7 +54355,13 @@
      -110.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 8.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 3.5,
+   "final_score": "86-84"
   },
   "prop|South Florida Bulls|Alabama Crimson Tide|2026-12-17T00:00:00Z|under|Amari Allen|Points": {
    "market": "prop",
@@ -54359,10 +54387,141 @@
      "A",
      1,
      -114.0
+    ],
+    [
+     "2026-12-16T20:24:22.271923+00:00",
+     16.5,
+     14.5,
+     22.3,
+     "A",
+     1,
+     -114.0
     ]
    ],
    "mu": "D"
+  },
+  "spread|West Florida Argonauts|Alabama St Hornets|2026-12-17T00:00:00Z|home": {
+   "market": "spread",
+   "home": "West Florida Argonauts",
+   "away": "Alabama St Hornets",
+   "kickoff": "2026-12-17T00:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "West Florida",
+   "away_cbbd": "Alabama State",
+   "first": {
+    "at": "2026-12-16T20:24:22.271923+00:00",
+    "line": -5.5
+   },
+   "h": [
+    [
+     "2026-12-16T20:24:22.271923+00:00",
+     -5.5,
+     -22.1,
+     16.6,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.968
+  },
+  "spread|Queens University Royals|UNC Asheville Bulldogs|2026-12-17T00:00:00Z|away": {
+   "market": "spread",
+   "home": "Queens University Royals",
+   "away": "UNC Asheville Bulldogs",
+   "kickoff": "2026-12-17T00:00:00Z",
+   "side": "away",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Queens University",
+   "away_cbbd": "UNC Asheville",
+   "first": {
+    "at": "2026-12-16T20:24:22.271923+00:00",
+    "line": -9.5
+   },
+   "h": [
+    [
+     "2026-12-16T20:24:22.271923+00:00",
+     -9.5,
+     1.0,
+     10.5,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.534
+  },
+  "prop|South Florida Bulls|Alabama Crimson Tide|2026-12-17T00:00:00Z|under|Aden Holloway|Points": {
+   "market": "prop",
+   "home": "South Florida Bulls",
+   "away": "Alabama Crimson Tide",
+   "kickoff": "2026-12-17T00:00:00Z",
+   "side": "under",
+   "player": "Aden Holloway",
+   "prop_market": "Points",
+   "athleteId": 92,
+   "home_cbbd": "South Florida",
+   "away_cbbd": "Alabama",
+   "first": {
+    "at": "2026-12-16T20:24:22.271923+00:00",
+    "line": 16.5
+   },
+   "h": [
+    [
+     "2026-12-16T20:24:22.271923+00:00",
+     16.5,
+     14.9,
+     22.4,
+     "A",
+     1,
+     -104.0
+    ],
+    [
+     "2026-12-16T20:24:22.271923+00:00",
+     15.5,
+     14.9,
+     6.7,
+     "B",
+     0,
+     -105.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Northwestern Wildcats|Mercyhurst Lakers|2026-12-17T01:00:00Z|under|Jake West|Points": {
+   "market": "prop",
+   "home": "Northwestern Wildcats",
+   "away": "Mercyhurst Lakers",
+   "kickoff": "2026-12-17T01:00:00Z",
+   "side": "under",
+   "player": "Jake West",
+   "prop_market": "Points",
+   "athleteId": 201179,
+   "home_cbbd": "Northwestern",
+   "away_cbbd": "Mercyhurst",
+   "first": {
+    "at": "2026-12-16T20:24:22.271923+00:00",
+    "line": 18.5
+   },
+   "h": [
+    [
+     "2026-12-16T20:24:22.271923+00:00",
+     18.5,
+     16.1,
+     26.2,
+     "A",
+     1,
+     -118.0
+    ]
+   ],
+   "mu": "A+",
+   "fav": 1
   }
  },
- "updated": "2026-12-15T22:18:07.755400+00:00"
+ "updated": "2026-12-16T20:24:22.271923+00:00"
 }
