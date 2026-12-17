@@ -54293,7 +54293,8 @@
      0,
      null
     ]
-   ]
+   ],
+   "dropped": true
   },
   "prop|Ohio State Buckeyes|Stony Brook Seawolves|2026-12-15T23:00:00Z|under|John Mobley Jr.|Threes": {
    "market": "prop",
@@ -54491,7 +54492,8 @@
      -105.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "dropped": true
   },
   "prop|Northwestern Wildcats|Mercyhurst Lakers|2026-12-17T01:00:00Z|under|Jake West|Points": {
    "market": "prop",
@@ -54521,7 +54523,64 @@
    ],
    "mu": "A+",
    "fav": 1
+  },
+  "prop|Duke Blue Devils|Grambling St Tigers|2026-12-18T01:00:00Z|under|Joaquim Boumtje Boumtje|Points": {
+   "market": "prop",
+   "home": "Duke Blue Devils",
+   "away": "Grambling St Tigers",
+   "kickoff": "2026-12-18T01:00:00Z",
+   "side": "under",
+   "player": "Joaquim Boumtje Boumtje",
+   "prop_market": "Points",
+   "athleteId": 224079,
+   "home_cbbd": "Duke",
+   "away_cbbd": "Grambling",
+   "first": {
+    "at": "2026-12-17T01:58:49.073761+00:00",
+    "line": 13.5
+   },
+   "h": [
+    [
+     "2026-12-17T01:58:49.073761+00:00",
+     13.5,
+     10.8,
+     32.5,
+     "A",
+     1,
+     -114.0
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|Duke Blue Devils|Grambling St Tigers|2026-12-18T01:00:00Z|under|Joaquim Boumtje Boumtje|Rebounds": {
+   "market": "prop",
+   "home": "Duke Blue Devils",
+   "away": "Grambling St Tigers",
+   "kickoff": "2026-12-18T01:00:00Z",
+   "side": "under",
+   "player": "Joaquim Boumtje Boumtje",
+   "prop_market": "Rebounds",
+   "athleteId": 224079,
+   "home_cbbd": "Duke",
+   "away_cbbd": "Grambling",
+   "first": {
+    "at": "2026-12-17T01:58:49.073761+00:00",
+    "line": 7.5
+   },
+   "h": [
+    [
+     "2026-12-17T01:58:49.073761+00:00",
+     7.5,
+     5.9,
+     33.1,
+     "A",
+     1,
+     -132.0
+    ]
+   ],
+   "mu": "A",
+   "fav": 1
   }
  },
- "updated": "2026-12-16T20:24:22.271923+00:00"
+ "updated": "2026-12-17T01:58:49.073761+00:00"
 }
