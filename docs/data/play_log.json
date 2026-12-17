@@ -54399,7 +54399,13 @@
      -114.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 22.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 16.5,
+   "final_score": "102-91"
   },
   "spread|West Florida Argonauts|Alabama St Hornets|2026-12-17T00:00:00Z|home": {
    "market": "spread",
@@ -54427,7 +54433,12 @@
      null
     ]
    ],
-   "wp": 0.968
+   "wp": 0.968,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": -5.5,
+   "final_score": "58-57"
   },
   "spread|Queens University Royals|UNC Asheville Bulldogs|2026-12-17T00:00:00Z|away": {
    "market": "spread",
@@ -54455,7 +54466,12 @@
      null
     ]
    ],
-   "wp": 0.534
+   "wp": 0.534,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": -9.5,
+   "final_score": "58-76"
   },
   "prop|South Florida Bulls|Alabama Crimson Tide|2026-12-17T00:00:00Z|under|Aden Holloway|Points": {
    "market": "prop",
@@ -54548,6 +54564,15 @@
      "A",
      1,
      -114.0
+    ],
+    [
+     "2026-12-17T16:07:24.444192+00:00",
+     13.5,
+     10.8,
+     32.0,
+     "A",
+     1,
+     -115.0
     ]
    ],
    "mu": "C"
@@ -54576,11 +54601,20 @@
      "A",
      1,
      -132.0
+    ],
+    [
+     "2026-12-17T16:07:24.444192+00:00",
+     7.5,
+     5.9,
+     35.8,
+     "A",
+     1,
+     -126.0
     ]
    ],
    "mu": "A",
    "fav": 1
   }
  },
- "updated": "2026-12-17T01:58:49.073761+00:00"
+ "updated": "2026-12-17T16:07:24.444192+00:00"
 }
