@@ -54589,7 +54589,13 @@
      -114.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 7.0,
+   "result": "W",
+   "units": 0.8772,
+   "final_grade": "A",
+   "final_line": 13.5,
+   "final_score": "64-99"
   },
   "prop|Duke Blue Devils|Grambling St Tigers|2026-12-18T01:00:00Z|under|Joaquim Boumtje Boumtje|Rebounds": {
    "market": "prop",
@@ -54636,8 +54642,43 @@
     ]
    ],
    "mu": "A",
+   "fav": 1,
+   "actual": 8.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 7.5,
+   "final_score": "64-99"
+  },
+  "prop|Indiana Hoosiers|Missouri Tigers|2026-12-18T22:30:00Z|under|Jason Crowe Jr.|Points": {
+   "market": "prop",
+   "home": "Indiana Hoosiers",
+   "away": "Missouri Tigers",
+   "kickoff": "2026-12-18T22:30:00Z",
+   "side": "under",
+   "player": "Jason Crowe Jr.",
+   "prop_market": "Points",
+   "athleteId": 225626,
+   "home_cbbd": "Indiana",
+   "away_cbbd": "Missouri",
+   "first": {
+    "at": "2026-12-18T07:19:36.033029+00:00",
+    "line": 18.5
+   },
+   "h": [
+    [
+     "2026-12-18T07:19:36.033029+00:00",
+     18.5,
+     16.8,
+     22.0,
+     "A",
+     1,
+     -108
+    ]
+   ],
+   "mu": "A+",
    "fav": 1
   }
  },
- "updated": "2026-12-18T01:14:16.739594+00:00"
+ "updated": "2026-12-18T07:19:36.033029+00:00"
 }
