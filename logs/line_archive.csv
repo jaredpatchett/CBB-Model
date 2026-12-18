@@ -2684,3 +2684,101 @@ run_at,kickoff,home,away,book,spread,total,ml_home,ml_away,model_spread,model_to
 2026-12-18T14:31:02.660961+00:00,2026-12-19T03:00:00Z,UC Irvine,New Mexico,draftkings,4.5,149.5,157.0,-191.0,-1.0,153.5
 2026-12-18T14:31:02.660961+00:00,2026-12-19T03:00:00Z,Stanford,San José State,draftkings,-11.5,143.5,-720.0,530.0,-8.4,146.0
 2026-12-18T14:31:02.660961+00:00,2026-12-19T04:00:00Z,Pacific,Southern,draftkings,-14.5,144.5,-1300.0,860.0,-7.0,145.9
+2026-12-18T19:29:35.179138+00:00,2026-12-18T21:30:00Z,Nevada,Colorado State,draftkings,-4.5,149.5,-219.0,179.0,-10.2,151.0
+2026-12-18T19:29:35.179138+00:00,2026-12-18T22:00:00Z,Vanderbilt,Southern Indiana,draftkings,-38.5,150.5,,,-43.3,149.8
+2026-12-18T19:29:35.179138+00:00,2026-12-18T22:30:00Z,Indiana,Missouri,draftkings,-8.5,149.5,-439.0,343.0,-16.8,146.6
+2026-12-18T19:29:35.179138+00:00,2026-12-18T23:00:00Z,Florida,Grand Canyon,draftkings,-11.5,148.5,-710.0,524.0,-11.9,147.7
+2026-12-18T19:29:35.179138+00:00,2026-12-18T23:30:00Z,Niagara,Binghamton,draftkings,-3.5,140.5,-158.0,130.0,-7.5,140.7
+2026-12-18T19:29:35.179138+00:00,2026-12-18T23:30:00Z,Stony Brook,New Haven,draftkings,-15.5,127.5,-1520.0,980.0,-13.5,133.9
+2026-12-18T19:29:35.179138+00:00,2026-12-19T00:00:00Z,East Carolina,Campbell,draftkings,1.5,149.5,106.0,-128.0,-5.5,145.0
+2026-12-18T19:29:35.179138+00:00,2026-12-19T00:00:00Z,Davidson,Drake,draftkings,-4.5,137.5,-199.0,164.0,-7.2,139.6
+2026-12-18T19:29:35.179138+00:00,2026-12-19T00:00:00Z,Eastern Kentucky,South Dakota State,draftkings,3.5,151.5,133.0,-162.0,5.1,154.6
+2026-12-18T19:29:35.179138+00:00,2026-12-19T00:00:00Z,Pittsburgh,Georgia State,draftkings,-20.5,148.5,-2800.0,1520.0,-14.0,148.8
+2026-12-18T19:29:35.179138+00:00,2026-12-19T00:00:00Z,Saint Peter's,Le Moyne,draftkings,-5.5,132.5,-228.0,186.0,-2.3,132.8
+2026-12-18T19:29:35.179138+00:00,2026-12-19T00:00:00Z,Richmond,William & Mary,draftkings,-6.5,164.5,-275.0,223.0,-8.9,158.7
+2026-12-18T19:29:35.179138+00:00,2026-12-19T00:30:00Z,Tulane,Mississippi Valley State,draftkings,-13.5,146.5,-1060.0,730.0,-13.1,145.6
+2026-12-18T19:29:35.179138+00:00,2026-12-19T00:30:00Z,Wichita State,South Carolina State,draftkings,-25.5,146.5,-9100.0,2900.0,-20.8,149.5
+2026-12-18T19:29:35.179138+00:00,2026-12-19T01:00:00Z,Bradley,Belmont,draftkings,2.5,130.5,114.0,-137.0,0.9,131.8
+2026-12-18T19:29:35.179138+00:00,2026-12-19T01:00:00Z,LSU,High Point,draftkings,-7.5,154.5,-335.0,268.0,-6.5,151.7
+2026-12-18T19:29:35.179138+00:00,2026-12-19T01:00:00Z,Southern Illinois,Northern Iowa,draftkings,-7.5,155.5,-337.0,269.0,-6.1,154.3
+2026-12-18T19:29:35.179138+00:00,2026-12-19T01:00:00Z,UC Riverside,Utah Tech,draftkings,-4.5,154.5,-196.0,161.0,-1.2,160.1
+2026-12-18T19:29:35.179138+00:00,2026-12-19T01:30:00Z,Air Force,Alabama State,draftkings,-10.5,157.5,-482.0,374.0,-8.5,146.5
+2026-12-18T19:29:35.179138+00:00,2026-12-19T02:00:00Z,Montana,Pepperdine,draftkings,3.5,139.5,132.0,-159.0,-0.3,141.9
+2026-12-18T19:29:35.179138+00:00,2026-12-19T02:00:00Z,UC Santa Barbara,Weber State,draftkings,-19.5,148.5,-2800.0,1520.0,-17.3,149.6
+2026-12-18T19:29:35.179138+00:00,2026-12-19T02:30:00Z,Missouri State,Iowa State,draftkings,29.5,133.5,,,8.0,134.1
+2026-12-18T19:29:35.179138+00:00,2026-12-19T03:00:00Z,Saint Mary's,Iona,draftkings,-21.5,144.5,-4300.0,2000.0,-15.2,140.9
+2026-12-18T19:29:35.179138+00:00,2026-12-19T03:00:00Z,UC Irvine,New Mexico,draftkings,4.5,149.5,162.0,-198.0,-1.0,153.5
+2026-12-18T19:29:35.179138+00:00,2026-12-19T03:00:00Z,Stanford,San José State,draftkings,-11.5,143.5,-720.0,530.0,-8.4,146.0
+2026-12-18T19:29:35.179138+00:00,2026-12-19T04:00:00Z,Pacific,Southern,draftkings,-14.5,144.5,-1240.0,830.0,-7.0,145.9
+2026-12-18T19:29:35.179138+00:00,2026-12-19T17:00:00Z,Georgetown,Seton Hall,williamhill_us,-3.0,,,,-4.4,148.2
+2026-12-18T19:29:35.179138+00:00,2026-12-19T17:00:00Z,Kansas,Ohio State,williamhill_us,-7.5,,,,-6.7,160.6
+2026-12-18T19:29:35.179138+00:00,2026-12-19T17:00:00Z,St. Bonaventure,Mercyhurst,williamhill_us,-15.5,,,,-5.3,137.6
+2026-12-18T19:29:35.179138+00:00,2026-12-19T17:00:00Z,Providence,Syracuse,williamhill_us,-2.0,,,,-8.8,145.4
+2026-12-18T19:29:35.179138+00:00,2026-12-19T18:00:00Z,Miami (OH),Ball State,williamhill_us,-11.5,,,,-11.9,150.4
+2026-12-18T19:29:35.179138+00:00,2026-12-19T18:00:00Z,Indiana State,Murray State,williamhill_us,15.5,,,,2.9,151.9
+2026-12-18T19:29:35.179138+00:00,2026-12-19T18:00:00Z,Maryland,South Carolina,draftkings,-3.5,142.5,-190.0,157.0,-5.7,141.8
+2026-12-18T19:29:35.179138+00:00,2026-12-19T18:00:00Z,Massachusetts,Stonehill,williamhill_us,-12.5,,,,-10.2,139.8
+2026-12-18T19:29:35.179138+00:00,2026-12-19T18:00:00Z,Pennsylvania,Monmouth,williamhill_us,-11.0,,,,-8.8,154.7
+2026-12-18T19:29:35.179138+00:00,2026-12-19T18:00:00Z,Northeastern,Rhode Island,williamhill_us,5.0,,,,-0.5,146.1
+2026-12-18T19:29:35.179138+00:00,2026-12-19T18:00:00Z,The Citadel,Tennessee Tech,williamhill_us,10.5,,,,-1.7,161.9
+2026-12-18T19:29:35.179138+00:00,2026-12-19T18:30:00Z,Louisville,Eastern Michigan,williamhill_us,-22.5,,,,-20.6,138.5
+2026-12-18T19:29:35.179138+00:00,2026-12-19T19:00:00Z,Stetson,Abilene Christian,williamhill_us,0.0,,,,-2.7,154.9
+2026-12-18T19:29:35.179138+00:00,2026-12-19T19:00:00Z,Akron,Bowling Green,williamhill_us,-8.5,,,,-16.1,151.9
+2026-12-18T19:29:35.179138+00:00,2026-12-19T19:00:00Z,Ohio,Buffalo,williamhill_us,-6.5,,,,-0.4,154.6
+2026-12-18T19:29:35.179138+00:00,2026-12-19T19:00:00Z,Chattanooga,Mercer,williamhill_us,-3.0,,,,-2.9,159.5
+2026-12-18T19:29:35.179138+00:00,2026-12-19T19:00:00Z,Saint Joseph's,Coppin State,williamhill_us,-19.5,,,,-17.3,134.7
+2026-12-18T19:29:35.179138+00:00,2026-12-19T19:00:00Z,Florida Gulf Coast,Tarleton State,williamhill_us,-2.5,,,,-1.9,148.0
+2026-12-18T19:29:35.179138+00:00,2026-12-19T19:00:00Z,South Florida,Kennesaw State,williamhill_us,-9.5,,,,-13.6,164.2
+2026-12-18T19:29:35.179138+00:00,2026-12-19T19:00:00Z,Navy,Presbyterian,williamhill_us,4.5,,,,-4.6,142.2
+2026-12-18T19:29:35.179138+00:00,2026-12-19T19:00:00Z,UNC Wilmington,Radford,williamhill_us,-11.5,,,,-7.7,148.9
+2026-12-18T19:29:35.179138+00:00,2026-12-19T19:00:00Z,Temple,Wright State,williamhill_us,2.0,,,,-3.3,156.4
+2026-12-18T19:29:35.179138+00:00,2026-12-19T19:00:00Z,West Georgia,West Florida,williamhill_us,-3.5,,,,-1.8,149.1
+2026-12-18T19:29:35.179138+00:00,2026-12-19T19:30:00Z,North Carolina,Kentucky,draftkings,1.5,151.5,101.0,-122.0,-3.5,147.4
+2026-12-18T19:29:35.179138+00:00,2026-12-19T19:30:00Z,Penn State,Lafayette,williamhill_us,-18.5,,,,-15.3,155.0
+2026-12-18T19:29:35.179138+00:00,2026-12-19T19:30:00Z,Texas State,Texas Southern,williamhill_us,-20.5,,,,-11.9,145.8
+2026-12-18T19:29:35.179138+00:00,2026-12-19T20:00:00Z,Arkansas State,Georgia Southern,williamhill_us,-12.5,,,,-5.9,168.9
+2026-12-18T19:29:35.179138+00:00,2026-12-19T20:00:00Z,Austin Peay,Bellarmine,williamhill_us,-5.5,,,,-3.2,142.8
+2026-12-18T19:29:35.179138+00:00,2026-12-19T20:00:00Z,Georgia Tech,Butler,williamhill_us,9.5,,,,0.0,159.7
+2026-12-18T19:29:35.179138+00:00,2026-12-19T20:00:00Z,Denver,Rice,williamhill_us,1.5,,,,-2.2,148.4
+2026-12-18T19:29:35.179138+00:00,2026-12-19T20:00:00Z,Southern Miss,James Madison,williamhill_us,5.0,,,,-0.8,151.7
+2026-12-18T19:29:35.179138+00:00,2026-12-19T20:00:00Z,Longwood,Morgan State,williamhill_us,-14.5,,,,-7.1,155.2
+2026-12-18T19:29:35.179138+00:00,2026-12-19T20:00:00Z,Mississippi State,VCU,williamhill_us,2.0,,,,-0.7,141.3
+2026-12-18T19:29:35.179138+00:00,2026-12-19T20:30:00Z,George Mason,Towson,williamhill_us,-5.0,,,,-6.6,134.0
+2026-12-18T19:29:35.179138+00:00,2026-12-19T20:30:00Z,SMU,UNLV,williamhill_us,-7.0,,,,-9.0,154.9
+2026-12-18T19:29:35.179138+00:00,2026-12-19T20:45:00Z,Wake Forest,West Virginia,williamhill_us,5.5,,,,0.8,145.0
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:00:00Z,Louisiana Tech,App State,williamhill_us,1.0,,,,-4.3,131.2
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:00:00Z,Auburn,Wisconsin,williamhill_us,-8.5,,,,-7.9,141.1
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:00:00Z,East Tennessee State,UNC Greensboro,williamhill_us,-6.0,,,,-8.3,148.2
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:00:00Z,Furman,Western Carolina,williamhill_us,-7.0,,,,-4.6,152.7
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:00:00Z,Louisiana,Marshall,williamhill_us,5.5,,,,-0.8,135.1
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:00:00Z,North Alabama,Queens University,williamhill_us,7.0,,,,-4.0,160.9
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:30:00Z,Tennessee State,Alabama A&M,williamhill_us,-14.0,,,,-7.9,151.2
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:30:00Z,Fresno State,Sacramento State,williamhill_us,-7.5,,,,-5.2,157.5
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:30:00Z,Houston Christian,New Orleans,williamhill_us,-7.5,,,,-7.6,157.3
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:30:00Z,USC,Jacksonville,williamhill_us,-26.0,,,,-11.2,149.5
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:30:00Z,Texas A&M-Corpus Christi,Lamar,williamhill_us,-2.5,,,,-1.9,159.0
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:30:00Z,Northwestern State,McNeese,williamhill_us,6.5,,,,0.8,145.2
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:30:00Z,Morehead State,UNC Asheville,williamhill_us,4.5,,,,-0.9,145.1
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:30:00Z,UCLA,Quinnipiac,williamhill_us,-32.5,,,,-20.9,144.9
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:30:00Z,UCF,Virginia Tech,williamhill_us,3.0,,,,1.9,147.3
+2026-12-18T19:29:35.179138+00:00,2026-12-19T21:33:00Z,Troy,Coastal Carolina,williamhill_us,-1.0,,,,0.3,142.8
+2026-12-18T19:29:35.179138+00:00,2026-12-19T22:00:00Z,Michigan State,Gonzaga,draftkings,-2.5,150.5,-147.0,121.0,-4.3,147.8
+2026-12-18T19:29:35.179138+00:00,2026-12-19T22:00:00Z,TCU,Holy Cross,williamhill_us,-34.5,,,,-22.6,149.4
+2026-12-18T19:29:35.179138+00:00,2026-12-19T22:00:00Z,Incarnate Word,Nicholls,williamhill_us,-4.5,,,,-0.8,140.5
+2026-12-18T19:29:35.179138+00:00,2026-12-19T22:00:00Z,Samford,Wofford,williamhill_us,-6.5,,,,-5.7,160.8
+2026-12-18T19:29:35.179138+00:00,2026-12-19T22:30:00Z,Purdue,Colorado,williamhill_us,-6.0,,,,-14.1,139.8
+2026-12-18T19:29:35.179138+00:00,2026-12-19T22:30:00Z,South Alabama,Old Dominion,williamhill_us,1.5,,,,-1.8,137.4
+2026-12-18T19:29:35.179138+00:00,2026-12-19T22:30:00Z,UT Rio Grande Valley,Stephen F. Austin,williamhill_us,2.5,,,,-6.0,147.5
+2026-12-18T19:29:35.179138+00:00,2026-12-19T23:00:00Z,Liberty,Dayton,williamhill_us,1.0,,,,-5.9,147.7
+2026-12-18T19:29:35.179138+00:00,2026-12-19T23:00:00Z,East Texas A&M,SE Louisiana,williamhill_us,-1.5,,,,-3.4,146.4
+2026-12-18T19:29:35.179138+00:00,2026-12-19T23:30:00Z,Arizona,Arkansas,draftkings,-8.5,159.5,-381.0,302.0,-8.7,158.6
+2026-12-18T19:29:35.179138+00:00,2026-12-19T23:30:00Z,Marquette,Xavier,williamhill_us,-6.5,,,,-8.9,148.5
+2026-12-18T19:29:35.179138+00:00,2026-12-20T00:00:00Z,Ole Miss,NC State,williamhill_us,-4.5,,,,-3.9,146.6
+2026-12-18T19:29:35.179138+00:00,2026-12-20T00:00:00Z,Utah,Sam Houston,williamhill_us,-3.5,,,,-8.0,148.9
+2026-12-18T19:29:35.179138+00:00,2026-12-20T01:00:00Z,Oral Roberts,Central Arkansas,williamhill_us,1.0,,,,-1.0,151.3
+2026-12-18T19:29:35.179138+00:00,2026-12-20T01:00:00Z,Creighton,Villanova,williamhill_us,-2.5,,,,-6.7,150.3
+2026-12-18T19:29:35.179138+00:00,2026-12-20T01:00:00Z,Portland,Wyoming,williamhill_us,8.0,,,,1.7,148.9
+2026-12-18T19:29:35.179138+00:00,2026-12-20T01:30:00Z,Tulsa,Utah State,williamhill_us,12.5,,,,-2.4,158.9
+2026-12-18T19:29:35.179138+00:00,2026-12-20T02:00:00Z,Clemson,Cincinnati,williamhill_us,9.5,,,,-2.2,139.6
+2026-12-18T19:29:35.179138+00:00,2026-12-20T03:00:00Z,San Diego State,BYU,williamhill_us,3.0,,,,1.9,156.7
+2026-12-18T19:29:35.179138+00:00,2026-12-20T03:00:00Z,Washington,Baylor,williamhill_us,8.5,,,,-5.8,149.0

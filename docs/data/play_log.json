@@ -54692,11 +54692,347 @@
      "B",
      1,
      -127
+    ],
+    [
+     "2026-12-18T19:29:35.179138+00:00",
+     17.5,
+     16.8,
+     2.0,
+     "B",
+     0,
+     -120
     ]
    ],
    "mu": "A+",
    "fav": 1
+  },
+  "spread|St. Bonaventure Bonnies|Mercyhurst Lakers|2026-12-19T17:00:00Z|away": {
+   "market": "spread",
+   "home": "St. Bonaventure Bonnies",
+   "away": "Mercyhurst Lakers",
+   "kickoff": "2026-12-19T17:00:00Z",
+   "side": "away",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "St. Bonaventure",
+   "away_cbbd": "Mercyhurst",
+   "first": {
+    "at": "2026-12-18T19:29:35.179138+00:00",
+    "line": -15.5
+   },
+   "h": [
+    [
+     "2026-12-18T19:29:35.179138+00:00",
+     -15.5,
+     -5.3,
+     10.2,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.329
+  },
+  "spread|Indiana St Sycamores|Murray St Racers|2026-12-19T18:00:00Z|home": {
+   "market": "spread",
+   "home": "Indiana St Sycamores",
+   "away": "Murray St Racers",
+   "kickoff": "2026-12-19T18:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Indiana State",
+   "away_cbbd": "Murray State",
+   "first": {
+    "at": "2026-12-18T19:29:35.179138+00:00",
+    "line": 15.5
+   },
+   "h": [
+    [
+     "2026-12-18T19:29:35.179138+00:00",
+     15.5,
+     2.9,
+     12.6,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.405
+  },
+  "spread|The Citadel Bulldogs|Tennessee Tech Golden Eagles|2026-12-19T18:00:00Z|home": {
+   "market": "spread",
+   "home": "The Citadel Bulldogs",
+   "away": "Tennessee Tech Golden Eagles",
+   "kickoff": "2026-12-19T18:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "The Citadel",
+   "away_cbbd": "Tennessee Tech",
+   "first": {
+    "at": "2026-12-18T19:29:35.179138+00:00",
+    "line": 10.5
+   },
+   "h": [
+    [
+     "2026-12-18T19:29:35.179138+00:00",
+     10.5,
+     -1.7,
+     12.2,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.555
+  },
+  "spread|North Alabama Lions|Queens University Royals|2026-12-19T21:00:00Z|home": {
+   "market": "spread",
+   "home": "North Alabama Lions",
+   "away": "Queens University Royals",
+   "kickoff": "2026-12-19T21:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "North Alabama",
+   "away_cbbd": "Queens University",
+   "first": {
+    "at": "2026-12-18T19:29:35.179138+00:00",
+    "line": 7.0
+   },
+   "h": [
+    [
+     "2026-12-18T19:29:35.179138+00:00",
+     7.0,
+     -4.0,
+     11.0,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.63
+  },
+  "spread|Tulsa Golden Hurricane|Utah State Aggies|2026-12-20T01:30:00Z|home": {
+   "market": "spread",
+   "home": "Tulsa Golden Hurricane",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-20T01:30:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Tulsa",
+   "away_cbbd": "Utah State",
+   "first": {
+    "at": "2026-12-18T19:29:35.179138+00:00",
+    "line": 12.5
+   },
+   "h": [
+    [
+     "2026-12-18T19:29:35.179138+00:00",
+     12.5,
+     -2.4,
+     14.9,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.58
+  },
+  "spread|Clemson Tigers|Cincinnati Bearcats|2026-12-20T02:00:00Z|home": {
+   "market": "spread",
+   "home": "Clemson Tigers",
+   "away": "Cincinnati Bearcats",
+   "kickoff": "2026-12-20T02:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Clemson",
+   "away_cbbd": "Cincinnati",
+   "first": {
+    "at": "2026-12-18T19:29:35.179138+00:00",
+    "line": 9.5
+   },
+   "h": [
+    [
+     "2026-12-18T19:29:35.179138+00:00",
+     9.5,
+     -2.2,
+     11.7,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.573
+  },
+  "spread|Washington Huskies|Baylor Bears|2026-12-20T03:00:00Z|home": {
+   "market": "spread",
+   "home": "Washington Huskies",
+   "away": "Baylor Bears",
+   "kickoff": "2026-12-20T03:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Washington",
+   "away_cbbd": "Baylor",
+   "first": {
+    "at": "2026-12-18T19:29:35.179138+00:00",
+    "line": 8.5
+   },
+   "h": [
+    [
+     "2026-12-18T19:29:35.179138+00:00",
+     8.5,
+     -5.8,
+     14.3,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.686
+  },
+  "prop|Florida Gators|Grand Canyon Antelopes|2026-12-18T23:00:00Z|under|Thomas Haugh|Points": {
+   "market": "prop",
+   "home": "Florida Gators",
+   "away": "Grand Canyon Antelopes",
+   "kickoff": "2026-12-18T23:00:00Z",
+   "side": "under",
+   "player": "Thomas Haugh",
+   "prop_market": "Points",
+   "athleteId": 502,
+   "home_cbbd": "Florida",
+   "away_cbbd": "Grand Canyon",
+   "first": {
+    "at": "2026-12-18T19:29:35.179138+00:00",
+    "line": 16.5
+   },
+   "h": [
+    [
+     "2026-12-18T19:29:35.179138+00:00",
+     16.5,
+     14.1,
+     22.7,
+     "A",
+     1,
+     -125
+    ],
+    [
+     "2026-12-18T19:29:35.179138+00:00",
+     15.5,
+     14.1,
+     18.7,
+     "B",
+     1,
+     -105
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|Pittsburgh Panthers|Georgia St Panthers|2026-12-19T00:00:00Z|under|Baye Ndongo|Rebounds": {
+   "market": "prop",
+   "home": "Pittsburgh Panthers",
+   "away": "Georgia St Panthers",
+   "kickoff": "2026-12-19T00:00:00Z",
+   "side": "under",
+   "player": "Baye Ndongo",
+   "prop_market": "Rebounds",
+   "athleteId": 8233,
+   "home_cbbd": "Pittsburgh",
+   "away_cbbd": "Georgia State",
+   "first": {
+    "at": "2026-12-18T19:29:35.179138+00:00",
+    "line": 10.5
+   },
+   "h": [
+    [
+     "2026-12-18T19:29:35.179138+00:00",
+     10.5,
+     9.5,
+     21.1,
+     "A",
+     1,
+     -125
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|LSU Tigers|High Point Panthers|2026-12-19T01:00:00Z|under|Abdi Bashir Jr.|Points": {
+   "market": "prop",
+   "home": "LSU Tigers",
+   "away": "High Point Panthers",
+   "kickoff": "2026-12-19T01:00:00Z",
+   "side": "under",
+   "player": "Abdi Bashir Jr.",
+   "prop_market": "Points",
+   "athleteId": 2455,
+   "home_cbbd": "LSU",
+   "away_cbbd": "High Point",
+   "first": {
+    "at": "2026-12-18T19:29:35.179138+00:00",
+    "line": 12.5
+   },
+   "h": [
+    [
+     "2026-12-18T19:29:35.179138+00:00",
+     12.5,
+     9.3,
+     29.6,
+     "A",
+     1,
+     -132
+    ],
+    [
+     "2026-12-18T19:29:35.179138+00:00",
+     11.5,
+     9.3,
+     30.5,
+     "A",
+     1,
+     -105
+    ]
+   ],
+   "mu": "A+",
+   "fav": 1
+  },
+  "prop|LSU Tigers|High Point Panthers|2026-12-19T01:00:00Z|under|Michael Ruzic|Points": {
+   "market": "prop",
+   "home": "LSU Tigers",
+   "away": "High Point Panthers",
+   "kickoff": "2026-12-19T01:00:00Z",
+   "side": "under",
+   "player": "Michael Ruzic",
+   "prop_market": "Points",
+   "athleteId": 230657,
+   "home_cbbd": "LSU",
+   "away_cbbd": "High Point",
+   "first": {
+    "at": "2026-12-18T19:29:35.179138+00:00",
+    "line": 12.5
+   },
+   "h": [
+    [
+     "2026-12-18T19:29:35.179138+00:00",
+     12.5,
+     10.1,
+     23.5,
+     "A",
+     1,
+     -125
+    ]
+   ],
+   "mu": "B"
   }
  },
- "updated": "2026-12-18T14:31:02.660961+00:00"
+ "updated": "2026-12-18T19:29:35.179138+00:00"
 }
