@@ -54740,6 +54740,15 @@
      "A",
      1,
      null
+    ],
+    [
+     "2026-12-19T03:00:18.658720+00:00",
+     -15.5,
+     -6.7,
+     8.8,
+     "B",
+     0,
+     null
     ]
    ],
    "wp": 0.329
@@ -54777,9 +54786,18 @@
      "B",
      1,
      null
+    ],
+    [
+     "2026-12-19T03:00:18.658720+00:00",
+     15.5,
+     5.1,
+     10.4,
+     "A",
+     1,
+     null
     ]
    ],
-   "wp": 0.405
+   "wp": 0.336
   },
   "spread|The Citadel Bulldogs|Tennessee Tech Golden Eagles|2026-12-19T18:00:00Z|home": {
    "market": "spread",
@@ -54813,6 +54831,15 @@
      13.2,
      "B",
      1,
+     null
+    ],
+    [
+     "2026-12-19T03:00:18.658720+00:00",
+     12.5,
+     7.5,
+     5.0,
+     "C",
+     0,
      null
     ]
    ],
@@ -54851,9 +54878,18 @@
      "A",
      1,
      null
+    ],
+    [
+     "2026-12-19T03:00:18.658720+00:00",
+     5.5,
+     -5.1,
+     10.6,
+     "A",
+     1,
+     null
     ]
    ],
-   "wp": 0.63
+   "wp": 0.665
   },
   "spread|Tulsa Golden Hurricane|Utah State Aggies|2026-12-20T01:30:00Z|home": {
    "market": "spread",
@@ -54882,6 +54918,15 @@
     ],
     [
      "2026-12-18T23:20:22.284670+00:00",
+     12.5,
+     -2.4,
+     14.9,
+     "A",
+     1,
+     null
+    ],
+    [
+     "2026-12-19T03:00:18.658720+00:00",
      12.5,
      -2.4,
      14.9,
@@ -54925,6 +54970,15 @@
      "B",
      0,
      null
+    ],
+    [
+     "2026-12-19T03:00:18.658720+00:00",
+     7.5,
+     -2.2,
+     9.7,
+     "B",
+     0,
+     null
     ]
    ],
    "wp": 0.573
@@ -54956,6 +55010,15 @@
     ],
     [
      "2026-12-18T23:20:22.284670+00:00",
+     8.5,
+     -5.8,
+     14.3,
+     "A",
+     1,
+     null
+    ],
+    [
+     "2026-12-19T03:00:18.658720+00:00",
      8.5,
      -5.8,
      14.3,
@@ -55001,7 +55064,13 @@
      -105
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 12.0,
+   "result": "W",
+   "units": 0.9524,
+   "final_grade": "B",
+   "final_line": 15.5,
+   "final_score": "88-92"
   },
   "prop|Pittsburgh Panthers|Georgia St Panthers|2026-12-19T00:00:00Z|under|Baye Ndongo|Rebounds": {
    "market": "prop",
@@ -55038,7 +55107,13 @@
      -120
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "actual": 0.0,
+   "result": "W",
+   "units": 0.8333,
+   "final_grade": "A",
+   "final_line": 10.5,
+   "final_score": "70-77"
   },
   "prop|LSU Tigers|High Point Panthers|2026-12-19T01:00:00Z|under|Abdi Bashir Jr.|Points": {
    "market": "prop",
@@ -55157,9 +55232,101 @@
      "B",
      1,
      null
+    ],
+    [
+     "2026-12-19T03:00:18.658720+00:00",
+     154.5,
+     147.3,
+     7.2,
+     "B",
+     1,
+     null
     ]
    ]
+  },
+  "spread|Akron Zips|Bowling Green Falcons|2026-12-19T19:00:00Z|home": {
+   "market": "spread",
+   "home": "Akron Zips",
+   "away": "Bowling Green Falcons",
+   "kickoff": "2026-12-19T19:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Akron",
+   "away_cbbd": "Bowling Green",
+   "first": {
+    "at": "2026-12-19T03:00:18.658720+00:00",
+    "line": -8.5
+   },
+   "h": [
+    [
+     "2026-12-19T03:00:18.658720+00:00",
+     -8.5,
+     -27.0,
+     18.5,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.988
+  },
+  "total|Auburn Tigers|Wisconsin Badgers|2026-12-19T21:00:00Z|under": {
+   "market": "total",
+   "home": "Auburn Tigers",
+   "away": "Wisconsin Badgers",
+   "kickoff": "2026-12-19T21:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Auburn",
+   "away_cbbd": "Wisconsin",
+   "first": {
+    "at": "2026-12-19T03:00:18.658720+00:00",
+    "line": 145.5
+   },
+   "h": [
+    [
+     "2026-12-19T03:00:18.658720+00:00",
+     145.5,
+     140.2,
+     5.3,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "spread|Liberty Flames|Dayton Flyers|2026-12-19T23:00:00Z|home": {
+   "market": "spread",
+   "home": "Liberty Flames",
+   "away": "Dayton Flyers",
+   "kickoff": "2026-12-19T23:00:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Liberty",
+   "away_cbbd": "Dayton",
+   "first": {
+    "at": "2026-12-19T03:00:18.658720+00:00",
+    "line": 1.5
+   },
+   "h": [
+    [
+     "2026-12-19T03:00:18.658720+00:00",
+     1.5,
+     -12.2,
+     13.7,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.845
   }
  },
- "updated": "2026-12-18T23:20:22.284670+00:00"
+ "updated": "2026-12-19T03:00:18.658720+00:00"
 }
