@@ -57545,7 +57545,12 @@
      null
     ]
    ],
-   "wp": 0.546
+   "wp": 0.546,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": -10.5,
+   "final_score": "71-93"
   },
   "prop|Tulsa Golden Hurricane|Utah State Aggies|2026-12-20T02:00:00Z|under|Mason Falslev|Points": {
    "market": "prop",
@@ -57605,6 +57610,15 @@
      "A",
      1,
      null
+    ],
+    [
+     "2026-12-20T23:06:21.885170+00:00",
+     19.5,
+     -0.4,
+     19.9,
+     "A",
+     1,
+     null
     ]
    ],
    "wp": 0.512
@@ -57644,7 +57658,8 @@
      -104.0
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "dropped": true
   },
   "prop|Virginia Cavaliers|UConn Huskies|2026-12-20T20:00:00Z|under|Braylon Mullins|Points": {
    "market": "prop",
@@ -57682,7 +57697,13 @@
     ]
    ],
    "mu": "A+",
-   "fav": 1
+   "fav": 1,
+   "actual": 10.0,
+   "result": "W",
+   "units": 0.9174,
+   "final_grade": "B",
+   "final_line": 16.5,
+   "final_score": "59-70"
   },
   "prop|Virginia Cavaliers|UConn Huskies|2026-12-20T20:00:00Z|under|Thijs De Ridder|Points": {
    "market": "prop",
@@ -57729,7 +57750,8 @@
     ]
    ],
    "mu": "A+",
-   "fav": 1
+   "fav": 1,
+   "dropped": true
   },
   "prop|Nebraska Cornhuskers|Fairleigh Dickinson Knights|2026-12-20T21:00:00Z|under|Pryce Sandfort|Points": {
    "market": "prop",
@@ -57820,10 +57842,28 @@
      "A",
      1,
      -125.0
+    ],
+    [
+     "2026-12-20T23:06:21.885170+00:00",
+     17.5,
+     15.9,
+     17.0,
+     "B",
+     1,
+     -114.0
+    ],
+    [
+     "2026-12-20T23:06:21.885170+00:00",
+     18.5,
+     15.9,
+     25.3,
+     "B",
+     1,
+     -125.0
     ]
    ],
    "mu": "B"
   }
  },
- "updated": "2026-12-20T19:02:53.157823+00:00"
+ "updated": "2026-12-20T23:06:21.885170+00:00"
 }
