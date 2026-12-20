@@ -8414,3 +8414,12 @@ run_at,kickoff,home,away,home_cbbd,away_cbbd,player,athleteId,prop_market,line,o
 2026-12-20T01:50:53.087137+00:00,2026-12-20T03:00:00Z,Washington Huskies,Baylor Bears,Washington,Baylor,Kayden Mingo,201412,Threes,1.5,-154,118.0,betonlineag,2.0,0.693,over,14.3,10,average D,0,B,3.0,W
 2026-12-20T01:50:53.087137+00:00,2026-12-20T03:00:00Z,Washington Huskies,Baylor Bears,Washington,Baylor,Brett Decker Jr.,1097,Threes,2.5,-130,100.0,betonlineag,2.7,0.574,over,1.5,10,average D,0,B,0.0,L
 2026-12-20T01:50:53.087137+00:00,2026-12-20T03:00:00Z,Washington Huskies,Baylor Bears,Washington,Baylor,LeJuan Watts,7323,Threes,1.5,171,-227.0,betonlineag,1.1,0.34,under,-4.9,12,tough D,0,B,1.0,W
+2026-12-20T14:00:47.074946+00:00,2026-12-20T18:00:00Z,Florida St Seminoles,Houston Cougars,Florida State,Houston,Dedan Thomas Jr.,7355,Assists,5.5,-140,105.0,fanduel,5.1,0.374,under,28.3,12,average D,0,A,,
+2026-12-20T14:00:47.074946+00:00,2026-12-20T18:00:00Z,Florida St Seminoles,Houston Cougars,Florida State,Houston,Mercy Miller,120,Points,17.5,-110,-118.0,fanduel,16.4,0.413,under,8.5,12,average D,0,B,,
+2026-12-20T14:00:47.074946+00:00,2026-12-20T18:00:00Z,Florida St Seminoles,Houston Cougars,Florida State,Houston,Dedan Thomas Jr.,7355,Points,16.5,100,-130.0,fanduel,14.8,0.367,under,12.1,12,average D,0,B,,
+2026-12-20T14:00:47.074946+00:00,2026-12-20T18:00:00Z,Florida St Seminoles,Houston Cougars,Florida State,Houston,Joseph Tugler,112,Points,10.5,-125,-104.0,fanduel,10.7,0.519,under,-5.7,12,average D,0,B,,
+2026-12-20T14:00:47.074946+00:00,2026-12-20T18:00:00Z,Florida St Seminoles,Houston Cougars,Florida State,Houston,Sebastian Rancik,6706,Points,18.5,-118,-113.0,fanduel,18.0,0.46,under,1.8,12,tough D,0,B,,
+2026-12-20T14:00:47.074946+00:00,2026-12-20T18:00:00Z,Florida St Seminoles,Houston Cougars,Florida State,Houston,Sebastian Rancik,6706,Rebounds,6.5,100,-130.0,fanduel,6.4,0.481,over,-3.7,12,tough D,0,B,,
+2026-12-20T14:00:47.074946+00:00,2026-12-20T18:00:00Z,Florida St Seminoles,Houston Cougars,Florida State,Houston,Joseph Tugler,112,Rebounds,6.5,105,-140.0,fanduel,6.1,0.427,under,-1.7,12,average D,0,B,,
+2026-12-20T14:00:47.074946+00:00,2026-12-20T18:00:00Z,Florida St Seminoles,Houston Cougars,Florida State,Houston,Sebastian Rancik,6706,Threes,1.5,-137,,williamhill_us,1.4,0.476,under,,12,tough D,0,B,,
+2026-12-20T14:00:47.074946+00:00,2026-12-20T18:00:00Z,Florida St Seminoles,Houston Cougars,Florida State,Houston,Mercy Miller,120,Threes,1.5,-173,,williamhill_us,1.8,0.638,under,,12,average D,0,B,,
