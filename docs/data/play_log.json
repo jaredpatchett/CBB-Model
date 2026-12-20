@@ -57149,6 +57149,15 @@
      "B",
      0,
      null
+    ],
+    [
+     "2026-12-20T19:02:53.157823+00:00",
+     140.5,
+     135.3,
+     5.2,
+     "B",
+     1,
+     null
     ]
    ]
   },
@@ -57489,7 +57498,8 @@
      0,
      null
     ]
-   ]
+   ],
+   "dropped": true
   },
   "spread|Florida Int'l Golden Panthers|Lehigh Mountain Hawks|2026-12-20T19:00:00Z|away": {
    "market": "spread",
@@ -57570,7 +57580,250 @@
    "final_grade": "B",
    "final_line": 21.5,
    "final_score": "80-69"
+  },
+  "spread|Missouri Tigers|Illinois Fighting Illini|2026-12-21T00:30:00Z|home": {
+   "market": "spread",
+   "home": "Missouri Tigers",
+   "away": "Illinois Fighting Illini",
+   "kickoff": "2026-12-21T00:30:00Z",
+   "side": "home",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Missouri",
+   "away_cbbd": "Illinois",
+   "first": {
+    "at": "2026-12-20T19:02:53.157823+00:00",
+    "line": 19.5
+   },
+   "h": [
+    [
+     "2026-12-20T19:02:53.157823+00:00",
+     19.5,
+     -0.4,
+     19.9,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.512
+  },
+  "prop|Virginia Cavaliers|UConn Huskies|2026-12-20T20:00:00Z|under|Colben Landrew|Points": {
+   "market": "prop",
+   "home": "Virginia Cavaliers",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-20T20:00:00Z",
+   "side": "under",
+   "player": "Colben Landrew",
+   "prop_market": "Points",
+   "athleteId": 227611,
+   "home_cbbd": "Virginia",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-20T19:02:53.157823+00:00",
+    "line": 13.5
+   },
+   "h": [
+    [
+     "2026-12-20T19:02:53.157823+00:00",
+     13.5,
+     11.9,
+     16.1,
+     "B",
+     1,
+     -115.0
+    ],
+    [
+     "2026-12-20T19:02:53.157823+00:00",
+     12.5,
+     11.9,
+     6.7,
+     "B",
+     0,
+     -104.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Virginia Cavaliers|UConn Huskies|2026-12-20T20:00:00Z|under|Braylon Mullins|Points": {
+   "market": "prop",
+   "home": "Virginia Cavaliers",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-20T20:00:00Z",
+   "side": "under",
+   "player": "Braylon Mullins",
+   "prop_market": "Points",
+   "athleteId": 202778,
+   "home_cbbd": "Virginia",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-20T19:02:53.157823+00:00",
+    "line": 17.5
+   },
+   "h": [
+    [
+     "2026-12-20T19:02:53.157823+00:00",
+     17.5,
+     15.2,
+     20.2,
+     "A",
+     1,
+     -128.0
+    ],
+    [
+     "2026-12-20T19:02:53.157823+00:00",
+     16.5,
+     15.2,
+     15.1,
+     "B",
+     1,
+     -109.0
+    ]
+   ],
+   "mu": "A+",
+   "fav": 1
+  },
+  "prop|Virginia Cavaliers|UConn Huskies|2026-12-20T20:00:00Z|under|Thijs De Ridder|Points": {
+   "market": "prop",
+   "home": "Virginia Cavaliers",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-20T20:00:00Z",
+   "side": "under",
+   "player": "Thijs De Ridder",
+   "prop_market": "Points",
+   "athleteId": 203190,
+   "home_cbbd": "Virginia",
+   "away_cbbd": "UConn",
+   "first": {
+    "at": "2026-12-20T19:02:53.157823+00:00",
+    "line": 14.5
+   },
+   "h": [
+    [
+     "2026-12-20T19:02:53.157823+00:00",
+     14.5,
+     11.0,
+     35.6,
+     "A",
+     1,
+     -125.0
+    ],
+    [
+     "2026-12-20T19:02:53.157823+00:00",
+     13.5,
+     11.0,
+     31.7,
+     "A",
+     1,
+     -109.0
+    ],
+    [
+     "2026-12-20T19:02:53.157823+00:00",
+     12.5,
+     11.0,
+     10.4,
+     "B",
+     0,
+     -125.0
+    ]
+   ],
+   "mu": "A+",
+   "fav": 1
+  },
+  "prop|Nebraska Cornhuskers|Fairleigh Dickinson Knights|2026-12-20T21:00:00Z|under|Pryce Sandfort|Points": {
+   "market": "prop",
+   "home": "Nebraska Cornhuskers",
+   "away": "Fairleigh Dickinson Knights",
+   "kickoff": "2026-12-20T21:00:00Z",
+   "side": "under",
+   "player": "Pryce Sandfort",
+   "prop_market": "Points",
+   "athleteId": 5485,
+   "home_cbbd": "Nebraska",
+   "away_cbbd": "Fairleigh Dickinson",
+   "first": {
+    "at": "2026-12-20T19:02:53.157823+00:00",
+    "line": 19.5
+   },
+   "h": [
+    [
+     "2026-12-20T19:02:53.157823+00:00",
+     19.5,
+     17.6,
+     15.4,
+     "B",
+     1,
+     -128.0
+    ]
+   ],
+   "mu": "B"
+  },
+  "prop|Oregon Ducks|Portland St Vikings|2026-12-20T21:30:00Z|under|Tyrone Riley IV|Points": {
+   "market": "prop",
+   "home": "Oregon Ducks",
+   "away": "Portland St Vikings",
+   "kickoff": "2026-12-20T21:30:00Z",
+   "side": "under",
+   "player": "Tyrone Riley IV",
+   "prop_market": "Points",
+   "athleteId": 7707,
+   "home_cbbd": "Oregon",
+   "away_cbbd": "Portland State",
+   "first": {
+    "at": "2026-12-20T19:02:53.157823+00:00",
+    "line": 11.5
+   },
+   "h": [
+    [
+     "2026-12-20T19:02:53.157823+00:00",
+     11.5,
+     8.4,
+     34.5,
+     "A",
+     1,
+     -118.0
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|Missouri Tigers|Illinois Fighting Illini|2026-12-21T00:30:00Z|under|Quentin Coleman|Points": {
+   "market": "prop",
+   "home": "Missouri Tigers",
+   "away": "Illinois Fighting Illini",
+   "kickoff": "2026-12-21T00:30:00Z",
+   "side": "under",
+   "player": "Quentin Coleman",
+   "prop_market": "Points",
+   "athleteId": 224738,
+   "home_cbbd": "Missouri",
+   "away_cbbd": "Illinois",
+   "first": {
+    "at": "2026-12-20T19:02:53.157823+00:00",
+    "line": 17.5
+   },
+   "h": [
+    [
+     "2026-12-20T19:02:53.157823+00:00",
+     17.5,
+     15.9,
+     23.4,
+     "A",
+     1,
+     -102.0
+    ],
+    [
+     "2026-12-20T19:02:53.157823+00:00",
+     18.5,
+     15.9,
+     25.3,
+     "A",
+     1,
+     -125.0
+    ]
+   ],
+   "mu": "B"
   }
  },
- "updated": "2026-12-20T14:00:47.074946+00:00"
+ "updated": "2026-12-20T19:02:53.157823+00:00"
 }
