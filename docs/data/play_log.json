@@ -57626,7 +57626,12 @@
      null
     ]
    ],
-   "wp": 0.512
+   "wp": 0.512,
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "A",
+   "final_line": 19.5,
+   "final_score": "103-91"
   },
   "prop|Virginia Cavaliers|UConn Huskies|2026-12-20T20:00:00Z|under|Colben Landrew|Points": {
    "market": "prop",
@@ -57879,7 +57884,13 @@
      -125.0
     ]
    ],
-   "mu": "B"
+   "mu": "B",
+   "actual": 17.0,
+   "result": "W",
+   "units": 0.8,
+   "final_grade": "B",
+   "final_line": 18.5,
+   "final_score": "103-91"
   },
   "spread|West Georgia Wolves|Queens University Royals|2026-12-22T00:00:00Z|home": {
    "market": "spread",
@@ -57905,10 +57916,159 @@
      "A",
      1,
      null
+    ],
+    [
+     "2026-12-21T19:41:22.847217+00:00",
+     6.5,
+     -2.9,
+     9.4,
+     "B",
+     0,
+     null
     ]
    ],
    "wp": 0.596
+  },
+  "total|Virginia Tech Hokies|VMI Keydets|2026-12-21T23:00:00Z|under": {
+   "market": "total",
+   "home": "Virginia Tech Hokies",
+   "away": "VMI Keydets",
+   "kickoff": "2026-12-21T23:00:00Z",
+   "side": "under",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Virginia Tech",
+   "away_cbbd": "VMI",
+   "first": {
+    "at": "2026-12-21T19:41:22.847217+00:00",
+    "line": 148.5
+   },
+   "h": [
+    [
+     "2026-12-21T19:41:22.847217+00:00",
+     148.5,
+     143.2,
+     5.3,
+     "B",
+     1,
+     null
+    ]
+   ]
+  },
+  "prop|Iowa Hawkeyes|Alabama Crimson Tide|2026-12-22T00:00:00Z|under|Amari Allen|Points": {
+   "market": "prop",
+   "home": "Iowa Hawkeyes",
+   "away": "Alabama Crimson Tide",
+   "kickoff": "2026-12-22T00:00:00Z",
+   "side": "under",
+   "player": "Amari Allen",
+   "prop_market": "Points",
+   "athleteId": 197881,
+   "home_cbbd": "Iowa",
+   "away_cbbd": "Alabama",
+   "first": {
+    "at": "2026-12-21T19:41:22.847217+00:00",
+    "line": 16.5
+   },
+   "h": [
+    [
+     "2026-12-21T19:41:22.847217+00:00",
+     16.5,
+     14.6,
+     28.1,
+     "A",
+     1,
+     -102.0
+    ]
+   ],
+   "mu": "A+",
+   "fav": 1
+  },
+  "prop|Iowa Hawkeyes|Alabama Crimson Tide|2026-12-22T00:00:00Z|under|Aden Holloway|Points": {
+   "market": "prop",
+   "home": "Iowa Hawkeyes",
+   "away": "Alabama Crimson Tide",
+   "kickoff": "2026-12-22T00:00:00Z",
+   "side": "under",
+   "player": "Aden Holloway",
+   "prop_market": "Points",
+   "athleteId": 92,
+   "home_cbbd": "Iowa",
+   "away_cbbd": "Alabama",
+   "first": {
+    "at": "2026-12-21T19:41:22.847217+00:00",
+    "line": 17.5
+   },
+   "h": [
+    [
+     "2026-12-21T19:41:22.847217+00:00",
+     17.5,
+     14.8,
+     34.2,
+     "A",
+     1,
+     -110.0
+    ]
+   ],
+   "mu": "C"
+  },
+  "prop|Iowa Hawkeyes|Alabama Crimson Tide|2026-12-22T00:00:00Z|under|Trevin Jirak|Points": {
+   "market": "prop",
+   "home": "Iowa Hawkeyes",
+   "away": "Alabama Crimson Tide",
+   "kickoff": "2026-12-22T00:00:00Z",
+   "side": "under",
+   "player": "Trevin Jirak",
+   "prop_market": "Points",
+   "athleteId": 199770,
+   "home_cbbd": "Iowa",
+   "away_cbbd": "Alabama",
+   "first": {
+    "at": "2026-12-21T19:41:22.847217+00:00",
+    "line": 14.5
+   },
+   "h": [
+    [
+     "2026-12-21T19:41:22.847217+00:00",
+     14.5,
+     12.9,
+     18.9,
+     "B",
+     1,
+     -110.0
+    ]
+   ],
+   "mu": "D"
+  },
+  "prop|Iowa Hawkeyes|Alabama Crimson Tide|2026-12-22T00:00:00Z|under|Cooper Koch|Rebounds": {
+   "market": "prop",
+   "home": "Iowa Hawkeyes",
+   "away": "Alabama Crimson Tide",
+   "kickoff": "2026-12-22T00:00:00Z",
+   "side": "under",
+   "player": "Cooper Koch",
+   "prop_market": "Rebounds",
+   "athleteId": 5484,
+   "home_cbbd": "Iowa",
+   "away_cbbd": "Alabama",
+   "first": {
+    "at": "2026-12-21T19:41:22.847217+00:00",
+    "line": 6.5
+   },
+   "h": [
+    [
+     "2026-12-21T19:41:22.847217+00:00",
+     6.5,
+     5.3,
+     35.0,
+     "A",
+     1,
+     -110.0
+    ]
+   ],
+   "mu": "D"
   }
  },
- "updated": "2026-12-21T02:48:17.093766+00:00"
+ "updated": "2026-12-21T19:41:22.847217+00:00"
 }
