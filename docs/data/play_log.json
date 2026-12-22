@@ -57927,7 +57927,8 @@
      null
     ]
    ],
-   "wp": 0.596
+   "wp": 0.596,
+   "dropped": true
   },
   "total|Virginia Tech Hokies|VMI Keydets|2026-12-21T23:00:00Z|under": {
    "market": "total",
@@ -57954,7 +57955,12 @@
      1,
      null
     ]
-   ]
+   ],
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "B",
+   "final_line": 148.5,
+   "final_score": "54-77"
   },
   "prop|Iowa Hawkeyes|Alabama Crimson Tide|2026-12-22T00:00:00Z|under|Amari Allen|Points": {
    "market": "prop",
@@ -58068,7 +58074,35 @@
     ]
    ],
    "mu": "D"
+  },
+  "spread|Tennessee Tech Golden Eagles|Mercer Bears|2026-12-23T00:30:00Z|away": {
+   "market": "spread",
+   "home": "Tennessee Tech Golden Eagles",
+   "away": "Mercer Bears",
+   "kickoff": "2026-12-23T00:30:00Z",
+   "side": "away",
+   "player": null,
+   "prop_market": null,
+   "athleteId": null,
+   "home_cbbd": "Tennessee Tech",
+   "away_cbbd": "Mercer",
+   "first": {
+    "at": "2026-12-22T02:10:36.477283+00:00",
+    "line": -12.5
+   },
+   "h": [
+    [
+     "2026-12-22T02:10:36.477283+00:00",
+     -12.5,
+     -2.4,
+     10.1,
+     "A",
+     1,
+     null
+    ]
+   ],
+   "wp": 0.421
   }
  },
- "updated": "2026-12-21T19:41:22.847217+00:00"
+ "updated": "2026-12-22T02:10:36.477283+00:00"
 }
