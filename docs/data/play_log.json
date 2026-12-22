@@ -57989,7 +57989,13 @@
     ]
    ],
    "mu": "A+",
-   "fav": 1
+   "fav": 1,
+   "actual": 23.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "A",
+   "final_line": 16.5,
+   "final_score": "69-76"
   },
   "prop|Iowa Hawkeyes|Alabama Crimson Tide|2026-12-22T00:00:00Z|under|Aden Holloway|Points": {
    "market": "prop",
@@ -58017,7 +58023,13 @@
      -110.0
     ]
    ],
-   "mu": "C"
+   "mu": "C",
+   "actual": 17.0,
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "A",
+   "final_line": 17.5,
+   "final_score": "69-76"
   },
   "prop|Iowa Hawkeyes|Alabama Crimson Tide|2026-12-22T00:00:00Z|under|Trevin Jirak|Points": {
    "market": "prop",
@@ -58045,7 +58057,13 @@
      -110.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 12.0,
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "B",
+   "final_line": 14.5,
+   "final_score": "69-76"
   },
   "prop|Iowa Hawkeyes|Alabama Crimson Tide|2026-12-22T00:00:00Z|under|Cooper Koch|Rebounds": {
    "market": "prop",
@@ -58073,7 +58091,13 @@
      -110.0
     ]
    ],
-   "mu": "D"
+   "mu": "D",
+   "actual": 5.0,
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "A",
+   "final_line": 6.5,
+   "final_score": "69-76"
   },
   "spread|Tennessee Tech Golden Eagles|Mercer Bears|2026-12-23T00:30:00Z|away": {
    "market": "spread",
@@ -58099,10 +58123,47 @@
      "A",
      1,
      null
+    ],
+    [
+     "2026-12-22T17:38:08.554403+00:00",
+     -13.5,
+     -2.4,
+     11.1,
+     "B",
+     1,
+     null
     ]
    ],
    "wp": 0.421
+  },
+  "prop|Kentucky Wildcats|Sacred Heart Pioneers|2026-12-22T18:00:00Z|under|Milan Momcilovic|Threes": {
+   "market": "prop",
+   "home": "Kentucky Wildcats",
+   "away": "Sacred Heart Pioneers",
+   "kickoff": "2026-12-22T18:00:00Z",
+   "side": "under",
+   "player": "Milan Momcilovic",
+   "prop_market": "Threes",
+   "athleteId": 149,
+   "home_cbbd": "Kentucky",
+   "away_cbbd": "Sacred Heart",
+   "first": {
+    "at": "2026-12-22T17:38:08.554403+00:00",
+    "line": 3.5
+   },
+   "h": [
+    [
+     "2026-12-22T17:38:08.554403+00:00",
+     3.5,
+     3.3,
+     21.4,
+     "A",
+     1,
+     112.0
+    ]
+   ],
+   "mu": "D"
   }
  },
- "updated": "2026-12-22T02:10:36.477283+00:00"
+ "updated": "2026-12-22T17:38:08.554403+00:00"
 }

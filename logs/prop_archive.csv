@@ -8609,77 +8609,186 @@ run_at,kickoff,home,away,home_cbbd,away_cbbd,player,athleteId,prop_market,line,o
 2026-12-21T19:41:22.847217+00:00,2026-12-21T23:00:00Z,Virginia Tech Hokies,VMI Keydets,Virginia Tech,VMI,Ben Hammond,5715,Points,16.5,-115,,williamhill_us,14.6,0.35,under,,13,tough D,0,B,14.0,W
 2026-12-21T19:41:22.847217+00:00,2026-12-21T23:00:00Z,Virginia Tech Hokies,VMI Keydets,Virginia Tech,VMI,Ben Hammond,5715,Rebounds,2.5,-125,,williamhill_us,2.9,0.577,under,,13,tough D,0,B,4.0,L
 2026-12-21T19:41:22.847217+00:00,2026-12-21T23:00:00Z,Virginia Tech Hokies,VMI Keydets,Virginia Tech,VMI,Ben Hammond,5715,Threes,1.5,-200,,williamhill_us,2.0,0.699,under,,13,tough D,0,B,3.0,L
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Amari Allen,197881,Points,16.5,-128,-102.0,fanduel,14.6,0.353,under,28.1,12,tough D,1,A,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Cooper Koch,5484,Points,14.5,-125,-104.0,fanduel,14.4,0.488,under,0.3,12,average D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Aden Holloway,92,Points,17.5,-118,-110.0,fanduel,14.8,0.297,under,34.2,10,tough D,1,A,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Tate Sage,199776,Points,10.5,100,-130.0,fanduel,11.4,0.575,over,15.0,12,average D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Drew Fielder,8172,Points,11.5,100,-130.0,fanduel,10.1,0.393,under,7.4,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Trevin Jirak,199770,Points,14.5,-118,-110.0,fanduel,12.9,0.377,under,18.9,12,average D,1,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Amari Allen,197881,Rebounds,6.5,105,-140.0,fanduel,6.4,0.478,over,-2.0,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Cooper Koch,5484,Rebounds,6.5,-120,-110.0,fanduel,5.3,0.293,under,35.0,12,average D,1,A,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Drew Fielder,8172,Points,10.5,-135,100.0,betmgm,10.1,0.471,under,5.8,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Cooper Koch,5484,Points,15.5,-105,-125.0,betmgm,14.4,0.41,under,6.2,12,average D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Cooper Koch,5484,Assists,1.5,107,,williamhill_us,1.3,0.443,under,,12,average D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Aden Holloway,92,Assists,3.5,-112,,williamhill_us,3.2,0.398,under,,10,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Drew Fielder,8172,Assists,1.5,-115,,williamhill_us,1.6,0.54,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Kael Combs,3600,Assists,2.5,-115,,williamhill_us,2.7,0.554,under,,12,average D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Amari Allen,197881,Assists,4.5,-152,,williamhill_us,4.2,0.419,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Tate Sage,199776,Assists,1.5,-124,,williamhill_us,1.8,0.584,under,,12,average D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Brandon Garrison,567,Points,8.5,-113,,williamhill_us,7.4,0.414,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Kael Combs,3600,Points,8.5,-124,,williamhill_us,7.9,0.452,under,,12,average D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Kael Combs,3600,Rebounds,2.5,125,,williamhill_us,2.4,0.49,under,,12,average D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Tate Sage,199776,Rebounds,6.5,118,,williamhill_us,5.0,0.249,under,,12,average D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Drew Fielder,8172,Rebounds,5.5,106,,williamhill_us,4.9,0.389,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Aden Holloway,92,Rebounds,2.5,-157,,williamhill_us,2.8,0.561,under,,10,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Brandon Garrison,567,Rebounds,4.5,-125,,williamhill_us,4.1,0.434,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Aden Holloway,92,Threes,3.5,118,,williamhill_us,2.6,0.179,under,,10,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Drew Fielder,8172,Threes,1.5,-122,,williamhill_us,1.7,0.58,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Kael Combs,3600,Threes,0.5,-136,,williamhill_us,0.7,0.571,under,,12,average D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Tate Sage,199776,Threes,1.5,-136,,williamhill_us,1.4,0.47,under,,12,average D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Cooper Koch,5484,Threes,2.5,105,,williamhill_us,2.2,0.367,under,,12,average D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Amari Allen,197881,Threes,1.5,-154,,williamhill_us,1.6,0.535,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Pittsburgh Panthers,Cleveland St Vikings,Pittsburgh,Cleveland State,Baye Ndongo,8233,Points,16.5,-112,,williamhill_us,16.6,0.509,under,,13,soft D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Pittsburgh Panthers,Cleveland St Vikings,Pittsburgh,Cleveland State,Naithan George,8235,Points,16.5,-115,,williamhill_us,15.1,0.394,under,,13,soft D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,John Blackwell,5418,Points,13.5,-125,-104.0,fanduel,12.7,0.435,under,10.8,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Joaquim Boumtje Boumtje,224079,Points,10.5,102,-132.0,fanduel,9.2,0.398,under,5.7,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dra Gibbs-Lawhorn,5650,Points,15.5,-110,-118.0,fanduel,15.0,0.457,under,0.3,11,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Cruz Davis,984,Points,12.5,-114,-114.0,fanduel,12.4,0.49,under,-4.2,11,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dame Sarr,198985,Points,10.5,-108,-120.0,fanduel,8.9,0.378,under,14.0,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Jamichael Stillwell,3014,Points,10.5,-130,100.0,fanduel,10.6,0.506,under,-1.2,9,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Joaquim Boumtje Boumtje,224079,Rebounds,6.5,100,-130.0,fanduel,5.7,0.369,under,11.6,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Jamichael Stillwell,3014,Rebounds,8.5,100,-135.0,fanduel,7.9,0.402,under,4.1,9,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Cruz Davis,984,Assists,4.5,111,,williamhill_us,4.2,0.408,under,,11,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dame Sarr,198985,Assists,1.5,-164,,williamhill_us,1.3,0.446,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Cayden Boozer,198978,Assists,3.5,-164,,williamhill_us,3.0,0.354,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,John Blackwell,5418,Assists,1.5,-164,,williamhill_us,1.5,0.507,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dra Gibbs-Lawhorn,5650,Assists,1.5,-115,,williamhill_us,1.7,0.569,under,,11,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Jamichael Stillwell,3014,Assists,1.5,120,,williamhill_us,1.5,0.489,under,,9,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Cayden Boozer,198978,Points,10.5,-114,,williamhill_us,8.9,0.372,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dra Gibbs-Lawhorn,5650,Points,16.5,-127,,williamhill_us,15.0,0.38,under,,11,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Jamichael Stillwell,3014,Points,11.5,-104,-129.0,williamhill_us,10.6,0.427,under,1.7,9,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Cayden Boozer,198978,Rebounds,3.5,-152,,williamhill_us,3.8,0.545,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Cruz Davis,984,Rebounds,3.5,-118,,williamhill_us,3.8,0.55,under,,11,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dra Gibbs-Lawhorn,5650,Rebounds,2.5,-121,,williamhill_us,3.0,0.584,under,,11,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dame Sarr,198985,Threes,1.5,-118,,williamhill_us,1.4,0.478,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,John Blackwell,5418,Threes,2.5,-179,,williamhill_us,2.3,0.424,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dra Gibbs-Lawhorn,5650,Threes,2.5,125,,williamhill_us,2.2,0.377,under,,11,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Cruz Davis,984,Threes,1.5,-130,,williamhill_us,1.5,0.51,under,,11,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brandon Rechsteiner,5704,Assists,4.5,-114,,williamhill_us,3.9,0.334,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Isaiah Abraham,7796,Assists,1.5,146,,williamhill_us,1.2,0.415,under,,11,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brock Vice,7561,Assists,1.5,112,,williamhill_us,1.1,0.375,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Jaden Schutt,5705,Assists,2.5,-121,,williamhill_us,2.6,0.536,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brandon Rechsteiner,5704,Points,15.5,-125,,williamhill_us,15.8,0.522,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Timo Malovec,200482,Points,10.5,-127,,williamhill_us,10.9,0.532,under,,10,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brock Vice,7561,Points,16.5,-127,,williamhill_us,15.2,0.399,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Isaiah Abraham,7796,Points,8.5,-108,,williamhill_us,8.0,0.46,under,,11,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Jaden Schutt,5705,Points,7.5,-120,,williamhill_us,7.9,0.534,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brock Vice,7561,Rebounds,8.5,-104,,williamhill_us,7.3,0.301,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Jaden Schutt,5705,Rebounds,3.5,-106,,williamhill_us,3.0,0.415,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brandon Rechsteiner,5704,Rebounds,3.5,-115,,williamhill_us,3.6,0.526,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Isaiah Abraham,7796,Rebounds,4.5,102,,williamhill_us,4.3,0.471,under,,11,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Isaiah Abraham,7796,Threes,0.5,-130,,williamhill_us,1.1,0.711,under,,11,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Timo Malovec,200482,Threes,1.5,116,,williamhill_us,1.5,0.484,under,,10,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brandon Rechsteiner,5704,Threes,3.5,108,,williamhill_us,2.9,0.266,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Jaden Schutt,5705,Threes,1.5,-130,,williamhill_us,2.1,0.737,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brock Vice,7561,Threes,1.5,117,,williamhill_us,1.5,0.509,under,,12,tough D,0,B,,
-2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,North Carolina Tar Heels,The Citadel Bulldogs,North Carolina,The Citadel,Terrence Brown,3062,Points,19.5,-127,,williamhill_us,19.8,0.525,under,,12,soft D,0,B,,
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Amari Allen,197881,Points,16.5,-128,-102.0,fanduel,14.6,0.353,under,28.1,12,tough D,1,A,23.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Cooper Koch,5484,Points,14.5,-125,-104.0,fanduel,14.4,0.488,under,0.3,12,average D,0,B,18.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Aden Holloway,92,Points,17.5,-118,-110.0,fanduel,14.8,0.297,under,34.2,10,tough D,1,A,17.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Tate Sage,199776,Points,10.5,100,-130.0,fanduel,11.4,0.575,over,15.0,12,average D,0,B,16.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Drew Fielder,8172,Points,11.5,100,-130.0,fanduel,10.1,0.393,under,7.4,12,tough D,0,B,3.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Trevin Jirak,199770,Points,14.5,-118,-110.0,fanduel,12.9,0.377,under,18.9,12,average D,1,B,12.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Amari Allen,197881,Rebounds,6.5,105,-140.0,fanduel,6.4,0.478,over,-2.0,12,tough D,0,B,4.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Cooper Koch,5484,Rebounds,6.5,-120,-110.0,fanduel,5.3,0.293,under,35.0,12,average D,1,A,5.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Drew Fielder,8172,Points,10.5,-135,100.0,betmgm,10.1,0.471,under,5.8,12,tough D,0,B,3.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Cooper Koch,5484,Points,15.5,-105,-125.0,betmgm,14.4,0.41,under,6.2,12,average D,0,B,18.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Cooper Koch,5484,Assists,1.5,107,,williamhill_us,1.3,0.443,under,,12,average D,0,B,1.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Aden Holloway,92,Assists,3.5,-112,,williamhill_us,3.2,0.398,under,,10,tough D,0,B,4.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Drew Fielder,8172,Assists,1.5,-115,,williamhill_us,1.6,0.54,under,,12,tough D,0,B,1.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Kael Combs,3600,Assists,2.5,-115,,williamhill_us,2.7,0.554,under,,12,average D,0,B,4.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Amari Allen,197881,Assists,4.5,-152,,williamhill_us,4.2,0.419,under,,12,tough D,0,B,4.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Tate Sage,199776,Assists,1.5,-124,,williamhill_us,1.8,0.584,under,,12,average D,0,B,1.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Brandon Garrison,567,Points,8.5,-113,,williamhill_us,7.4,0.414,under,,12,tough D,0,B,14.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Kael Combs,3600,Points,8.5,-124,,williamhill_us,7.9,0.452,under,,12,average D,0,B,11.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Kael Combs,3600,Rebounds,2.5,125,,williamhill_us,2.4,0.49,under,,12,average D,0,B,1.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Tate Sage,199776,Rebounds,6.5,118,,williamhill_us,5.0,0.249,under,,12,average D,0,B,8.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Drew Fielder,8172,Rebounds,5.5,106,,williamhill_us,4.9,0.389,under,,12,tough D,0,B,4.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Aden Holloway,92,Rebounds,2.5,-157,,williamhill_us,2.8,0.561,under,,10,tough D,0,B,2.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Brandon Garrison,567,Rebounds,4.5,-125,,williamhill_us,4.1,0.434,under,,12,tough D,0,B,5.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Aden Holloway,92,Threes,3.5,118,,williamhill_us,2.6,0.179,under,,10,tough D,0,B,3.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Drew Fielder,8172,Threes,1.5,-122,,williamhill_us,1.7,0.58,under,,12,tough D,0,B,0.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Kael Combs,3600,Threes,0.5,-136,,williamhill_us,0.7,0.571,under,,12,average D,0,B,1.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Tate Sage,199776,Threes,1.5,-136,,williamhill_us,1.4,0.47,under,,12,average D,0,B,2.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Cooper Koch,5484,Threes,2.5,105,,williamhill_us,2.2,0.367,under,,12,average D,0,B,1.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,Iowa,Alabama,Amari Allen,197881,Threes,1.5,-154,,williamhill_us,1.6,0.535,under,,12,tough D,0,B,4.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Pittsburgh Panthers,Cleveland St Vikings,Pittsburgh,Cleveland State,Baye Ndongo,8233,Points,16.5,-112,,williamhill_us,16.6,0.509,under,,13,soft D,0,B,13.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Pittsburgh Panthers,Cleveland St Vikings,Pittsburgh,Cleveland State,Naithan George,8235,Points,16.5,-115,,williamhill_us,15.1,0.394,under,,13,soft D,0,B,15.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,John Blackwell,5418,Points,13.5,-125,-104.0,fanduel,12.7,0.435,under,10.8,12,tough D,0,B,15.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Joaquim Boumtje Boumtje,224079,Points,10.5,102,-132.0,fanduel,9.2,0.398,under,5.7,12,tough D,0,B,6.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dra Gibbs-Lawhorn,5650,Points,15.5,-110,-118.0,fanduel,15.0,0.457,under,0.3,11,tough D,0,B,22.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Cruz Davis,984,Points,12.5,-114,-114.0,fanduel,12.4,0.49,under,-4.2,11,tough D,0,B,2.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dame Sarr,198985,Points,10.5,-108,-120.0,fanduel,8.9,0.378,under,14.0,12,tough D,0,B,5.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Jamichael Stillwell,3014,Points,10.5,-130,100.0,fanduel,10.6,0.506,under,-1.2,9,tough D,0,B,2.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Joaquim Boumtje Boumtje,224079,Rebounds,6.5,100,-130.0,fanduel,5.7,0.369,under,11.6,12,tough D,0,B,6.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Jamichael Stillwell,3014,Rebounds,8.5,100,-135.0,fanduel,7.9,0.402,under,4.1,9,tough D,0,B,3.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Cruz Davis,984,Assists,4.5,111,,williamhill_us,4.2,0.408,under,,11,tough D,0,B,4.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dame Sarr,198985,Assists,1.5,-164,,williamhill_us,1.3,0.446,under,,12,tough D,0,B,0.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Cayden Boozer,198978,Assists,3.5,-164,,williamhill_us,3.0,0.354,under,,12,tough D,0,B,7.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,John Blackwell,5418,Assists,1.5,-164,,williamhill_us,1.5,0.507,under,,12,tough D,0,B,0.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dra Gibbs-Lawhorn,5650,Assists,1.5,-115,,williamhill_us,1.7,0.569,under,,11,tough D,0,B,2.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Jamichael Stillwell,3014,Assists,1.5,120,,williamhill_us,1.5,0.489,under,,9,tough D,0,B,0.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Cayden Boozer,198978,Points,10.5,-114,,williamhill_us,8.9,0.372,under,,12,tough D,0,B,17.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dra Gibbs-Lawhorn,5650,Points,16.5,-127,,williamhill_us,15.0,0.38,under,,11,tough D,0,B,22.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Jamichael Stillwell,3014,Points,11.5,-104,-129.0,williamhill_us,10.6,0.427,under,1.7,9,tough D,0,B,2.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Cayden Boozer,198978,Rebounds,3.5,-152,,williamhill_us,3.8,0.545,under,,12,tough D,0,B,2.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Cruz Davis,984,Rebounds,3.5,-118,,williamhill_us,3.8,0.55,under,,11,tough D,0,B,2.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dra Gibbs-Lawhorn,5650,Rebounds,2.5,-121,,williamhill_us,3.0,0.584,under,,11,tough D,0,B,2.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dame Sarr,198985,Threes,1.5,-118,,williamhill_us,1.4,0.478,under,,12,tough D,0,B,0.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,John Blackwell,5418,Threes,2.5,-179,,williamhill_us,2.3,0.424,under,,12,tough D,0,B,1.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Dra Gibbs-Lawhorn,5650,Threes,2.5,125,,williamhill_us,2.2,0.377,under,,11,tough D,0,B,2.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,Texas Tech,Duke,Cruz Davis,984,Threes,1.5,-130,,williamhill_us,1.5,0.51,under,,11,tough D,0,B,0.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brandon Rechsteiner,5704,Assists,4.5,-114,,williamhill_us,3.9,0.334,under,,12,tough D,0,B,6.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Isaiah Abraham,7796,Assists,1.5,146,,williamhill_us,1.2,0.415,under,,11,tough D,0,B,0.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brock Vice,7561,Assists,1.5,112,,williamhill_us,1.1,0.375,under,,12,tough D,0,B,3.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Jaden Schutt,5705,Assists,2.5,-121,,williamhill_us,2.6,0.536,under,,12,tough D,0,B,4.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brandon Rechsteiner,5704,Points,15.5,-125,,williamhill_us,15.8,0.522,under,,12,tough D,0,B,14.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Timo Malovec,200482,Points,10.5,-127,,williamhill_us,10.9,0.532,under,,10,tough D,0,B,14.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brock Vice,7561,Points,16.5,-127,,williamhill_us,15.2,0.399,under,,12,tough D,0,B,24.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Isaiah Abraham,7796,Points,8.5,-108,,williamhill_us,8.0,0.46,under,,11,tough D,0,B,4.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Jaden Schutt,5705,Points,7.5,-120,,williamhill_us,7.9,0.534,under,,12,tough D,0,B,5.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brock Vice,7561,Rebounds,8.5,-104,,williamhill_us,7.3,0.301,under,,12,tough D,0,B,8.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Jaden Schutt,5705,Rebounds,3.5,-106,,williamhill_us,3.0,0.415,under,,12,tough D,0,B,4.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brandon Rechsteiner,5704,Rebounds,3.5,-115,,williamhill_us,3.6,0.526,under,,12,tough D,0,B,2.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Isaiah Abraham,7796,Rebounds,4.5,102,,williamhill_us,4.3,0.471,under,,11,tough D,0,B,3.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Isaiah Abraham,7796,Threes,0.5,-130,,williamhill_us,1.1,0.711,under,,11,tough D,0,B,0.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Timo Malovec,200482,Threes,1.5,116,,williamhill_us,1.5,0.484,under,,10,tough D,0,B,2.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brandon Rechsteiner,5704,Threes,3.5,108,,williamhill_us,2.9,0.266,under,,12,tough D,0,B,4.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Jaden Schutt,5705,Threes,1.5,-130,,williamhill_us,2.1,0.737,under,,12,tough D,0,B,1.0,W
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,Kansas State,Lindenwood,Brock Vice,7561,Threes,1.5,117,,williamhill_us,1.5,0.509,under,,12,tough D,0,B,3.0,L
+2026-12-21T19:41:22.847217+00:00,2026-12-22T01:00:00Z,North Carolina Tar Heels,The Citadel Bulldogs,North Carolina,The Citadel,Terrence Brown,3062,Points,19.5,-127,,williamhill_us,19.8,0.525,under,,12,soft D,0,B,18.0,W
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,NC State Wolfpack,Alabama A&M Bulldogs,NC State,Alabama A&M,Ven-Allen Lubin,240,Points,17.5,-106,,williamhill_us,16.2,0.395,under,,13,average D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,NC State Wolfpack,Alabama A&M Bulldogs,NC State,Alabama A&M,Ven-Allen Lubin,240,Points,16.5,110,-143.0,betonlineag,16.2,0.473,over,-0.7,13,average D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,NC State Wolfpack,Alabama A&M Bulldogs,NC State,Alabama A&M,Paul McNeil Jr.,2862,Points,18.5,-101,-128.0,betonlineag,18.7,0.514,over,2.3,13,average D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Malachi Moreno,199963,Assists,3.5,-112,-118.0,betonlineag,3.9,0.612,over,15.8,11,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Zoom Diallo,7783,Assists,4.5,114,,williamhill_us,4.3,0.43,under,,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Alex Wilkins,199309,Assists,3.5,114,-149.0,betonlineag,2.7,0.274,under,21.3,12,soft D,0,A,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Milan Momcilovic,149,Assists,1.5,-150,112.0,betonlineag,2.1,0.684,over,14.1,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Zoom Diallo,7783,Points,13.5,-104,,williamhill_us,13.0,0.458,under,,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Malachi Moreno,199963,Points,15.5,-125,-114.0,betonlineag,16.7,0.596,over,7.3,11,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Milan Momcilovic,149,Points,16.5,-106,,williamhill_us,14.8,0.366,under,,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Alex Wilkins,199309,Points,11.5,-108,-133.0,betonlineag,10.9,0.455,under,-4.5,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Milan Momcilovic,149,Rebounds,4.5,-124,-119.0,betonlineag,4.1,0.425,under,5.8,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Alex Wilkins,199309,Rebounds,1.5,-141,105.0,betonlineag,1.8,0.554,over,-5.2,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Zoom Diallo,7783,Rebounds,3.5,104,-161.0,betonlineag,3.6,0.525,over,7.2,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Malachi Moreno,199963,Rebounds,8.5,-112,,williamhill_us,8.9,0.572,under,,11,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Alex Wilkins,199309,Threes,1.5,-136,-115.0,betonlineag,1.4,0.447,under,3.4,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Milan Momcilovic,149,Threes,4.5,121,,williamhill_us,3.3,0.117,under,,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Zoom Diallo,7783,Threes,0.5,-103,-128.0,betonlineag,0.4,0.475,over,-6.3,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Zoom Diallo,7783,Assists,3.5,-156,120.0,betonlineag,4.3,0.714,over,17.1,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Milan Momcilovic,149,Points,15.5,-114,-114.0,betonlineag,14.8,0.443,under,4.5,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Zoom Diallo,7783,Points,12.5,-115,-112.0,betonlineag,13.0,0.538,over,0.5,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Malachi Moreno,199963,Rebounds,7.5,-135,105.0,betonlineag,8.9,0.734,over,27.7,11,soft D,0,A,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,Kentucky,Sacred Heart,Milan Momcilovic,149,Threes,3.5,-145,112.0,betonlineag,3.3,0.427,under,21.4,12,soft D,1,A,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,Clemson,Colgate,Cole Certa,8163,Assists,1.5,-132,-102.0,betonlineag,1.9,0.619,over,8.8,13,average D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,Clemson,Colgate,Ace Buckner,3462,Assists,3.5,-170,,williamhill_us,3.4,0.479,under,,13,average D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,Clemson,Colgate,Ace Buckner,3462,Points,16.5,-104,,williamhill_us,15.2,0.395,under,,13,average D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,Clemson,Colgate,Cole Certa,8163,Points,10.5,-108,-133.0,betonlineag,11.1,0.548,over,5.6,13,average D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,Clemson,Colgate,Liutauras Lelevicius,6861,Points,10.5,-134,-114.0,betonlineag,11.0,0.538,over,-6.1,12,average D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,Clemson,Colgate,Liutauras Lelevicius,6861,Rebounds,5.5,-106,-139.0,betonlineag,5.2,0.448,under,-5.1,12,average D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,Clemson,Colgate,Ace Buckner,3462,Rebounds,2.5,-152,112.0,betonlineag,3.9,0.729,over,20.9,13,average D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,Clemson,Colgate,Cole Certa,8163,Threes,2.5,127,-182.0,betonlineag,2.3,0.414,over,-6.0,13,average D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,Clemson,Colgate,Liutauras Lelevicius,6861,Threes,1.5,-106,-128.0,betonlineag,1.5,0.516,over,0.4,12,average D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,Clemson,Colgate,Ace Buckner,3462,Threes,1.5,-141,102.0,betonlineag,1.8,0.612,over,4.6,13,average D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,Clemson,Colgate,Ace Buckner,3462,Points,15.5,100,-130.0,betonlineag,15.2,0.473,over,-5.5,13,average D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Syracuse Orange,Binghamton Bearcats,Syracuse,Binghamton,Ryan Moesch,227248,Points,14.5,-110,,williamhill_us,14.4,0.488,under,,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Syracuse Orange,Binghamton Bearcats,Syracuse,Binghamton,Amarri Monroe,4805,Points,12.5,-103,-125.0,betonlineag,14.3,0.639,over,26.0,12,soft D,0,A,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Syracuse Orange,Binghamton Bearcats,Syracuse,Binghamton,Ryan Moesch,227248,Points,13.5,-120,-108.0,betonlineag,14.4,0.567,over,4.0,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ohio State Buckeyes,Miss Valley St Delta Devils,Ohio State,Mississippi Valley State,Amare Bynum,201240,Assists,1.5,101,-139.0,betonlineag,1.5,0.512,over,3.0,13,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ohio State Buckeyes,Miss Valley St Delta Devils,Ohio State,Mississippi Valley State,John Mobley Jr.,425,Assists,6.5,-132,-125.0,betonlineag,5.8,0.295,under,26.9,13,soft D,0,A,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ohio State Buckeyes,Miss Valley St Delta Devils,Ohio State,Mississippi Valley State,Amare Bynum,201240,Points,15.5,-118,-143.0,betonlineag,15.8,0.524,over,-3.3,13,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ohio State Buckeyes,Miss Valley St Delta Devils,Ohio State,Mississippi Valley State,Amare Bynum,201240,Rebounds,5.5,-104,-149.0,betonlineag,5.3,0.457,under,-9.3,13,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ohio State Buckeyes,Miss Valley St Delta Devils,Ohio State,Mississippi Valley State,John Mobley Jr.,425,Rebounds,2.5,-154,110.0,betonlineag,2.8,0.559,under,-7.5,13,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ohio State Buckeyes,Miss Valley St Delta Devils,Ohio State,Mississippi Valley State,John Mobley Jr.,425,Threes,4.5,-107,-172.0,betonlineag,3.2,0.099,under,42.4,13,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ohio State Buckeyes,Miss Valley St Delta Devils,Ohio State,Mississippi Valley State,Amare Bynum,201240,Threes,1.5,138,-200.0,betonlineag,1.3,0.431,over,2.6,13,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ohio State Buckeyes,Miss Valley St Delta Devils,Ohio State,Mississippi Valley State,John Mobley Jr.,425,Points,18.5,-103,-125.0,betonlineag,19.4,0.57,over,12.4,13,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Corey Stephenson,7369,Threes,1.5,144,-193.0,williamhill_us,1.4,0.469,over,14.4,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Ilias Kamardine,201311,Assists,3.5,-156,120.0,betonlineag,4.6,0.786,over,29.0,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Ben Henshall,226298,Assists,2.5,-139,107.0,betonlineag,3.0,0.65,over,11.8,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Adam Clark,9511,Assists,4.5,110,-143.0,betonlineag,5.5,0.766,over,60.9,12,soft D,0,A,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Corey Stephenson,7369,Assists,1.5,152,-200.0,betonlineag,2.5,0.769,over,93.8,12,soft D,0,A,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Adam Clark,9511,Points,14.5,-112,-115.0,betonlineag,13.7,0.435,under,5.6,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Ben Henshall,226298,Points,14.5,-118,-110.0,betonlineag,13.8,0.447,under,5.6,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Corey Stephenson,7369,Points,15.5,-116,-111.0,betonlineag,15.5,0.5,under,-5.0,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Ilias Kamardine,201311,Points,9.5,-123,-105.0,betonlineag,9.7,0.515,under,-5.3,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Ilias Kamardine,201311,Rebounds,3.5,124,-161.0,betonlineag,3.2,0.446,over,-0.2,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Ben Henshall,226298,Rebounds,2.5,107,-139.0,betonlineag,2.5,0.497,over,2.9,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Adam Clark,9511,Rebounds,3.5,103,-133.0,betonlineag,3.7,0.53,over,7.5,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Corey Stephenson,7369,Rebounds,5.5,110,-143.0,betonlineag,5.8,0.548,over,15.0,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Ilias Kamardine,201311,Threes,0.5,-200,152.0,betonlineag,0.9,0.665,over,-0.2,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Adam Clark,9511,Threes,0.5,178,-238.0,betonlineag,0.5,0.519,over,44.3,12,soft D,0,A,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,Ole Miss,Southern Miss,Ben Henshall,226298,Threes,1.5,161,-213.0,betonlineag,1.4,0.444,over,15.9,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,LSU,Louisiana,Mo Dioubate,88,Assists,0.5,-218,,williamhill_us,1.1,0.672,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,LSU,Louisiana,Donovan Dent,6436,Assists,7.5,-145,-114.0,betonlineag,7.4,0.47,under,-0.5,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,LSU,Louisiana,Skyy Clark,531,Assists,1.5,-154,,williamhill_us,2.1,0.658,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,LSU,Louisiana,Donovan Dent,6436,Points,14.5,-105,,williamhill_us,14.3,0.486,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,LSU,Louisiana,Mo Dioubate,88,Points,13.5,-107,,williamhill_us,14.1,0.545,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,LSU,Louisiana,Skyy Clark,531,Points,11.5,-105,,williamhill_us,12.1,0.548,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,LSU,Louisiana,Skyy Clark,531,Rebounds,2.5,-125,,williamhill_us,2.4,0.489,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,LSU,Louisiana,Mo Dioubate,88,Rebounds,7.5,105,,williamhill_us,6.8,0.379,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,LSU,Louisiana,Donovan Dent,6436,Rebounds,1.5,-170,,williamhill_us,2.7,0.702,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,LSU,Louisiana,Skyy Clark,531,Threes,2.5,107,,williamhill_us,2.1,0.338,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,LSU,Louisiana,Donovan Dent,6436,Points,13.5,-116,-111.0,betonlineag,14.3,0.565,over,5.1,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,LSU,Louisiana,Donovan Dent,6436,Rebounds,2.5,139,-182.0,betonlineag,2.7,0.535,over,27.8,12,tough D,0,A,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,LSU,Louisiana,Donovan Dent,6436,Threes,0.5,144,-189.0,betonlineag,0.5,0.488,over,19.0,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,Michigan St Spartans,Oakland Golden Grizzlies,Michigan State,Oakland,Jeremy Fears Jr.,2474,Assists,9.5,-143,110.0,betonlineag,8.1,0.143,under,80.0,12,soft D,0,A,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,Michigan St Spartans,Oakland Golden Grizzlies,Michigan State,Oakland,Jeremy Fears Jr.,2474,Points,15.5,-108,-120.0,betonlineag,15.9,0.528,over,1.7,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,Michigan St Spartans,Oakland Golden Grizzlies,Michigan State,Oakland,Jeremy Fears Jr.,2474,Rebounds,3.5,118,-154.0,betonlineag,3.0,0.409,under,-2.5,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:00:00Z,Michigan St Spartans,Oakland Golden Grizzlies,Michigan State,Oakland,Jeremy Fears Jr.,2474,Threes,1.5,146,-192.0,betonlineag,1.1,0.33,under,2.0,12,soft D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Arrinten Page,470,Points,11.5,100,-130.0,fanduel,12.3,0.565,over,13.1,11,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Tyler Perkins,5355,Points,17.5,-102,-128.0,fanduel,17.1,0.466,under,-4.8,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Malik Mack,8174,Points,12.5,-104,-125.0,fanduel,12.8,0.523,over,2.6,13,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Devin Vanterpool,3929,Points,11.5,-110,-118.0,fanduel,11.2,0.473,under,-2.7,6,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Devin Royal,422,Points,11.5,102,-132.0,fanduel,11.2,0.477,over,-3.7,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Luigi Suigo,227977,Points,11.5,102,-132.0,fanduel,13.5,0.653,over,31.8,11,tough D,0,A,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Tyler Perkins,5355,Rebounds,5.5,-130,100.0,fanduel,6.6,0.692,over,22.4,12,tough D,0,A,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Devin Royal,422,Rebounds,5.5,-120,-110.0,fanduel,5.8,0.557,over,2.1,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Luigi Suigo,227977,Rebounds,7.5,-120,-110.0,fanduel,7.0,0.419,under,10.9,11,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Devin Vanterpool,3929,Points,10.5,-125,-105.0,betmgm,11.2,0.552,over,-0.6,6,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Tyler Perkins,5355,Points,16.5,-125,-105.0,betmgm,17.1,0.545,over,-2.0,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Luigi Suigo,227977,Points,12.5,107,-140.0,williamhill_us,13.5,0.577,over,19.4,11,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Devin Vanterpool,3929,Threes,1.5,-148,,williamhill_us,1.8,0.622,under,,6,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Arrinten Page,470,Threes,1.5,108,,williamhill_us,1.4,0.468,under,,11,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,Villanova,Providence,Malik Mack,8174,Threes,1.5,107,,williamhill_us,1.4,0.465,under,,13,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T00:00:00Z,Penn State Nittany Lions,Saint Joseph's Hawks,Penn State,Saint Joseph's,Brant Byers,1340,Threes,2.5,111,,williamhill_us,2.2,0.384,under,,11,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,Jaden Toombs,202026,Assists,2.5,129,,williamhill_us,2.3,0.442,under,,13,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,Pop Isaacs,7819,Assists,3.5,116,,williamhill_us,3.1,0.394,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,David Terrell Jr.,6331,Assists,6.5,-145,,williamhill_us,5.5,0.232,under,,13,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,B.J. Edwards,6148,Assists,2.5,-132,,williamhill_us,2.5,0.486,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,David Terrell Jr.,6331,Points,11.5,-132,,williamhill_us,10.8,0.445,under,,13,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,B.J. Edwards,6148,Points,12.5,-130,,williamhill_us,11.9,0.456,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,Pop Isaacs,7819,Points,10.5,-125,,williamhill_us,11.3,0.559,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,Derrion Reid,82,Points,10.5,-134,,williamhill_us,12.7,0.669,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,David Terrell Jr.,6331,Rebounds,3.5,-164,,williamhill_us,3.4,0.488,under,,13,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,Derrion Reid,82,Rebounds,4.5,-129,,williamhill_us,4.7,0.538,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,Pop Isaacs,7819,Rebounds,3.5,101,,williamhill_us,3.6,0.52,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,B.J. Edwards,6148,Rebounds,4.5,-137,,williamhill_us,4.1,0.426,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,Jaden Toombs,202026,Rebounds,6.5,-124,,williamhill_us,7.2,0.616,under,,13,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,Pop Isaacs,7819,Threes,2.5,-103,,williamhill_us,2.0,0.303,under,,12,tough D,0,B,,
+2026-12-22T17:38:08.554403+00:00,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,SMU,Oklahoma,B.J. Edwards,6148,Threes,1.5,-122,,williamhill_us,1.5,0.499,under,,12,tough D,0,B,,
